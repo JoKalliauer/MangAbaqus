@@ -59,7 +59,7 @@
   %plotfig=[15,943:945,948:949];main.savefigures=1
   %plotfig=[15,947,949,952,955:956,16,943,953,943,16];
   %plotfig=[15,45,35,19,52];%EW
-  plotfig=[14,45,35];%EW
+  plotfig=[14,45,35,952];%EW
   forcedeig = []; %1; % forced eigenvector number
   
   

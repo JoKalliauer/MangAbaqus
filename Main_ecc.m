@@ -29,11 +29,12 @@
  
   sortType = 'none';  %sortType = 'none'; % eigenvectors sorting type: 'none', 'forwards', 'backwards','forwardJK'
   %plotfig=[2,14,15,19,35,45,976,977];
-  plotfig=[1:15,19,52];
+  %plotfig=[1:15,19,52,952];
+  plotfig=[15,35,45];
   forcedeig = []; %1; % forced eigenvector number 'none' sorting
 
   
-  modelprops.loadfactor = 1;
+  modelprops.loadfactor = 0;
   
   modelprops.profil.tw= 8.6e-3;
   modelprops.forceAbaqus=0; %-1..returns error if not exist, 0..use old if exist, 1.. force new calc

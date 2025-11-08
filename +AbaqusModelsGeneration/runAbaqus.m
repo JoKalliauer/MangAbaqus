@@ -63,9 +63,9 @@ function runAbaqus(filename,AbaqusRunsFolder,modelprops)
      [~,cmdout]=system('if ifconfig cscotun0 &>/dev/null; then echo "y"; else echo "n"; fi');
      if strcmp('n',cmdout(1))
       warning('MyProgram:NoVPN','Trying to connect to VPN')
-      system('bash ~/bin/private/VPN.sh');
+      system('bash ~/ownCloud/LinuxPC/VPN.sh');
       %reply=system(['exec abqJK.sh ',filename]);
-      reply=system(['exec abq2020hf5 cpus=1 interactive job=',filename]);
+      reply=system(['exec abq cpus=1 interactive job=',filename]);
       if reply==1
        warning('MyProgram:NoVPN','Abaqus/Analysis exited with error(s).')
        disp('check if directory has *.lck file')

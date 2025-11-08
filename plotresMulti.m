@@ -104,7 +104,7 @@ function plotresMulti(res,model,plotfig,MyColours,MyMarker,resEWs,main)
 %948 model.ZweirKtt(1:Xlength)./model.rddotKtr(1:Xlength)
 %949 model.Zwei_t_KB1_t(1:Xlength)./model.rddotKtr(1:Xlength);
 %951 rdotKtt
-%952 t_KB1_t
+%952 t_KB1_t = ${\dot{r}_1 [\dot{K}_T-\chi_1\,(\dot{K}_T)_0] \dot{r}_1 }$
 %953 -2*model.t_KB1_t
 %958 model.rKt0r
 %963 \phi_{max}
@@ -788,6 +788,9 @@ end
   end
    figname='_LAM15';
    dianame=strcat(modelfilename,figname);
+   if strncmp(dianame, 'c-', 2)
+    dianame=strcat("c/",dianame);
+   end
   if savefigures==true
    print('-dsvg',strcat('Output/Figures/SVG/',dianame,'.svg'))
    print('-dpdf',strcat('Output/Figures/PDF/',dianame,'.pdf'),'-fillpage')
@@ -1405,7 +1408,8 @@ end
   set(gcf,'PaperUnits','points','PaperPositionMode','auto','PaperOrientation','landscape','Position',[FesterPosXNR(plotfig==get(gcf,'Number'))   FesterPosY   XBreite   YHohe]);
   hold on
   if k3==resEWs(1) && main.colorshift==0
-   %plot(xPlot0,zeros(size(xPlot0)),'LineStyle','-','Marker','none','LineWidth',1,'Color','k')
+   %plot(model.fulllambda(1:end),zeros(size(model.fulllambda(1:end))),'LineStyle','-','Marker','none','LineWidth',1,'Color','k')
+   plot(xPlot0,zeros(size(xPlot0)),'LineStyle','-','Marker','none','LineWidth',1,'Color','k')
    grid on
    grid minor
   end
@@ -1442,7 +1446,7 @@ end
   end
  end
 
- %fignr=036;
+ %fignr=036; =36
  if ismember(36,plotfig)
   lastValue=min(size(model.fullEV,2),numel(xValfullload0));
   y4=real(model.fullEV(k3,1:lastValue));
@@ -1452,7 +1456,7 @@ end
   %set(0, 'DefaultFigureWindowState', 'minimized');
   figure(36);
   xPlot36=model.fulllambda(1:end)*xValfulllambda0Mult;
-  [~,obergrenze]=markMins(xPlot36,y4);
+  %[~,obergrenze]=markMins(xPlot36,y4);
   hold on
   if savefigures~=2
    set(gcf,'PaperUnits','points','PaperPositionMode','auto','PaperOrientation','landscape','Position',[FesterPosXNR(plotfig==get(gcf,'Number'))   FesterPosY   XBreite   YHohe]);
@@ -3359,7 +3363,7 @@ fignr=947;% (43)
   ylabel(ylabelJK,'Interpreter','latex');
   bbb = gca();
   %bbb.YLim = [-10,16];
-  bbb.YLim = [-5e-5,5e-5];
+  %bbb.YLim = [-5e-5,5e-5];
   %if main.closall==true
    title(modelfilename,'Interpreter','none')
   %end
@@ -4096,9 +4100,9 @@ fignr=947;% (43)
   %set(gcf,'PaperUnits','points','PaperPositionMode','auto','PaperOrientation','landscape','Position',[FesterPosXNR(plotfig==get(gcf,'Number'))   FesterPosY   XBreite   YHohe]);
   set(gcf,'PaperUnits','points','PaperPositionMode','auto','Position',[FesterPosXNR(plotfig==get(gcf,'Number'))   FesterPosY   XBreite   YHohe]);
   hold on
-  %bbb = gca();
   y4=model.Energyratio;
-  %bbb.YLim = [min([y4,0]),max([y4,1])];
+  bbb = gca();
+  bbb.YLim = [min([y4,0]),max([y4,1])];
   %bbb.YLim = [0.99,max([y4,1])];
   lastvalue=min(numel(y4),numel(fulllambda1));
   %plot(fulllambda1,zeros(size(fulllambda1)),'LineStyle','-','Marker','none','LineWidth',1,'Color','k')

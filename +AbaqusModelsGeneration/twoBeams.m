@@ -1,4 +1,4 @@
-function [filename,lambda,BC,Nodes,Elements,P,dofpNode]  = twoBeams(L,numofelm,lambda,loadFactor,elType,ecc,modelprops,AbaqusRunsFolder)
+function [filename,lambda,BC,Nodes,Elements,fullload,dofpNode]  = twoBeams(L,numofelm,lambda,loadFactor,elType,ecc,modelprops,AbaqusRunsFolder)
  if nargin<1
   L = 5.0;
  end
@@ -36,8 +36,9 @@ function [filename,lambda,BC,Nodes,Elements,P,dofpNode]  = twoBeams(L,numofelm,l
  %Iy = 2*(tf^3*b/12 + tf*b*(h/2)^2) + (h)^3*tw/12;
  
  %% Load
- P = loadFactor*500e3; %[N?]
+ P = loadFactor*500e3*2.170349; %[N] changed 2025-10-19
  M = P*ecc; % [N m?]
+ fullload=lambda*P;
  
 %% Finite Element Model
  
