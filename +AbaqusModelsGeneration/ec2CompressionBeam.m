@@ -42,7 +42,7 @@ tf = 13.5e-3*MV; %[m]
 if nargin<6
  ecc = 0.05; % eccectricity
 else
- assert(numel(ecc)==1,'dimension of ecc must be one');
+ assert(isscalar(ecc),'dimension of ecc must be one');
 end
 eccMV=ecc*MV;
 
@@ -50,7 +50,7 @@ eccMV=ecc*MV;
 
 
 %% Load
-P = loadFactor*1100e3*MV; %[N?]
+P = loadFactor*1100e3*MV; % euler-Knicklast ist ca 1 094 217
 load=lambda*P;
 Emodul=2.1e+11/MV;
 

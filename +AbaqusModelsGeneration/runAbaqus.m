@@ -45,7 +45,7 @@ function runAbaqus(filename,AbaqusRunsFolder,modelprops)
    if modelprops.ask_delete==false || ~usejava('desktop')
     reply0=system(['exec abq cpus=1 interactive ask_delete=OFF job=',filename]) %#ok<NOPRT>
    else
-    reply0=system(['exec abq cpus=1 interactive job=',filename]) %#ok<NOPRT>
+    reply0=system(['exec abq cpus=8 interactive job=',filename]) %#ok<NOPRT>
    end
 
     %reply is 127 if abq: not found, otherwise use the reply
@@ -56,7 +56,8 @@ function runAbaqus(filename,AbaqusRunsFolder,modelprops)
      if modelprops.ask_delete==false || ~usejava('desktop')
       reply=system(['exec abaqus cpus=1 interactive ask_delete=OFF job=',filename]);
      else
-      reply=system(['exec abaqus cpus=1 interactive job=',filename]);
+       disp('8cpus')
+      reply=system(['exec abaqus cpus=8 interactive job=',filename]);
      end
     end
     if reply==1

@@ -56,16 +56,12 @@ function model = runEigenProblemDispJK(modelprops,model,Displ,~,~,matches,wbrEP)
  end
  for i = 1:lasti %i=0 keine last; i=1 erste Last
   if usejava('jvm'); waitbar(i/length(matches),wbrEP,'runEigenProblem EigvalueProblem');end
-  %disp('Lambda:');
-  %disp(lambda(matches(i)));
-  %Lambda=fulllambda(matches(i)) %#ok<NASGU,NOPRT>
-  %disp('-------------');
-  %     Energy(i,2) = membrane(matches(i));
-  %     Energy(i,3) = nonmembrane(matches(i));
-  %for i
+
   
   if i==0
    continue
+  elseif  (numel(Displ)<matches(i)+1)
+     displacementsenable=false;
   end
    
   

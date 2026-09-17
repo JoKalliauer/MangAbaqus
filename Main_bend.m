@@ -39,19 +39,20 @@ modelprops.typeofanalysis = 'KNL2'; modelprops.sigma=0; %[ Kt - EW * Kt0 ]
 %modelprops.numofelm = 20; %replaced by numofelms
 sortType = 'none'; % eigenvectors sorting type: 'none', 'forwards', 'backwards'
 %plotfig=[14,15];
-plotfig=[2,14,15,35,36,45,952,16,37];
+%plotfig=[2,14,15,35,36,45,952,16,37];
+plotfig=[15,35,36,16,37];
 
 forcedeig = []; %1; % forced eigenvector number 'none' sorting
 
 modelprops.loadfactor = 1;
 %
 
-modelprops.forceAbaqus=false; %-1 ... don't allow reruning, false... dont force rerun, 0.5 rerun if too less lambda, 1 force rerun
-modelprops.forcerun=1; %0 dont force, 0.5 force run if last lambda smaller than requested; 1 force run
+modelprops.forceAbaqus=0; %-1 ... don't allow reruning, false... dont force rerun, 0.5 rerun if too less lambda, 1 force rerun
+modelprops.forcerun=0; %0 dont force, 0.5 force run if last lambda smaller than requested; 1 force run
 modelprops.numofeigs=1;
 modelprops.allowComplex=true;
 main.closall=false;
-main.savefigures=0; % false.. dont safe figures(faster), true safe figures (slow)
+main.savefigures=1; % false.. dont safe figures(faster), true safe figures (slow)
 main.check=0;
 modelprops.ask_delete=true;
 modelprops.MeterValue=1; %1000mm=1m=0.001km
@@ -59,20 +60,20 @@ main.whichEV='k0_11'; % bungle Disp Rot wrap Hyb rNCT_K0_r rCT_K0_r split correc
 main.Normierung='k0_11'; % 'R1'; 'rCT_K0_r'; 'A0R1'; 'sqrtK_r' 'k0_11'
 main.rho='R1'; % KtR1 R1; 'A0R1'
 modelprops.RefLast='Malendowski'; %'Malendowski' 'ES'
-main.xBezug='1'; %n..normalisiert; d..differenz zut Refwert
+main.xBezug='n'; %n..normalisiert; d..differenz zut Refwert
 modelprops.alphaDRW=1;
 %modelprops.alphaH=NaN;
 
 modelprops.followsigma=true;
 
 
-epsils={0.01};
-numofelms={10};
+%epsils={0.005};
+%numofelms={200};
 eltypes={'B32OS','B32OSH'};%  eltypes={'B31','B31H','B31OS', 'B31OSH','B32','B32H','B32OS', 'B32OSH','B33','B33H'};
 
 for l=1:numel(epsils)
  modelprops.epsilon = cell2mat(epsils(l));
- modelprops.lambda = 0:modelprops.epsilon:1.1;
+ modelprops.lambda = 0:modelprops.epsilon:(1.8/1.74581005586592);
  for j=1:numel(numofelms)
   modelprops.numofelm = cell2mat(numofelms(j));
   for i=1:numel(eltypes)

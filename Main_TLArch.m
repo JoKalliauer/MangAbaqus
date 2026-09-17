@@ -67,7 +67,7 @@
   modelprops.sortJKeigval=1; %1..closest to zero, -1 ..most negative one
   main.xBezug='1'; %n..normalisiert; d..differenz zu Refwert; 1...Abaqus-Lambda; s...Stepnumber; i..individual
 
-eltypes={'B32'};
+eltypes={'B32','B32H'};
 for i=1:numel(eltypes)
  modelprops.elementtype = char(eltypes(i));
  main.colorshift=3*i-3;

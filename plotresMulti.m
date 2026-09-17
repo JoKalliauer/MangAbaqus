@@ -359,7 +359,7 @@ elseif strcmp(xBezug,'P')
  xPlot0=xValload0(1:end);%x=lambda(3:end)
  xPlot=xValload0(2:end);%x=lambda(3:end)
  myxlabelload=xlabelload;
- FullxPlot0=model.fulllambda(1:end-3);%different from xPlot0 if lambda(1)>>epsil
+ FullxPlot0=[0;model.fullload(1:end-3)];%different from xPlot0 if lambda(1)>>epsil
 elseif strcmp(xBezug,'i') %Abaqus-Lambda
  xPlot0=model.lambdainput(1:end)/main.xBezugNr; %xValfullload0
  xPlot=xPlot0(2:end);%model.fulllambda(1:end); %xValfullload0
@@ -841,7 +841,7 @@ end
    grid on
    grid minor
   end
-  %ylim([-30,30])
+  ylim([-30,30])
   if model.savefigures ~= 2
    title(modelfilename)
   end
@@ -1504,17 +1504,19 @@ end
    grid on
    grid minor
   end
-  ls=res(1).stability_limit(end);
+  ls=res(1).stability_limit(end)*xValfulllambda0Mult;
   x=xValload0;
   NrPlotVal=min(numel(x),NrLoad0);
-  xlam=model.fulllambda(1:NrPlotVal);
+  %xlam=model.fulllambda(1:NrPlotVal);
+  xlam=FullxPlot0(1:NrPlotVal);
   y4=transpose(real(model.fullEV(k3,1:NrPlotVal)))-(ls-xlam(:))/ls;
   plot(xlam,y4,'LineStyle','-','Marker','none','LineWidth',1.5,'Color',colJK);
-  xlabel(xlabelload,'Interpreter','latex');
+  %xlabel(xlabelload,'Interpreter','latex');
+  xlabel(myxlabelload,'Interpreter','latex')
   ylabel('EW-$\frac{\lambda_S-\lambda}{\lambda_S}$','Interpreter','latex');
-  if main.closall==true
+  %if main.closall==true
    title(modelfilename,'Interpreter','none')
-  end
+  %end
   if model.savefigures==true
    print('-dsvg',strcat('Output/Figures/SVG/',modelfilename,'_LAM37.svg'))
    print('-dpng',strcat('Output/Figures/PNG/',modelfilename,'_LAM37.png'))
@@ -4117,6 +4119,7 @@ fignr=947;% (43)
   if main.savefigures==true
    dianame=strcat(modelfilename,'Energieverhaltnis',num2str(fignr));
    print('-dpdf',strcat('Output/Figures/PDF/',dianame,'.pdf'),'-fillpage')
+   print('-dpng',strcat('Output/Figures/PNG/',dianame,'.png'))
   end
  end
 
@@ -4161,7 +4164,7 @@ fignr=947;% (43)
   lastvalue=min(numel(y4),numel(fulllambda1));
   plot(fulllambda1(1:lastvalue),y4(1:lastvalue),'LineStyle','-','Marker',markJK,'LineWidth',1.5,'Color','red');%,'Color',colo);
   xlabel('$\lambda$','Interpreter','latex');
-  ylabel('$\frac{nonmembrane}{membrane+nonmembrane}$','Interpreter','latex');%/\det(\mathbf K_T)_0
+  ylabel('$model.EnergyBending vs model.EnergyMembrane$','Interpreter','latex');%/\det(\mathbf K_T)_0
   title(modelfilename,'Interpreter','none')
   %if k3==resEWs(1) && main.colorshift==0
    grid on

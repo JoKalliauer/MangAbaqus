@@ -38,7 +38,7 @@ if numel(Displ)<1
  else
   warning('Myprgm:Unexpected','unexpected behaviour')
  end
-elseif numel(Displ)==1
+elseif isscalar(Displ)
  warning('myPrgm:Sub:VARmissing','no disp data?')
  displacementsenable=false; 
 else
@@ -305,7 +305,10 @@ for ilambda = 1:f
   Kt11=0*KT;
  end
  % 2.
- if displacementsenable
+ if (numel(Displ)<matches(ilambda)+1)
+     displacementsenable=false;
+ end
+ if (displacementsenable)*(numel(Displ)>matches(ilambda))
   dksi12 = sqrt((Displ{matches(ilambda)+1}-Displ{matches(ilambda)})'*(Displ{matches(ilambda)+1}-Displ{matches(ilambda)}));
  else
   dksi12 = NaN;

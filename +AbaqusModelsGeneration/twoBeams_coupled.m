@@ -18,8 +18,10 @@ function [filename,lambda,BC,Nodes,Elements,fullload,dofpNode]  = twoBeams_coupl
   lambda(1) = [];
  end
  
+
+ mycase=4;
  % pure SI units: Newtons, meters, Pascals, etc.
- filename = ['twoBeamsC-',elType,'-',num2str(numofelm(end)),'-len-',num2str(L),'-ecc-',num2str(ecc),'-loadfac-',num2str(loadFactor),'-eps',num2str(modelprops.epsilon)];
+ filename = ['twoBeamsC',num2str(mycase),'-',elType,'-',num2str(numofelm(end)),'-len-',num2str(L),'-ecc-',num2str(ecc),'-loadfac-',num2str(loadFactor),'-eps',num2str(modelprops.epsilon)];
  
  %% IPE400
  h = (400)*10^(-3); %[m]
@@ -30,15 +32,23 @@ function [filename,lambda,BC,Nodes,Elements,fullload,dofpNode]  = twoBeams_coupl
  if nargin<6
   ecc = 0.05; % eccectricity
  else
-  assert(numel(ecc)==1,'dimension of ecc must be one');
+  assert(isscalar(ecc),'dimension of ecc must be one');
  end
  
  %Iy = 2*(tf^3*b/12 + tf*b*(h/2)^2) + (h)^3*tw/12;
  
  %% Load
- P = loadFactor*500e3*2.170349; %[N] changed 2025-10-19
- M = P*ecc; % [N m?]
- fullload=lambda*P;
+% switch mycase
+%     case 1
+%  P = loadFactor*1398283; %[N] gehalten am Ende aus der Ebene
+%     case 2
+%  P = loadFactor*1085234; % [N] gem Medhi
+%     case 3
+%  P = loadFactor*730562;
+%     case 4
+%  P = loadFactor*524124;
+% end
+
  
 %% Finite Element Model
  
@@ -75,7 +85,11 @@ function [filename,lambda,BC,Nodes,Elements,fullload,dofpNode]  = twoBeams_coupl
  else
   error('MyProgram:Element','unknown Element')
  end
- BC = [
+
+ switch mycase
+    case 1
+ P = loadFactor*1398283; %[N] gehalten am Ende aus der Ebene
+  BC = [
   dofpNode*(rpLeft  - 1) + 1, 0;
   dofpNode*(rpLeft  - 1) + 2, 0;
   dofpNode*(rpLeft  - 1) + 3, 0;
@@ -83,8 +97,46 @@ function [filename,lambda,BC,Nodes,Elements,fullload,dofpNode]  = twoBeams_coupl
   dofpNode*(rpMiddle- 1) + 2, 0;
   dofpNode*(rpMiddle- 1) + 3, 0;
   dofpNode*(rpMiddle- 1) + 4, 0;
-  dofpNode*(rpRight - 1) + 3, 0;
-  dofpNode*(rpRight - 1) + 4, 0];
+  dofpNode*(rpRight - 1) + 2, 0;
+  dofpNode*(rpRight - 1) + 4, 0;
+ ];
+    case 2
+ P = loadFactor*1085234; % [N] gem Medhi
+  BC = [
+  dofpNode*(rpLeft  - 1) + 1, 0;
+  dofpNode*(rpLeft  - 1) + 2, 0;
+  dofpNode*(rpLeft  - 1) + 3, 0;
+  dofpNode*(rpLeft  - 1) + 4, 0;
+  dofpNode*(rpMiddle- 1) + 2, 0;
+  dofpNode*(rpMiddle- 1) + 3, 0;
+  dofpNode*(rpMiddle- 1) + 4, 0;
+  dofpNode*(rpRight - 1) + 4, 0;
+ ];
+    case 3
+ P = loadFactor*730562;
+  BC = [
+  dofpNode*(rpLeft  - 1) + 1, 0;
+  dofpNode*(rpLeft  - 1) + 2, 0;
+  dofpNode*(rpLeft  - 1) + 3, 0;
+  dofpNode*(rpLeft  - 1) + 4, 0;
+  dofpNode*(rpMiddle- 1) + 2, 0;
+  dofpNode*(rpMiddle- 1) + 3, 0;
+  dofpNode*(rpMiddle- 1) + 4, 0;
+ ];
+    case 4
+ P = loadFactor*524124;
+  BC = [
+  dofpNode*(rpLeft  - 1) + 1, 0;
+  dofpNode*(rpLeft  - 1) + 2, 0;
+  dofpNode*(rpLeft  - 1) + 3, 0;
+  dofpNode*(rpLeft  - 1) + 4, 0;
+  dofpNode*(rpMiddle- 1) + 2, 0;
+  dofpNode*(rpMiddle- 1) + 3, 0;
+ ];
+ end
+  M = P*ecc; % [N m?]
+ fullload=lambda*P;
+ 
  u1 = fopen([AbaqusRunsFolder,filename,'.inpData'],'w');
  if u1==-1
   warning('MyProgram:FileNotOpen','kann die Datei nicht oeffnen')
@@ -122,7 +174,6 @@ function [filename,lambda,BC,Nodes,Elements,fullload,dofpNode]  = twoBeams_coupl
   fprintf(u1,[num2str(rpLeft),'\n']);
   fprintf(u1,'*Nset, nset=Mitte, instance=Part-1-1\n');
   fprintf(u1,[num2str(rpMiddle),', ',num2str(midnode2),'\n']);
-% <<<<<<< HEAD
   fprintf(u1,'*Nset, nset=MomemntMitte, instance=Part-1-1\n');
   fprintf(u1,[num2str(midnode2),'\n']);
   fprintf(u1,'*Nset, nset=ForceMitte, instance=Part-1-1\n');
@@ -130,19 +181,7 @@ function [filename,lambda,BC,Nodes,Elements,fullload,dofpNode]  = twoBeams_coupl
   fprintf(u1,'*Nset, nset=rightend, instance=Part-1-1\n');
   fprintf(u1,[num2str(rpRight),'\n']);
   
-%   fprintf(u1,'*Element,Type=CONN3D2, Elset=connector\n');
-%   fprintf(u1,'%d, Part-1-1.%d, Part-1-1.%d\n',[size(Elements,1)+1,midnode1,midnode2]);
-%   fprintf(u1,'*Connector Section, Elset=connector\n');
-%   fprintf(u1,'JOIN\n');
-% =======
-%   fprintf(u1,'*Nset, nset=rightend, instance=Part-1-1\n');
-%   fprintf(u1,[num2str(rpRight),'\n']);
-%   
-%   fprintf(u1,'*Element,Type=CONN3D2, Elset=connector\n');
-%   fprintf(u1,'%d, Part-1-1.%d, Part-1-1.%d\n',[size(Elements,1)+1,midnode1,midnode2]);
-%   fprintf(u1,'*Connector Section, Elset=connector\n');
-%   fprintf(u1,'JOIN\n');
-% >>>>>>> c8d007979d050d2fdcd2c9ed43fa8f6b3bcff9d2
+
   
   fprintf(u1,'*End Assembly\n');
   
@@ -160,9 +199,15 @@ function [filename,lambda,BC,Nodes,Elements,fullload,dofpNode]  = twoBeams_coupl
   fprintf(u1,'leftend,  4, 4\n');
   fprintf(u1,'Mitte,  2, 2\n');
   fprintf(u1,'Mitte,  3, 3\n');
+  if mycase<=3
   fprintf(u1,'Mitte,  4, 4\n');
-  fprintf(u1,'rightend,  3, 3\n');
+  end
+  if mycase<=2
   fprintf(u1,'rightend,  4, 4\n');
+  end
+if mycase<=1
+  fprintf(u1,'rightend,  4, 4\n');
+end
   
   u3 = fopen([AbaqusRunsFolder,filename,'.inp'],'w');
   

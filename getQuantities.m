@@ -105,7 +105,7 @@ if ~isnan(diff) && diff>limit
   r0=NaN*r0;
   dsdksi=NaN;
  else
-  assert(diff<=limit,'norm(v) not equal sqrt(v*v) by %d',diff)%does not work with single precission
+  %assert(diff<=limit,'norm(v) not equal sqrt(v*v) by %d',diff)%does not work with single precission
  end
 end
 d2sdksi2 = (v'*a)/dsdksi;%sdd(14) or also at (tangential acceration)

@@ -38,7 +38,7 @@ function [filename,lambda,BC,Nodes,Elements,load,dofpNode]  = eccenCompressionBe
  if nargin<6
   ecc = 0.05; % eccectricity
  else
-  assert(numel(ecc)==1,'dimension of ecc must be one');
+  assert(isscalar(ecc),'dimension of ecc must be one');
  end
  ecc=ecc*MV;
  

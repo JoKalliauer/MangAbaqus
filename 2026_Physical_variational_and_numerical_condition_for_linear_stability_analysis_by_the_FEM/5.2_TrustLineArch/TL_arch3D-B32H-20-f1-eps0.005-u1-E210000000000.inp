@@ -1,0 +1,6729 @@
+*Include, input=TL_arch3D-B32H-20-f1-eps0.005-u1-E210000000000.inpData
+** ----------------------------------------------------------------
+*STEP, name=Lambda-1
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-2
+** 
+*Step, name=Step-2, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=NEW
+Part-1-1.1, PY, -22364.043748
+Part-1-1.2, PY, -22969.570947
+Part-1-1.3, PY, -23618.206858
+Part-1-1.4, PY, -24314.318840
+Part-1-1.5, PY, -25062.702324
+Part-1-1.6, PY, -25868.556521
+Part-1-1.7, PY, -26737.405757
+Part-1-1.8, PY, -27674.928964
+Part-1-1.9, PY, -28686.638340
+Part-1-1.10, PY, -29777.316267
+Part-1-1.11, PY, -30950.074990
+Part-1-1.12, PY, -32204.847579
+Part-1-1.13, PY, -33536.064957
+Part-1-1.14, PY, -34929.265235
+Part-1-1.15, PY, -36356.522117
+Part-1-1.16, PY, -37771.065756
+Part-1-1.17, PY, -39102.563515
+Part-1-1.18, PY, -40256.291649
+Part-1-1.19, PY, -41121.027279
+Part-1-1.20, PY, -41589.456095
+Part-1-1.21, PY, -41589.456095
+Part-1-1.22, PY, -41121.027279
+Part-1-1.23, PY, -40256.291649
+Part-1-1.24, PY, -39102.563515
+Part-1-1.25, PY, -37771.065756
+Part-1-1.26, PY, -36356.522117
+Part-1-1.27, PY, -34929.265235
+Part-1-1.28, PY, -33536.064957
+Part-1-1.29, PY, -32204.847579
+Part-1-1.30, PY, -30950.074990
+Part-1-1.31, PY, -29777.316267
+Part-1-1.32, PY, -28686.638340
+Part-1-1.33, PY, -27674.928964
+Part-1-1.34, PY, -26737.405757
+Part-1-1.35, PY, -25868.556521
+Part-1-1.36, PY, -25062.702324
+Part-1-1.37, PY, -24314.318840
+Part-1-1.38, PY, -23618.206858
+Part-1-1.39, PY, -22969.570947
+Part-1-1.40, PY, -22364.043748
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-3
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-4
+** 
+*Step, name=Step-4, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -44728.087495
+Part-1-1.2, PY, -45939.141895
+Part-1-1.3, PY, -47236.413715
+Part-1-1.4, PY, -48628.637681
+Part-1-1.5, PY, -50125.404648
+Part-1-1.6, PY, -51737.113041
+Part-1-1.7, PY, -53474.811513
+Part-1-1.8, PY, -55349.857929
+Part-1-1.9, PY, -57373.276679
+Part-1-1.10, PY, -59554.632533
+Part-1-1.11, PY, -61900.149980
+Part-1-1.12, PY, -64409.695159
+Part-1-1.13, PY, -67072.129914
+Part-1-1.14, PY, -69858.530469
+Part-1-1.15, PY, -72713.044235
+Part-1-1.16, PY, -75542.131512
+Part-1-1.17, PY, -78205.127029
+Part-1-1.18, PY, -80512.583299
+Part-1-1.19, PY, -82242.054558
+Part-1-1.20, PY, -83178.912190
+Part-1-1.21, PY, -83178.912190
+Part-1-1.22, PY, -82242.054558
+Part-1-1.23, PY, -80512.583299
+Part-1-1.24, PY, -78205.127029
+Part-1-1.25, PY, -75542.131512
+Part-1-1.26, PY, -72713.044235
+Part-1-1.27, PY, -69858.530469
+Part-1-1.28, PY, -67072.129914
+Part-1-1.29, PY, -64409.695159
+Part-1-1.30, PY, -61900.149980
+Part-1-1.31, PY, -59554.632533
+Part-1-1.32, PY, -57373.276679
+Part-1-1.33, PY, -55349.857929
+Part-1-1.34, PY, -53474.811513
+Part-1-1.35, PY, -51737.113041
+Part-1-1.36, PY, -50125.404648
+Part-1-1.37, PY, -48628.637681
+Part-1-1.38, PY, -47236.413715
+Part-1-1.39, PY, -45939.141895
+Part-1-1.40, PY, -44728.087495
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-5
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-6
+** 
+*Step, name=Step-6, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -67092.131243
+Part-1-1.2, PY, -68908.712842
+Part-1-1.3, PY, -70854.620573
+Part-1-1.4, PY, -72942.956521
+Part-1-1.5, PY, -75188.106972
+Part-1-1.6, PY, -77605.669562
+Part-1-1.7, PY, -80212.217270
+Part-1-1.8, PY, -83024.786893
+Part-1-1.9, PY, -86059.915019
+Part-1-1.10, PY, -89331.948800
+Part-1-1.11, PY, -92850.224969
+Part-1-1.12, PY, -96614.542738
+Part-1-1.13, PY, -100608.194871
+Part-1-1.14, PY, -104787.795704
+Part-1-1.15, PY, -109069.566352
+Part-1-1.16, PY, -113313.197268
+Part-1-1.17, PY, -117307.690544
+Part-1-1.18, PY, -120768.874948
+Part-1-1.19, PY, -123363.081837
+Part-1-1.20, PY, -124768.368286
+Part-1-1.21, PY, -124768.368286
+Part-1-1.22, PY, -123363.081837
+Part-1-1.23, PY, -120768.874948
+Part-1-1.24, PY, -117307.690544
+Part-1-1.25, PY, -113313.197268
+Part-1-1.26, PY, -109069.566352
+Part-1-1.27, PY, -104787.795704
+Part-1-1.28, PY, -100608.194871
+Part-1-1.29, PY, -96614.542738
+Part-1-1.30, PY, -92850.224969
+Part-1-1.31, PY, -89331.948800
+Part-1-1.32, PY, -86059.915019
+Part-1-1.33, PY, -83024.786893
+Part-1-1.34, PY, -80212.217270
+Part-1-1.35, PY, -77605.669562
+Part-1-1.36, PY, -75188.106972
+Part-1-1.37, PY, -72942.956521
+Part-1-1.38, PY, -70854.620573
+Part-1-1.39, PY, -68908.712842
+Part-1-1.40, PY, -67092.131243
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-7
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-8
+** 
+*Step, name=Step-8, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -89456.174991
+Part-1-1.2, PY, -91878.283790
+Part-1-1.3, PY, -94472.827430
+Part-1-1.4, PY, -97257.275361
+Part-1-1.5, PY, -100250.809296
+Part-1-1.6, PY, -103474.226082
+Part-1-1.7, PY, -106949.623026
+Part-1-1.8, PY, -110699.715857
+Part-1-1.9, PY, -114746.553358
+Part-1-1.10, PY, -119109.265067
+Part-1-1.11, PY, -123800.299959
+Part-1-1.12, PY, -128819.390318
+Part-1-1.13, PY, -134144.259829
+Part-1-1.14, PY, -139717.060938
+Part-1-1.15, PY, -145426.088470
+Part-1-1.16, PY, -151084.263024
+Part-1-1.17, PY, -156410.254059
+Part-1-1.18, PY, -161025.166598
+Part-1-1.19, PY, -164484.109116
+Part-1-1.20, PY, -166357.824381
+Part-1-1.21, PY, -166357.824381
+Part-1-1.22, PY, -164484.109116
+Part-1-1.23, PY, -161025.166598
+Part-1-1.24, PY, -156410.254059
+Part-1-1.25, PY, -151084.263024
+Part-1-1.26, PY, -145426.088470
+Part-1-1.27, PY, -139717.060938
+Part-1-1.28, PY, -134144.259829
+Part-1-1.29, PY, -128819.390318
+Part-1-1.30, PY, -123800.299959
+Part-1-1.31, PY, -119109.265067
+Part-1-1.32, PY, -114746.553358
+Part-1-1.33, PY, -110699.715857
+Part-1-1.34, PY, -106949.623026
+Part-1-1.35, PY, -103474.226082
+Part-1-1.36, PY, -100250.809296
+Part-1-1.37, PY, -97257.275361
+Part-1-1.38, PY, -94472.827430
+Part-1-1.39, PY, -91878.283790
+Part-1-1.40, PY, -89456.174991
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-9
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-10
+** 
+*Step, name=Step-10, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -111820.218739
+Part-1-1.2, PY, -114847.854737
+Part-1-1.3, PY, -118091.034288
+Part-1-1.4, PY, -121571.594202
+Part-1-1.5, PY, -125313.511620
+Part-1-1.6, PY, -129342.782603
+Part-1-1.7, PY, -133687.028783
+Part-1-1.8, PY, -138374.644821
+Part-1-1.9, PY, -143433.191698
+Part-1-1.10, PY, -148886.581334
+Part-1-1.11, PY, -154750.374949
+Part-1-1.12, PY, -161024.237897
+Part-1-1.13, PY, -167680.324786
+Part-1-1.14, PY, -174646.326173
+Part-1-1.15, PY, -181782.610587
+Part-1-1.16, PY, -188855.328780
+Part-1-1.17, PY, -195512.817574
+Part-1-1.18, PY, -201281.458247
+Part-1-1.19, PY, -205605.136395
+Part-1-1.20, PY, -207947.280476
+Part-1-1.21, PY, -207947.280476
+Part-1-1.22, PY, -205605.136395
+Part-1-1.23, PY, -201281.458247
+Part-1-1.24, PY, -195512.817574
+Part-1-1.25, PY, -188855.328780
+Part-1-1.26, PY, -181782.610587
+Part-1-1.27, PY, -174646.326173
+Part-1-1.28, PY, -167680.324786
+Part-1-1.29, PY, -161024.237897
+Part-1-1.30, PY, -154750.374949
+Part-1-1.31, PY, -148886.581334
+Part-1-1.32, PY, -143433.191698
+Part-1-1.33, PY, -138374.644821
+Part-1-1.34, PY, -133687.028783
+Part-1-1.35, PY, -129342.782603
+Part-1-1.36, PY, -125313.511620
+Part-1-1.37, PY, -121571.594202
+Part-1-1.38, PY, -118091.034288
+Part-1-1.39, PY, -114847.854737
+Part-1-1.40, PY, -111820.218739
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-11
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-12
+** 
+*Step, name=Step-12, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -134184.262486
+Part-1-1.2, PY, -137817.425685
+Part-1-1.3, PY, -141709.241145
+Part-1-1.4, PY, -145885.913042
+Part-1-1.5, PY, -150376.213944
+Part-1-1.6, PY, -155211.339123
+Part-1-1.7, PY, -160424.434539
+Part-1-1.8, PY, -166049.573786
+Part-1-1.9, PY, -172119.830037
+Part-1-1.10, PY, -178663.897600
+Part-1-1.11, PY, -185700.449939
+Part-1-1.12, PY, -193229.085476
+Part-1-1.13, PY, -201216.389743
+Part-1-1.14, PY, -209575.591407
+Part-1-1.15, PY, -218139.132705
+Part-1-1.16, PY, -226626.394536
+Part-1-1.17, PY, -234615.381088
+Part-1-1.18, PY, -241537.749897
+Part-1-1.19, PY, -246726.163674
+Part-1-1.20, PY, -249536.736571
+Part-1-1.21, PY, -249536.736571
+Part-1-1.22, PY, -246726.163674
+Part-1-1.23, PY, -241537.749897
+Part-1-1.24, PY, -234615.381088
+Part-1-1.25, PY, -226626.394536
+Part-1-1.26, PY, -218139.132705
+Part-1-1.27, PY, -209575.591407
+Part-1-1.28, PY, -201216.389743
+Part-1-1.29, PY, -193229.085476
+Part-1-1.30, PY, -185700.449939
+Part-1-1.31, PY, -178663.897600
+Part-1-1.32, PY, -172119.830037
+Part-1-1.33, PY, -166049.573786
+Part-1-1.34, PY, -160424.434539
+Part-1-1.35, PY, -155211.339123
+Part-1-1.36, PY, -150376.213944
+Part-1-1.37, PY, -145885.913042
+Part-1-1.38, PY, -141709.241145
+Part-1-1.39, PY, -137817.425685
+Part-1-1.40, PY, -134184.262486
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-13
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-14
+** 
+*Step, name=Step-14, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -156548.306234
+Part-1-1.2, PY, -160786.996632
+Part-1-1.3, PY, -165327.448003
+Part-1-1.4, PY, -170200.231883
+Part-1-1.5, PY, -175438.916268
+Part-1-1.6, PY, -181079.895644
+Part-1-1.7, PY, -187161.840296
+Part-1-1.8, PY, -193724.502750
+Part-1-1.9, PY, -200806.468377
+Part-1-1.10, PY, -208441.213867
+Part-1-1.11, PY, -216650.524929
+Part-1-1.12, PY, -225433.933056
+Part-1-1.13, PY, -234752.454700
+Part-1-1.14, PY, -244504.856642
+Part-1-1.15, PY, -254495.654822
+Part-1-1.16, PY, -264397.460292
+Part-1-1.17, PY, -273717.944603
+Part-1-1.18, PY, -281794.041546
+Part-1-1.19, PY, -287847.190953
+Part-1-1.20, PY, -291126.192666
+Part-1-1.21, PY, -291126.192666
+Part-1-1.22, PY, -287847.190953
+Part-1-1.23, PY, -281794.041546
+Part-1-1.24, PY, -273717.944603
+Part-1-1.25, PY, -264397.460292
+Part-1-1.26, PY, -254495.654822
+Part-1-1.27, PY, -244504.856642
+Part-1-1.28, PY, -234752.454700
+Part-1-1.29, PY, -225433.933056
+Part-1-1.30, PY, -216650.524929
+Part-1-1.31, PY, -208441.213867
+Part-1-1.32, PY, -200806.468377
+Part-1-1.33, PY, -193724.502750
+Part-1-1.34, PY, -187161.840296
+Part-1-1.35, PY, -181079.895644
+Part-1-1.36, PY, -175438.916268
+Part-1-1.37, PY, -170200.231883
+Part-1-1.38, PY, -165327.448003
+Part-1-1.39, PY, -160786.996632
+Part-1-1.40, PY, -156548.306234
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-15
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-16
+** 
+*Step, name=Step-16, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -178912.349982
+Part-1-1.2, PY, -183756.567579
+Part-1-1.3, PY, -188945.654860
+Part-1-1.4, PY, -194514.550723
+Part-1-1.5, PY, -200501.618592
+Part-1-1.6, PY, -206948.452164
+Part-1-1.7, PY, -213899.246052
+Part-1-1.8, PY, -221399.431714
+Part-1-1.9, PY, -229493.106716
+Part-1-1.10, PY, -238218.530134
+Part-1-1.11, PY, -247600.599919
+Part-1-1.12, PY, -257638.780635
+Part-1-1.13, PY, -268288.519657
+Part-1-1.14, PY, -279434.121877
+Part-1-1.15, PY, -290852.176940
+Part-1-1.16, PY, -302168.526047
+Part-1-1.17, PY, -312820.508118
+Part-1-1.18, PY, -322050.333195
+Part-1-1.19, PY, -328968.218232
+Part-1-1.20, PY, -332715.648761
+Part-1-1.21, PY, -332715.648761
+Part-1-1.22, PY, -328968.218232
+Part-1-1.23, PY, -322050.333195
+Part-1-1.24, PY, -312820.508118
+Part-1-1.25, PY, -302168.526047
+Part-1-1.26, PY, -290852.176940
+Part-1-1.27, PY, -279434.121877
+Part-1-1.28, PY, -268288.519657
+Part-1-1.29, PY, -257638.780635
+Part-1-1.30, PY, -247600.599919
+Part-1-1.31, PY, -238218.530134
+Part-1-1.32, PY, -229493.106716
+Part-1-1.33, PY, -221399.431714
+Part-1-1.34, PY, -213899.246052
+Part-1-1.35, PY, -206948.452164
+Part-1-1.36, PY, -200501.618592
+Part-1-1.37, PY, -194514.550723
+Part-1-1.38, PY, -188945.654860
+Part-1-1.39, PY, -183756.567579
+Part-1-1.40, PY, -178912.349982
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-17
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-18
+** 
+*Step, name=Step-18, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -201276.393729
+Part-1-1.2, PY, -206726.138527
+Part-1-1.3, PY, -212563.861718
+Part-1-1.4, PY, -218828.869563
+Part-1-1.5, PY, -225564.320916
+Part-1-1.6, PY, -232817.008685
+Part-1-1.7, PY, -240636.651809
+Part-1-1.8, PY, -249074.360679
+Part-1-1.9, PY, -258179.745056
+Part-1-1.10, PY, -267995.846401
+Part-1-1.11, PY, -278550.674908
+Part-1-1.12, PY, -289843.628215
+Part-1-1.13, PY, -301824.584614
+Part-1-1.14, PY, -314363.387111
+Part-1-1.15, PY, -327208.699057
+Part-1-1.16, PY, -339939.591803
+Part-1-1.17, PY, -351923.071632
+Part-1-1.18, PY, -362306.624845
+Part-1-1.19, PY, -370089.245511
+Part-1-1.20, PY, -374305.104857
+Part-1-1.21, PY, -374305.104857
+Part-1-1.22, PY, -370089.245511
+Part-1-1.23, PY, -362306.624845
+Part-1-1.24, PY, -351923.071632
+Part-1-1.25, PY, -339939.591803
+Part-1-1.26, PY, -327208.699057
+Part-1-1.27, PY, -314363.387111
+Part-1-1.28, PY, -301824.584614
+Part-1-1.29, PY, -289843.628215
+Part-1-1.30, PY, -278550.674908
+Part-1-1.31, PY, -267995.846401
+Part-1-1.32, PY, -258179.745056
+Part-1-1.33, PY, -249074.360679
+Part-1-1.34, PY, -240636.651809
+Part-1-1.35, PY, -232817.008685
+Part-1-1.36, PY, -225564.320916
+Part-1-1.37, PY, -218828.869563
+Part-1-1.38, PY, -212563.861718
+Part-1-1.39, PY, -206726.138527
+Part-1-1.40, PY, -201276.393729
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-19
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-20
+** 
+*Step, name=Step-20, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -223640.437477
+Part-1-1.2, PY, -229695.709474
+Part-1-1.3, PY, -236182.068575
+Part-1-1.4, PY, -243143.188404
+Part-1-1.5, PY, -250627.023240
+Part-1-1.6, PY, -258685.565205
+Part-1-1.7, PY, -267374.057565
+Part-1-1.8, PY, -276749.289643
+Part-1-1.9, PY, -286866.383395
+Part-1-1.10, PY, -297773.162667
+Part-1-1.11, PY, -309500.749898
+Part-1-1.12, PY, -322048.475794
+Part-1-1.13, PY, -335360.649572
+Part-1-1.14, PY, -349292.652346
+Part-1-1.15, PY, -363565.221175
+Part-1-1.16, PY, -377710.657559
+Part-1-1.17, PY, -391025.635147
+Part-1-1.18, PY, -402562.916494
+Part-1-1.19, PY, -411210.272789
+Part-1-1.20, PY, -415894.560952
+Part-1-1.21, PY, -415894.560952
+Part-1-1.22, PY, -411210.272789
+Part-1-1.23, PY, -402562.916494
+Part-1-1.24, PY, -391025.635147
+Part-1-1.25, PY, -377710.657559
+Part-1-1.26, PY, -363565.221175
+Part-1-1.27, PY, -349292.652346
+Part-1-1.28, PY, -335360.649572
+Part-1-1.29, PY, -322048.475794
+Part-1-1.30, PY, -309500.749898
+Part-1-1.31, PY, -297773.162667
+Part-1-1.32, PY, -286866.383395
+Part-1-1.33, PY, -276749.289643
+Part-1-1.34, PY, -267374.057565
+Part-1-1.35, PY, -258685.565205
+Part-1-1.36, PY, -250627.023240
+Part-1-1.37, PY, -243143.188404
+Part-1-1.38, PY, -236182.068575
+Part-1-1.39, PY, -229695.709474
+Part-1-1.40, PY, -223640.437477
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-21
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-22
+** 
+*Step, name=Step-22, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -246004.481225
+Part-1-1.2, PY, -252665.280422
+Part-1-1.3, PY, -259800.275433
+Part-1-1.4, PY, -267457.507244
+Part-1-1.5, PY, -275689.725564
+Part-1-1.6, PY, -284554.121726
+Part-1-1.7, PY, -294111.463322
+Part-1-1.8, PY, -304424.218607
+Part-1-1.9, PY, -315553.021735
+Part-1-1.10, PY, -327550.478934
+Part-1-1.11, PY, -340450.824888
+Part-1-1.12, PY, -354253.323373
+Part-1-1.13, PY, -368896.714529
+Part-1-1.14, PY, -384221.917580
+Part-1-1.15, PY, -399921.743292
+Part-1-1.16, PY, -415481.723315
+Part-1-1.17, PY, -430128.198662
+Part-1-1.18, PY, -442819.208144
+Part-1-1.19, PY, -452331.300068
+Part-1-1.20, PY, -457484.017047
+Part-1-1.21, PY, -457484.017047
+Part-1-1.22, PY, -452331.300068
+Part-1-1.23, PY, -442819.208144
+Part-1-1.24, PY, -430128.198662
+Part-1-1.25, PY, -415481.723315
+Part-1-1.26, PY, -399921.743292
+Part-1-1.27, PY, -384221.917580
+Part-1-1.28, PY, -368896.714529
+Part-1-1.29, PY, -354253.323373
+Part-1-1.30, PY, -340450.824888
+Part-1-1.31, PY, -327550.478934
+Part-1-1.32, PY, -315553.021735
+Part-1-1.33, PY, -304424.218607
+Part-1-1.34, PY, -294111.463322
+Part-1-1.35, PY, -284554.121726
+Part-1-1.36, PY, -275689.725564
+Part-1-1.37, PY, -267457.507244
+Part-1-1.38, PY, -259800.275433
+Part-1-1.39, PY, -252665.280422
+Part-1-1.40, PY, -246004.481225
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-23
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-24
+** 
+*Step, name=Step-24, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -268368.524973
+Part-1-1.2, PY, -275634.851369
+Part-1-1.3, PY, -283418.482291
+Part-1-1.4, PY, -291771.826084
+Part-1-1.5, PY, -300752.427888
+Part-1-1.6, PY, -310422.678246
+Part-1-1.7, PY, -320848.869078
+Part-1-1.8, PY, -332099.147572
+Part-1-1.9, PY, -344239.660074
+Part-1-1.10, PY, -357327.795201
+Part-1-1.11, PY, -371400.899878
+Part-1-1.12, PY, -386458.170953
+Part-1-1.13, PY, -402432.779486
+Part-1-1.14, PY, -419151.182815
+Part-1-1.15, PY, -436278.265410
+Part-1-1.16, PY, -453252.789071
+Part-1-1.17, PY, -469230.762176
+Part-1-1.18, PY, -483075.499793
+Part-1-1.19, PY, -493452.327347
+Part-1-1.20, PY, -499073.473142
+Part-1-1.21, PY, -499073.473142
+Part-1-1.22, PY, -493452.327347
+Part-1-1.23, PY, -483075.499793
+Part-1-1.24, PY, -469230.762176
+Part-1-1.25, PY, -453252.789071
+Part-1-1.26, PY, -436278.265410
+Part-1-1.27, PY, -419151.182815
+Part-1-1.28, PY, -402432.779486
+Part-1-1.29, PY, -386458.170953
+Part-1-1.30, PY, -371400.899878
+Part-1-1.31, PY, -357327.795201
+Part-1-1.32, PY, -344239.660074
+Part-1-1.33, PY, -332099.147572
+Part-1-1.34, PY, -320848.869078
+Part-1-1.35, PY, -310422.678246
+Part-1-1.36, PY, -300752.427888
+Part-1-1.37, PY, -291771.826084
+Part-1-1.38, PY, -283418.482291
+Part-1-1.39, PY, -275634.851369
+Part-1-1.40, PY, -268368.524973
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-25
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-26
+** 
+*Step, name=Step-26, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -290732.568720
+Part-1-1.2, PY, -298604.422317
+Part-1-1.3, PY, -307036.689148
+Part-1-1.4, PY, -316086.144925
+Part-1-1.5, PY, -325815.130212
+Part-1-1.6, PY, -336291.234767
+Part-1-1.7, PY, -347586.274835
+Part-1-1.8, PY, -359774.076536
+Part-1-1.9, PY, -372926.298414
+Part-1-1.10, PY, -387105.111468
+Part-1-1.11, PY, -402350.974868
+Part-1-1.12, PY, -418663.018532
+Part-1-1.13, PY, -435968.844443
+Part-1-1.14, PY, -454080.448050
+Part-1-1.15, PY, -472634.787527
+Part-1-1.16, PY, -491023.854827
+Part-1-1.17, PY, -508333.325691
+Part-1-1.18, PY, -523331.791443
+Part-1-1.19, PY, -534573.354626
+Part-1-1.20, PY, -540662.929237
+Part-1-1.21, PY, -540662.929237
+Part-1-1.22, PY, -534573.354626
+Part-1-1.23, PY, -523331.791443
+Part-1-1.24, PY, -508333.325691
+Part-1-1.25, PY, -491023.854827
+Part-1-1.26, PY, -472634.787527
+Part-1-1.27, PY, -454080.448050
+Part-1-1.28, PY, -435968.844443
+Part-1-1.29, PY, -418663.018532
+Part-1-1.30, PY, -402350.974868
+Part-1-1.31, PY, -387105.111468
+Part-1-1.32, PY, -372926.298414
+Part-1-1.33, PY, -359774.076536
+Part-1-1.34, PY, -347586.274835
+Part-1-1.35, PY, -336291.234767
+Part-1-1.36, PY, -325815.130212
+Part-1-1.37, PY, -316086.144925
+Part-1-1.38, PY, -307036.689148
+Part-1-1.39, PY, -298604.422317
+Part-1-1.40, PY, -290732.568720
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-27
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-28
+** 
+*Step, name=Step-28, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -313096.612468
+Part-1-1.2, PY, -321573.993264
+Part-1-1.3, PY, -330654.896006
+Part-1-1.4, PY, -340400.463765
+Part-1-1.5, PY, -350877.832536
+Part-1-1.6, PY, -362159.791287
+Part-1-1.7, PY, -374323.680591
+Part-1-1.8, PY, -387449.005500
+Part-1-1.9, PY, -401612.936753
+Part-1-1.10, PY, -416882.427734
+Part-1-1.11, PY, -433301.049857
+Part-1-1.12, PY, -450867.866112
+Part-1-1.13, PY, -469504.909400
+Part-1-1.14, PY, -489009.713284
+Part-1-1.15, PY, -508991.309645
+Part-1-1.16, PY, -528794.920583
+Part-1-1.17, PY, -547435.889206
+Part-1-1.18, PY, -563588.083092
+Part-1-1.19, PY, -575694.381905
+Part-1-1.20, PY, -582252.385333
+Part-1-1.21, PY, -582252.385333
+Part-1-1.22, PY, -575694.381905
+Part-1-1.23, PY, -563588.083092
+Part-1-1.24, PY, -547435.889206
+Part-1-1.25, PY, -528794.920583
+Part-1-1.26, PY, -508991.309645
+Part-1-1.27, PY, -489009.713284
+Part-1-1.28, PY, -469504.909400
+Part-1-1.29, PY, -450867.866112
+Part-1-1.30, PY, -433301.049857
+Part-1-1.31, PY, -416882.427734
+Part-1-1.32, PY, -401612.936753
+Part-1-1.33, PY, -387449.005500
+Part-1-1.34, PY, -374323.680591
+Part-1-1.35, PY, -362159.791287
+Part-1-1.36, PY, -350877.832536
+Part-1-1.37, PY, -340400.463765
+Part-1-1.38, PY, -330654.896006
+Part-1-1.39, PY, -321573.993264
+Part-1-1.40, PY, -313096.612468
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-29
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-30
+** 
+*Step, name=Step-30, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -335460.656216
+Part-1-1.2, PY, -344543.564211
+Part-1-1.3, PY, -354273.102863
+Part-1-1.4, PY, -364714.782606
+Part-1-1.5, PY, -375940.534861
+Part-1-1.6, PY, -388028.347808
+Part-1-1.7, PY, -401061.086348
+Part-1-1.8, PY, -415123.934464
+Part-1-1.9, PY, -430299.575093
+Part-1-1.10, PY, -446659.744001
+Part-1-1.11, PY, -464251.124847
+Part-1-1.12, PY, -483072.713691
+Part-1-1.13, PY, -503040.974357
+Part-1-1.14, PY, -523938.978519
+Part-1-1.15, PY, -545347.831762
+Part-1-1.16, PY, -566565.986339
+Part-1-1.17, PY, -586538.452721
+Part-1-1.18, PY, -603844.374741
+Part-1-1.19, PY, -616815.409184
+Part-1-1.20, PY, -623841.841428
+Part-1-1.21, PY, -623841.841428
+Part-1-1.22, PY, -616815.409184
+Part-1-1.23, PY, -603844.374741
+Part-1-1.24, PY, -586538.452721
+Part-1-1.25, PY, -566565.986339
+Part-1-1.26, PY, -545347.831762
+Part-1-1.27, PY, -523938.978519
+Part-1-1.28, PY, -503040.974357
+Part-1-1.29, PY, -483072.713691
+Part-1-1.30, PY, -464251.124847
+Part-1-1.31, PY, -446659.744001
+Part-1-1.32, PY, -430299.575093
+Part-1-1.33, PY, -415123.934464
+Part-1-1.34, PY, -401061.086348
+Part-1-1.35, PY, -388028.347808
+Part-1-1.36, PY, -375940.534861
+Part-1-1.37, PY, -364714.782606
+Part-1-1.38, PY, -354273.102863
+Part-1-1.39, PY, -344543.564211
+Part-1-1.40, PY, -335460.656216
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-31
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-32
+** 
+*Step, name=Step-32, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -357824.699963
+Part-1-1.2, PY, -367513.135159
+Part-1-1.3, PY, -377891.309721
+Part-1-1.4, PY, -389029.101446
+Part-1-1.5, PY, -401003.237185
+Part-1-1.6, PY, -413896.904328
+Part-1-1.7, PY, -427798.492104
+Part-1-1.8, PY, -442798.863429
+Part-1-1.9, PY, -458986.213432
+Part-1-1.10, PY, -476437.060268
+Part-1-1.11, PY, -495201.199837
+Part-1-1.12, PY, -515277.561270
+Part-1-1.13, PY, -536577.039315
+Part-1-1.14, PY, -558868.243753
+Part-1-1.15, PY, -581704.353880
+Part-1-1.16, PY, -604337.052095
+Part-1-1.17, PY, -625641.016235
+Part-1-1.18, PY, -644100.666391
+Part-1-1.19, PY, -657936.436463
+Part-1-1.20, PY, -665431.297523
+Part-1-1.21, PY, -665431.297523
+Part-1-1.22, PY, -657936.436463
+Part-1-1.23, PY, -644100.666391
+Part-1-1.24, PY, -625641.016235
+Part-1-1.25, PY, -604337.052095
+Part-1-1.26, PY, -581704.353880
+Part-1-1.27, PY, -558868.243753
+Part-1-1.28, PY, -536577.039315
+Part-1-1.29, PY, -515277.561270
+Part-1-1.30, PY, -495201.199837
+Part-1-1.31, PY, -476437.060268
+Part-1-1.32, PY, -458986.213432
+Part-1-1.33, PY, -442798.863429
+Part-1-1.34, PY, -427798.492104
+Part-1-1.35, PY, -413896.904328
+Part-1-1.36, PY, -401003.237185
+Part-1-1.37, PY, -389029.101446
+Part-1-1.38, PY, -377891.309721
+Part-1-1.39, PY, -367513.135159
+Part-1-1.40, PY, -357824.699963
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-33
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-34
+** 
+*Step, name=Step-34, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -380188.743711
+Part-1-1.2, PY, -390482.706106
+Part-1-1.3, PY, -401509.516578
+Part-1-1.4, PY, -413343.420286
+Part-1-1.5, PY, -426065.939509
+Part-1-1.6, PY, -439765.460849
+Part-1-1.7, PY, -454535.897861
+Part-1-1.8, PY, -470473.792393
+Part-1-1.9, PY, -487672.851772
+Part-1-1.10, PY, -506214.376535
+Part-1-1.11, PY, -526151.274827
+Part-1-1.12, PY, -547482.408850
+Part-1-1.13, PY, -570113.104272
+Part-1-1.14, PY, -593797.508988
+Part-1-1.15, PY, -618060.875997
+Part-1-1.16, PY, -642108.117851
+Part-1-1.17, PY, -664743.579750
+Part-1-1.18, PY, -684356.958040
+Part-1-1.19, PY, -699057.463742
+Part-1-1.20, PY, -707020.753618
+Part-1-1.21, PY, -707020.753618
+Part-1-1.22, PY, -699057.463742
+Part-1-1.23, PY, -684356.958040
+Part-1-1.24, PY, -664743.579750
+Part-1-1.25, PY, -642108.117851
+Part-1-1.26, PY, -618060.875997
+Part-1-1.27, PY, -593797.508988
+Part-1-1.28, PY, -570113.104272
+Part-1-1.29, PY, -547482.408850
+Part-1-1.30, PY, -526151.274827
+Part-1-1.31, PY, -506214.376535
+Part-1-1.32, PY, -487672.851772
+Part-1-1.33, PY, -470473.792393
+Part-1-1.34, PY, -454535.897861
+Part-1-1.35, PY, -439765.460849
+Part-1-1.36, PY, -426065.939509
+Part-1-1.37, PY, -413343.420286
+Part-1-1.38, PY, -401509.516578
+Part-1-1.39, PY, -390482.706106
+Part-1-1.40, PY, -380188.743711
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-35
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-36
+** 
+*Step, name=Step-36, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -402552.787459
+Part-1-1.2, PY, -413452.277054
+Part-1-1.3, PY, -425127.723436
+Part-1-1.4, PY, -437657.739127
+Part-1-1.5, PY, -451128.641833
+Part-1-1.6, PY, -465634.017369
+Part-1-1.7, PY, -481273.303617
+Part-1-1.8, PY, -498148.721357
+Part-1-1.9, PY, -516359.490111
+Part-1-1.10, PY, -535991.692801
+Part-1-1.11, PY, -557101.349817
+Part-1-1.12, PY, -579687.256429
+Part-1-1.13, PY, -603649.169229
+Part-1-1.14, PY, -628726.774222
+Part-1-1.15, PY, -654417.398115
+Part-1-1.16, PY, -679879.183607
+Part-1-1.17, PY, -703846.143265
+Part-1-1.18, PY, -724613.249690
+Part-1-1.19, PY, -740178.491021
+Part-1-1.20, PY, -748610.209713
+Part-1-1.21, PY, -748610.209713
+Part-1-1.22, PY, -740178.491021
+Part-1-1.23, PY, -724613.249690
+Part-1-1.24, PY, -703846.143265
+Part-1-1.25, PY, -679879.183607
+Part-1-1.26, PY, -654417.398115
+Part-1-1.27, PY, -628726.774222
+Part-1-1.28, PY, -603649.169229
+Part-1-1.29, PY, -579687.256429
+Part-1-1.30, PY, -557101.349817
+Part-1-1.31, PY, -535991.692801
+Part-1-1.32, PY, -516359.490111
+Part-1-1.33, PY, -498148.721357
+Part-1-1.34, PY, -481273.303617
+Part-1-1.35, PY, -465634.017369
+Part-1-1.36, PY, -451128.641833
+Part-1-1.37, PY, -437657.739127
+Part-1-1.38, PY, -425127.723436
+Part-1-1.39, PY, -413452.277054
+Part-1-1.40, PY, -402552.787459
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-37
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-38
+** 
+*Step, name=Step-38, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -424916.831207
+Part-1-1.2, PY, -436421.848001
+Part-1-1.3, PY, -448745.930293
+Part-1-1.4, PY, -461972.057967
+Part-1-1.5, PY, -476191.344157
+Part-1-1.6, PY, -491502.573890
+Part-1-1.7, PY, -508010.709374
+Part-1-1.8, PY, -525823.650322
+Part-1-1.9, PY, -545046.128451
+Part-1-1.10, PY, -565769.009068
+Part-1-1.11, PY, -588051.424807
+Part-1-1.12, PY, -611892.104009
+Part-1-1.13, PY, -637185.234186
+Part-1-1.14, PY, -663656.039457
+Part-1-1.15, PY, -690773.920232
+Part-1-1.16, PY, -717650.249363
+Part-1-1.17, PY, -742948.706779
+Part-1-1.18, PY, -764869.541339
+Part-1-1.19, PY, -781299.518300
+Part-1-1.20, PY, -790199.665809
+Part-1-1.21, PY, -790199.665809
+Part-1-1.22, PY, -781299.518300
+Part-1-1.23, PY, -764869.541339
+Part-1-1.24, PY, -742948.706779
+Part-1-1.25, PY, -717650.249363
+Part-1-1.26, PY, -690773.920232
+Part-1-1.27, PY, -663656.039457
+Part-1-1.28, PY, -637185.234186
+Part-1-1.29, PY, -611892.104009
+Part-1-1.30, PY, -588051.424807
+Part-1-1.31, PY, -565769.009068
+Part-1-1.32, PY, -545046.128451
+Part-1-1.33, PY, -525823.650322
+Part-1-1.34, PY, -508010.709374
+Part-1-1.35, PY, -491502.573890
+Part-1-1.36, PY, -476191.344157
+Part-1-1.37, PY, -461972.057967
+Part-1-1.38, PY, -448745.930293
+Part-1-1.39, PY, -436421.848001
+Part-1-1.40, PY, -424916.831207
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-39
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-40
+** 
+*Step, name=Step-40, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -447280.874954
+Part-1-1.2, PY, -459391.418949
+Part-1-1.3, PY, -472364.137151
+Part-1-1.4, PY, -486286.376807
+Part-1-1.5, PY, -501254.046481
+Part-1-1.6, PY, -517371.130411
+Part-1-1.7, PY, -534748.115130
+Part-1-1.8, PY, -553498.579286
+Part-1-1.9, PY, -573732.766790
+Part-1-1.10, PY, -595546.325335
+Part-1-1.11, PY, -619001.499796
+Part-1-1.12, PY, -644096.951588
+Part-1-1.13, PY, -670721.299143
+Part-1-1.14, PY, -698585.304692
+Part-1-1.15, PY, -727130.442350
+Part-1-1.16, PY, -755421.315119
+Part-1-1.17, PY, -782051.270294
+Part-1-1.18, PY, -805125.832989
+Part-1-1.19, PY, -822420.545579
+Part-1-1.20, PY, -831789.121904
+Part-1-1.21, PY, -831789.121904
+Part-1-1.22, PY, -822420.545579
+Part-1-1.23, PY, -805125.832989
+Part-1-1.24, PY, -782051.270294
+Part-1-1.25, PY, -755421.315119
+Part-1-1.26, PY, -727130.442350
+Part-1-1.27, PY, -698585.304692
+Part-1-1.28, PY, -670721.299143
+Part-1-1.29, PY, -644096.951588
+Part-1-1.30, PY, -619001.499796
+Part-1-1.31, PY, -595546.325335
+Part-1-1.32, PY, -573732.766790
+Part-1-1.33, PY, -553498.579286
+Part-1-1.34, PY, -534748.115130
+Part-1-1.35, PY, -517371.130411
+Part-1-1.36, PY, -501254.046481
+Part-1-1.37, PY, -486286.376807
+Part-1-1.38, PY, -472364.137151
+Part-1-1.39, PY, -459391.418949
+Part-1-1.40, PY, -447280.874954
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-41
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-42
+** 
+*Step, name=Step-42, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -469644.918702
+Part-1-1.2, PY, -482360.989896
+Part-1-1.3, PY, -495982.344008
+Part-1-1.4, PY, -510600.695648
+Part-1-1.5, PY, -526316.748805
+Part-1-1.6, PY, -543239.686931
+Part-1-1.7, PY, -561485.520887
+Part-1-1.8, PY, -581173.508250
+Part-1-1.9, PY, -602419.405130
+Part-1-1.10, PY, -625323.641602
+Part-1-1.11, PY, -649951.574786
+Part-1-1.12, PY, -676301.799167
+Part-1-1.13, PY, -704257.364100
+Part-1-1.14, PY, -733514.569926
+Part-1-1.15, PY, -763486.964467
+Part-1-1.16, PY, -793192.380875
+Part-1-1.17, PY, -821153.833809
+Part-1-1.18, PY, -845382.124638
+Part-1-1.19, PY, -863541.572858
+Part-1-1.20, PY, -873378.577999
+Part-1-1.21, PY, -873378.577999
+Part-1-1.22, PY, -863541.572858
+Part-1-1.23, PY, -845382.124638
+Part-1-1.24, PY, -821153.833809
+Part-1-1.25, PY, -793192.380875
+Part-1-1.26, PY, -763486.964467
+Part-1-1.27, PY, -733514.569926
+Part-1-1.28, PY, -704257.364100
+Part-1-1.29, PY, -676301.799167
+Part-1-1.30, PY, -649951.574786
+Part-1-1.31, PY, -625323.641602
+Part-1-1.32, PY, -602419.405130
+Part-1-1.33, PY, -581173.508250
+Part-1-1.34, PY, -561485.520887
+Part-1-1.35, PY, -543239.686931
+Part-1-1.36, PY, -526316.748805
+Part-1-1.37, PY, -510600.695648
+Part-1-1.38, PY, -495982.344008
+Part-1-1.39, PY, -482360.989896
+Part-1-1.40, PY, -469644.918702
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-43
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-44
+** 
+*Step, name=Step-44, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -492008.962450
+Part-1-1.2, PY, -505330.560843
+Part-1-1.3, PY, -519600.550866
+Part-1-1.4, PY, -534915.014488
+Part-1-1.5, PY, -551379.451129
+Part-1-1.6, PY, -569108.243452
+Part-1-1.7, PY, -588222.926643
+Part-1-1.8, PY, -608848.437215
+Part-1-1.9, PY, -631106.043469
+Part-1-1.10, PY, -655100.957868
+Part-1-1.11, PY, -680901.649776
+Part-1-1.12, PY, -708506.646747
+Part-1-1.13, PY, -737793.429057
+Part-1-1.14, PY, -768443.835161
+Part-1-1.15, PY, -799843.486585
+Part-1-1.16, PY, -830963.446631
+Part-1-1.17, PY, -860256.397323
+Part-1-1.18, PY, -885638.416287
+Part-1-1.19, PY, -904662.600137
+Part-1-1.20, PY, -914968.034094
+Part-1-1.21, PY, -914968.034094
+Part-1-1.22, PY, -904662.600137
+Part-1-1.23, PY, -885638.416287
+Part-1-1.24, PY, -860256.397323
+Part-1-1.25, PY, -830963.446631
+Part-1-1.26, PY, -799843.486585
+Part-1-1.27, PY, -768443.835161
+Part-1-1.28, PY, -737793.429057
+Part-1-1.29, PY, -708506.646747
+Part-1-1.30, PY, -680901.649776
+Part-1-1.31, PY, -655100.957868
+Part-1-1.32, PY, -631106.043469
+Part-1-1.33, PY, -608848.437215
+Part-1-1.34, PY, -588222.926643
+Part-1-1.35, PY, -569108.243452
+Part-1-1.36, PY, -551379.451129
+Part-1-1.37, PY, -534915.014488
+Part-1-1.38, PY, -519600.550866
+Part-1-1.39, PY, -505330.560843
+Part-1-1.40, PY, -492008.962450
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-45
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-46
+** 
+*Step, name=Step-46, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -514373.006197
+Part-1-1.2, PY, -528300.131791
+Part-1-1.3, PY, -543218.757724
+Part-1-1.4, PY, -559229.333329
+Part-1-1.5, PY, -576442.153453
+Part-1-1.6, PY, -594976.799972
+Part-1-1.7, PY, -614960.332400
+Part-1-1.8, PY, -636523.366179
+Part-1-1.9, PY, -659792.681809
+Part-1-1.10, PY, -684878.274135
+Part-1-1.11, PY, -711851.724766
+Part-1-1.12, PY, -740711.494326
+Part-1-1.13, PY, -771329.494015
+Part-1-1.14, PY, -803373.100395
+Part-1-1.15, PY, -836200.008702
+Part-1-1.16, PY, -868734.512386
+Part-1-1.17, PY, -899358.960838
+Part-1-1.18, PY, -925894.707937
+Part-1-1.19, PY, -945783.627416
+Part-1-1.20, PY, -956557.490189
+Part-1-1.21, PY, -956557.490189
+Part-1-1.22, PY, -945783.627416
+Part-1-1.23, PY, -925894.707937
+Part-1-1.24, PY, -899358.960838
+Part-1-1.25, PY, -868734.512386
+Part-1-1.26, PY, -836200.008702
+Part-1-1.27, PY, -803373.100395
+Part-1-1.28, PY, -771329.494015
+Part-1-1.29, PY, -740711.494326
+Part-1-1.30, PY, -711851.724766
+Part-1-1.31, PY, -684878.274135
+Part-1-1.32, PY, -659792.681809
+Part-1-1.33, PY, -636523.366179
+Part-1-1.34, PY, -614960.332400
+Part-1-1.35, PY, -594976.799972
+Part-1-1.36, PY, -576442.153453
+Part-1-1.37, PY, -559229.333329
+Part-1-1.38, PY, -543218.757724
+Part-1-1.39, PY, -528300.131791
+Part-1-1.40, PY, -514373.006197
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-47
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-48
+** 
+*Step, name=Step-48, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -536737.049945
+Part-1-1.2, PY, -551269.702738
+Part-1-1.3, PY, -566836.964581
+Part-1-1.4, PY, -583543.652169
+Part-1-1.5, PY, -601504.855777
+Part-1-1.6, PY, -620845.356493
+Part-1-1.7, PY, -641697.738156
+Part-1-1.8, PY, -664198.295143
+Part-1-1.9, PY, -688479.320148
+Part-1-1.10, PY, -714655.590402
+Part-1-1.11, PY, -742801.799756
+Part-1-1.12, PY, -772916.341906
+Part-1-1.13, PY, -804865.558972
+Part-1-1.14, PY, -838302.365630
+Part-1-1.15, PY, -872556.530820
+Part-1-1.16, PY, -906505.578142
+Part-1-1.17, PY, -938461.524353
+Part-1-1.18, PY, -966150.999586
+Part-1-1.19, PY, -986904.654695
+Part-1-1.20, PY, -998146.946284
+Part-1-1.21, PY, -998146.946284
+Part-1-1.22, PY, -986904.654695
+Part-1-1.23, PY, -966150.999586
+Part-1-1.24, PY, -938461.524353
+Part-1-1.25, PY, -906505.578142
+Part-1-1.26, PY, -872556.530820
+Part-1-1.27, PY, -838302.365630
+Part-1-1.28, PY, -804865.558972
+Part-1-1.29, PY, -772916.341906
+Part-1-1.30, PY, -742801.799756
+Part-1-1.31, PY, -714655.590402
+Part-1-1.32, PY, -688479.320148
+Part-1-1.33, PY, -664198.295143
+Part-1-1.34, PY, -641697.738156
+Part-1-1.35, PY, -620845.356493
+Part-1-1.36, PY, -601504.855777
+Part-1-1.37, PY, -583543.652169
+Part-1-1.38, PY, -566836.964581
+Part-1-1.39, PY, -551269.702738
+Part-1-1.40, PY, -536737.049945
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-49
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-50
+** 
+*Step, name=Step-50, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -559101.093693
+Part-1-1.2, PY, -574239.273686
+Part-1-1.3, PY, -590455.171439
+Part-1-1.4, PY, -607857.971009
+Part-1-1.5, PY, -626567.558101
+Part-1-1.6, PY, -646713.913013
+Part-1-1.7, PY, -668435.143913
+Part-1-1.8, PY, -691873.224107
+Part-1-1.9, PY, -717165.958488
+Part-1-1.10, PY, -744432.906669
+Part-1-1.11, PY, -773751.874745
+Part-1-1.12, PY, -805121.189485
+Part-1-1.13, PY, -838401.623929
+Part-1-1.14, PY, -873231.630865
+Part-1-1.15, PY, -908913.052937
+Part-1-1.16, PY, -944276.643898
+Part-1-1.17, PY, -977564.087868
+Part-1-1.18, PY, -1006407.291236
+Part-1-1.19, PY, -1028025.681974
+Part-1-1.20, PY, -1039736.402380
+Part-1-1.21, PY, -1039736.402380
+Part-1-1.22, PY, -1028025.681974
+Part-1-1.23, PY, -1006407.291236
+Part-1-1.24, PY, -977564.087868
+Part-1-1.25, PY, -944276.643898
+Part-1-1.26, PY, -908913.052937
+Part-1-1.27, PY, -873231.630865
+Part-1-1.28, PY, -838401.623929
+Part-1-1.29, PY, -805121.189485
+Part-1-1.30, PY, -773751.874745
+Part-1-1.31, PY, -744432.906669
+Part-1-1.32, PY, -717165.958488
+Part-1-1.33, PY, -691873.224107
+Part-1-1.34, PY, -668435.143913
+Part-1-1.35, PY, -646713.913013
+Part-1-1.36, PY, -626567.558101
+Part-1-1.37, PY, -607857.971009
+Part-1-1.38, PY, -590455.171439
+Part-1-1.39, PY, -574239.273686
+Part-1-1.40, PY, -559101.093693
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-51
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-52
+** 
+*Step, name=Step-52, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -581465.137440
+Part-1-1.2, PY, -597208.844633
+Part-1-1.3, PY, -614073.378296
+Part-1-1.4, PY, -632172.289850
+Part-1-1.5, PY, -651630.260425
+Part-1-1.6, PY, -672582.469534
+Part-1-1.7, PY, -695172.549669
+Part-1-1.8, PY, -719548.153072
+Part-1-1.9, PY, -745852.596827
+Part-1-1.10, PY, -774210.222935
+Part-1-1.11, PY, -804701.949735
+Part-1-1.12, PY, -837326.037065
+Part-1-1.13, PY, -871937.688886
+Part-1-1.14, PY, -908160.896099
+Part-1-1.15, PY, -945269.575055
+Part-1-1.16, PY, -982047.709654
+Part-1-1.17, PY, -1016666.651382
+Part-1-1.18, PY, -1046663.582885
+Part-1-1.19, PY, -1069146.709253
+Part-1-1.20, PY, -1081325.858475
+Part-1-1.21, PY, -1081325.858475
+Part-1-1.22, PY, -1069146.709253
+Part-1-1.23, PY, -1046663.582885
+Part-1-1.24, PY, -1016666.651382
+Part-1-1.25, PY, -982047.709654
+Part-1-1.26, PY, -945269.575055
+Part-1-1.27, PY, -908160.896099
+Part-1-1.28, PY, -871937.688886
+Part-1-1.29, PY, -837326.037065
+Part-1-1.30, PY, -804701.949735
+Part-1-1.31, PY, -774210.222935
+Part-1-1.32, PY, -745852.596827
+Part-1-1.33, PY, -719548.153072
+Part-1-1.34, PY, -695172.549669
+Part-1-1.35, PY, -672582.469534
+Part-1-1.36, PY, -651630.260425
+Part-1-1.37, PY, -632172.289850
+Part-1-1.38, PY, -614073.378296
+Part-1-1.39, PY, -597208.844633
+Part-1-1.40, PY, -581465.137440
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-53
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-54
+** 
+*Step, name=Step-54, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -603829.181188
+Part-1-1.2, PY, -620178.415581
+Part-1-1.3, PY, -637691.585154
+Part-1-1.4, PY, -656486.608690
+Part-1-1.5, PY, -676692.962749
+Part-1-1.6, PY, -698451.026054
+Part-1-1.7, PY, -721909.955426
+Part-1-1.8, PY, -747223.082036
+Part-1-1.9, PY, -774539.235167
+Part-1-1.10, PY, -803987.539202
+Part-1-1.11, PY, -835652.024725
+Part-1-1.12, PY, -869530.884644
+Part-1-1.13, PY, -905473.753843
+Part-1-1.14, PY, -943090.161334
+Part-1-1.15, PY, -981626.097172
+Part-1-1.16, PY, -1019818.775410
+Part-1-1.17, PY, -1055769.214897
+Part-1-1.18, PY, -1086919.874535
+Part-1-1.19, PY, -1110267.736532
+Part-1-1.20, PY, -1122915.314570
+Part-1-1.21, PY, -1122915.314570
+Part-1-1.22, PY, -1110267.736532
+Part-1-1.23, PY, -1086919.874535
+Part-1-1.24, PY, -1055769.214897
+Part-1-1.25, PY, -1019818.775410
+Part-1-1.26, PY, -981626.097172
+Part-1-1.27, PY, -943090.161334
+Part-1-1.28, PY, -905473.753843
+Part-1-1.29, PY, -869530.884644
+Part-1-1.30, PY, -835652.024725
+Part-1-1.31, PY, -803987.539202
+Part-1-1.32, PY, -774539.235167
+Part-1-1.33, PY, -747223.082036
+Part-1-1.34, PY, -721909.955426
+Part-1-1.35, PY, -698451.026054
+Part-1-1.36, PY, -676692.962749
+Part-1-1.37, PY, -656486.608690
+Part-1-1.38, PY, -637691.585154
+Part-1-1.39, PY, -620178.415581
+Part-1-1.40, PY, -603829.181188
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-55
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-56
+** 
+*Step, name=Step-56, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -626193.224936
+Part-1-1.2, PY, -643147.986528
+Part-1-1.3, PY, -661309.792011
+Part-1-1.4, PY, -680800.927530
+Part-1-1.5, PY, -701755.665073
+Part-1-1.6, PY, -724319.582575
+Part-1-1.7, PY, -748647.361182
+Part-1-1.8, PY, -774898.011000
+Part-1-1.9, PY, -803225.873506
+Part-1-1.10, PY, -833764.855469
+Part-1-1.11, PY, -866602.099715
+Part-1-1.12, PY, -901735.732223
+Part-1-1.13, PY, -939009.818800
+Part-1-1.14, PY, -978019.426568
+Part-1-1.15, PY, -1017982.619290
+Part-1-1.16, PY, -1057589.841166
+Part-1-1.17, PY, -1094871.778412
+Part-1-1.18, PY, -1127176.166184
+Part-1-1.19, PY, -1151388.763810
+Part-1-1.20, PY, -1164504.770665
+Part-1-1.21, PY, -1164504.770665
+Part-1-1.22, PY, -1151388.763810
+Part-1-1.23, PY, -1127176.166184
+Part-1-1.24, PY, -1094871.778412
+Part-1-1.25, PY, -1057589.841166
+Part-1-1.26, PY, -1017982.619290
+Part-1-1.27, PY, -978019.426568
+Part-1-1.28, PY, -939009.818800
+Part-1-1.29, PY, -901735.732223
+Part-1-1.30, PY, -866602.099715
+Part-1-1.31, PY, -833764.855469
+Part-1-1.32, PY, -803225.873506
+Part-1-1.33, PY, -774898.011000
+Part-1-1.34, PY, -748647.361182
+Part-1-1.35, PY, -724319.582575
+Part-1-1.36, PY, -701755.665073
+Part-1-1.37, PY, -680800.927530
+Part-1-1.38, PY, -661309.792011
+Part-1-1.39, PY, -643147.986528
+Part-1-1.40, PY, -626193.224936
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-57
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-58
+** 
+*Step, name=Step-58, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -648557.268684
+Part-1-1.2, PY, -666117.557475
+Part-1-1.3, PY, -684927.998869
+Part-1-1.4, PY, -705115.246371
+Part-1-1.5, PY, -726818.367397
+Part-1-1.6, PY, -750188.139095
+Part-1-1.7, PY, -775384.766939
+Part-1-1.8, PY, -802572.939965
+Part-1-1.9, PY, -831912.511846
+Part-1-1.10, PY, -863542.171736
+Part-1-1.11, PY, -897552.174705
+Part-1-1.12, PY, -933940.579803
+Part-1-1.13, PY, -972545.883758
+Part-1-1.14, PY, -1012948.691803
+Part-1-1.15, PY, -1054339.141407
+Part-1-1.16, PY, -1095360.906922
+Part-1-1.17, PY, -1133974.341926
+Part-1-1.18, PY, -1167432.457833
+Part-1-1.19, PY, -1192509.791089
+Part-1-1.20, PY, -1206094.226760
+Part-1-1.21, PY, -1206094.226760
+Part-1-1.22, PY, -1192509.791089
+Part-1-1.23, PY, -1167432.457833
+Part-1-1.24, PY, -1133974.341926
+Part-1-1.25, PY, -1095360.906922
+Part-1-1.26, PY, -1054339.141407
+Part-1-1.27, PY, -1012948.691803
+Part-1-1.28, PY, -972545.883758
+Part-1-1.29, PY, -933940.579803
+Part-1-1.30, PY, -897552.174705
+Part-1-1.31, PY, -863542.171736
+Part-1-1.32, PY, -831912.511846
+Part-1-1.33, PY, -802572.939965
+Part-1-1.34, PY, -775384.766939
+Part-1-1.35, PY, -750188.139095
+Part-1-1.36, PY, -726818.367397
+Part-1-1.37, PY, -705115.246371
+Part-1-1.38, PY, -684927.998869
+Part-1-1.39, PY, -666117.557475
+Part-1-1.40, PY, -648557.268684
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-59
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-60
+** 
+*Step, name=Step-60, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -670921.312431
+Part-1-1.2, PY, -689087.128423
+Part-1-1.3, PY, -708546.205726
+Part-1-1.4, PY, -729429.565211
+Part-1-1.5, PY, -751881.069721
+Part-1-1.6, PY, -776056.695616
+Part-1-1.7, PY, -802122.172695
+Part-1-1.8, PY, -830247.868929
+Part-1-1.9, PY, -860599.150185
+Part-1-1.10, PY, -893319.488002
+Part-1-1.11, PY, -928502.249695
+Part-1-1.12, PY, -966145.427382
+Part-1-1.13, PY, -1006081.948715
+Part-1-1.14, PY, -1047877.957037
+Part-1-1.15, PY, -1090695.663525
+Part-1-1.16, PY, -1133131.972678
+Part-1-1.17, PY, -1173076.905441
+Part-1-1.18, PY, -1207688.749483
+Part-1-1.19, PY, -1233630.818368
+Part-1-1.20, PY, -1247683.682856
+Part-1-1.21, PY, -1247683.682856
+Part-1-1.22, PY, -1233630.818368
+Part-1-1.23, PY, -1207688.749483
+Part-1-1.24, PY, -1173076.905441
+Part-1-1.25, PY, -1133131.972678
+Part-1-1.26, PY, -1090695.663525
+Part-1-1.27, PY, -1047877.957037
+Part-1-1.28, PY, -1006081.948715
+Part-1-1.29, PY, -966145.427382
+Part-1-1.30, PY, -928502.249695
+Part-1-1.31, PY, -893319.488002
+Part-1-1.32, PY, -860599.150185
+Part-1-1.33, PY, -830247.868929
+Part-1-1.34, PY, -802122.172695
+Part-1-1.35, PY, -776056.695616
+Part-1-1.36, PY, -751881.069721
+Part-1-1.37, PY, -729429.565211
+Part-1-1.38, PY, -708546.205726
+Part-1-1.39, PY, -689087.128423
+Part-1-1.40, PY, -670921.312431
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-61
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-62
+** 
+*Step, name=Step-62, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -693285.356179
+Part-1-1.2, PY, -712056.699370
+Part-1-1.3, PY, -732164.412584
+Part-1-1.4, PY, -753743.884052
+Part-1-1.5, PY, -776943.772045
+Part-1-1.6, PY, -801925.252136
+Part-1-1.7, PY, -828859.578452
+Part-1-1.8, PY, -857922.797893
+Part-1-1.9, PY, -889285.788525
+Part-1-1.10, PY, -923096.804269
+Part-1-1.11, PY, -959452.324684
+Part-1-1.12, PY, -998350.274962
+Part-1-1.13, PY, -1039618.013672
+Part-1-1.14, PY, -1082807.222272
+Part-1-1.15, PY, -1127052.185642
+Part-1-1.16, PY, -1170903.038434
+Part-1-1.17, PY, -1212179.468956
+Part-1-1.18, PY, -1247945.041132
+Part-1-1.19, PY, -1274751.845647
+Part-1-1.20, PY, -1289273.138951
+Part-1-1.21, PY, -1289273.138951
+Part-1-1.22, PY, -1274751.845647
+Part-1-1.23, PY, -1247945.041132
+Part-1-1.24, PY, -1212179.468956
+Part-1-1.25, PY, -1170903.038434
+Part-1-1.26, PY, -1127052.185642
+Part-1-1.27, PY, -1082807.222272
+Part-1-1.28, PY, -1039618.013672
+Part-1-1.29, PY, -998350.274962
+Part-1-1.30, PY, -959452.324684
+Part-1-1.31, PY, -923096.804269
+Part-1-1.32, PY, -889285.788525
+Part-1-1.33, PY, -857922.797893
+Part-1-1.34, PY, -828859.578452
+Part-1-1.35, PY, -801925.252136
+Part-1-1.36, PY, -776943.772045
+Part-1-1.37, PY, -753743.884052
+Part-1-1.38, PY, -732164.412584
+Part-1-1.39, PY, -712056.699370
+Part-1-1.40, PY, -693285.356179
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-63
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-64
+** 
+*Step, name=Step-64, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -715649.399927
+Part-1-1.2, PY, -735026.270318
+Part-1-1.3, PY, -755782.619441
+Part-1-1.4, PY, -778058.202892
+Part-1-1.5, PY, -802006.474369
+Part-1-1.6, PY, -827793.808657
+Part-1-1.7, PY, -855596.984208
+Part-1-1.8, PY, -885597.726857
+Part-1-1.9, PY, -917972.426864
+Part-1-1.10, PY, -952874.120536
+Part-1-1.11, PY, -990402.399674
+Part-1-1.12, PY, -1030555.122541
+Part-1-1.13, PY, -1073154.078629
+Part-1-1.14, PY, -1117736.487507
+Part-1-1.15, PY, -1163408.707760
+Part-1-1.16, PY, -1208674.104190
+Part-1-1.17, PY, -1251282.032471
+Part-1-1.18, PY, -1288201.332782
+Part-1-1.19, PY, -1315872.872926
+Part-1-1.20, PY, -1330862.595046
+Part-1-1.21, PY, -1330862.595046
+Part-1-1.22, PY, -1315872.872926
+Part-1-1.23, PY, -1288201.332782
+Part-1-1.24, PY, -1251282.032471
+Part-1-1.25, PY, -1208674.104190
+Part-1-1.26, PY, -1163408.707760
+Part-1-1.27, PY, -1117736.487507
+Part-1-1.28, PY, -1073154.078629
+Part-1-1.29, PY, -1030555.122541
+Part-1-1.30, PY, -990402.399674
+Part-1-1.31, PY, -952874.120536
+Part-1-1.32, PY, -917972.426864
+Part-1-1.33, PY, -885597.726857
+Part-1-1.34, PY, -855596.984208
+Part-1-1.35, PY, -827793.808657
+Part-1-1.36, PY, -802006.474369
+Part-1-1.37, PY, -778058.202892
+Part-1-1.38, PY, -755782.619441
+Part-1-1.39, PY, -735026.270318
+Part-1-1.40, PY, -715649.399927
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-65
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-66
+** 
+*Step, name=Step-66, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -738013.443674
+Part-1-1.2, PY, -757995.841265
+Part-1-1.3, PY, -779400.826299
+Part-1-1.4, PY, -802372.521732
+Part-1-1.5, PY, -827069.176693
+Part-1-1.6, PY, -853662.365177
+Part-1-1.7, PY, -882334.389965
+Part-1-1.8, PY, -913272.655822
+Part-1-1.9, PY, -946659.065204
+Part-1-1.10, PY, -982651.436803
+Part-1-1.11, PY, -1021352.474664
+Part-1-1.12, PY, -1062759.970120
+Part-1-1.13, PY, -1106690.143586
+Part-1-1.14, PY, -1152665.752741
+Part-1-1.15, PY, -1199765.229877
+Part-1-1.16, PY, -1246445.169946
+Part-1-1.17, PY, -1290384.595985
+Part-1-1.18, PY, -1328457.624431
+Part-1-1.19, PY, -1356993.900205
+Part-1-1.20, PY, -1372452.051141
+Part-1-1.21, PY, -1372452.051141
+Part-1-1.22, PY, -1356993.900205
+Part-1-1.23, PY, -1328457.624431
+Part-1-1.24, PY, -1290384.595985
+Part-1-1.25, PY, -1246445.169946
+Part-1-1.26, PY, -1199765.229877
+Part-1-1.27, PY, -1152665.752741
+Part-1-1.28, PY, -1106690.143586
+Part-1-1.29, PY, -1062759.970120
+Part-1-1.30, PY, -1021352.474664
+Part-1-1.31, PY, -982651.436803
+Part-1-1.32, PY, -946659.065204
+Part-1-1.33, PY, -913272.655822
+Part-1-1.34, PY, -882334.389965
+Part-1-1.35, PY, -853662.365177
+Part-1-1.36, PY, -827069.176693
+Part-1-1.37, PY, -802372.521732
+Part-1-1.38, PY, -779400.826299
+Part-1-1.39, PY, -757995.841265
+Part-1-1.40, PY, -738013.443674
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-67
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-68
+** 
+*Step, name=Step-68, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -760377.487422
+Part-1-1.2, PY, -780965.412213
+Part-1-1.3, PY, -803019.033156
+Part-1-1.4, PY, -826686.840573
+Part-1-1.5, PY, -852131.879017
+Part-1-1.6, PY, -879530.921698
+Part-1-1.7, PY, -909071.795721
+Part-1-1.8, PY, -940947.584786
+Part-1-1.9, PY, -975345.703543
+Part-1-1.10, PY, -1012428.753069
+Part-1-1.11, PY, -1052302.549654
+Part-1-1.12, PY, -1094964.817700
+Part-1-1.13, PY, -1140226.208543
+Part-1-1.14, PY, -1187595.017976
+Part-1-1.15, PY, -1236121.751995
+Part-1-1.16, PY, -1284216.235702
+Part-1-1.17, PY, -1329487.159500
+Part-1-1.18, PY, -1368713.916081
+Part-1-1.19, PY, -1398114.927484
+Part-1-1.20, PY, -1414041.507236
+Part-1-1.21, PY, -1414041.507236
+Part-1-1.22, PY, -1398114.927484
+Part-1-1.23, PY, -1368713.916081
+Part-1-1.24, PY, -1329487.159500
+Part-1-1.25, PY, -1284216.235702
+Part-1-1.26, PY, -1236121.751995
+Part-1-1.27, PY, -1187595.017976
+Part-1-1.28, PY, -1140226.208543
+Part-1-1.29, PY, -1094964.817700
+Part-1-1.30, PY, -1052302.549654
+Part-1-1.31, PY, -1012428.753069
+Part-1-1.32, PY, -975345.703543
+Part-1-1.33, PY, -940947.584786
+Part-1-1.34, PY, -909071.795721
+Part-1-1.35, PY, -879530.921698
+Part-1-1.36, PY, -852131.879017
+Part-1-1.37, PY, -826686.840573
+Part-1-1.38, PY, -803019.033156
+Part-1-1.39, PY, -780965.412213
+Part-1-1.40, PY, -760377.487422
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-69
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-70
+** 
+*Step, name=Step-70, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -782741.531170
+Part-1-1.2, PY, -803934.983160
+Part-1-1.3, PY, -826637.240014
+Part-1-1.4, PY, -851001.159413
+Part-1-1.5, PY, -877194.581341
+Part-1-1.6, PY, -905399.478218
+Part-1-1.7, PY, -935809.201478
+Part-1-1.8, PY, -968622.513750
+Part-1-1.9, PY, -1004032.341883
+Part-1-1.10, PY, -1042206.069336
+Part-1-1.11, PY, -1083252.624644
+Part-1-1.12, PY, -1127169.665279
+Part-1-1.13, PY, -1173762.273501
+Part-1-1.14, PY, -1222524.283210
+Part-1-1.15, PY, -1272478.274112
+Part-1-1.16, PY, -1321987.301458
+Part-1-1.17, PY, -1368589.723015
+Part-1-1.18, PY, -1408970.207730
+Part-1-1.19, PY, -1439235.954763
+Part-1-1.20, PY, -1455630.963332
+Part-1-1.21, PY, -1455630.963332
+Part-1-1.22, PY, -1439235.954763
+Part-1-1.23, PY, -1408970.207730
+Part-1-1.24, PY, -1368589.723015
+Part-1-1.25, PY, -1321987.301458
+Part-1-1.26, PY, -1272478.274112
+Part-1-1.27, PY, -1222524.283210
+Part-1-1.28, PY, -1173762.273501
+Part-1-1.29, PY, -1127169.665279
+Part-1-1.30, PY, -1083252.624644
+Part-1-1.31, PY, -1042206.069336
+Part-1-1.32, PY, -1004032.341883
+Part-1-1.33, PY, -968622.513750
+Part-1-1.34, PY, -935809.201478
+Part-1-1.35, PY, -905399.478218
+Part-1-1.36, PY, -877194.581341
+Part-1-1.37, PY, -851001.159413
+Part-1-1.38, PY, -826637.240014
+Part-1-1.39, PY, -803934.983160
+Part-1-1.40, PY, -782741.531170
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-71
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-72
+** 
+*Step, name=Step-72, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -805105.574918
+Part-1-1.2, PY, -826904.554107
+Part-1-1.3, PY, -850255.446872
+Part-1-1.4, PY, -875315.478253
+Part-1-1.5, PY, -902257.283665
+Part-1-1.6, PY, -931268.034739
+Part-1-1.7, PY, -962546.607234
+Part-1-1.8, PY, -996297.442715
+Part-1-1.9, PY, -1032718.980222
+Part-1-1.10, PY, -1071983.385603
+Part-1-1.11, PY, -1114202.699633
+Part-1-1.12, PY, -1159374.512859
+Part-1-1.13, PY, -1207298.338458
+Part-1-1.14, PY, -1257453.548445
+Part-1-1.15, PY, -1308834.796230
+Part-1-1.16, PY, -1359758.367214
+Part-1-1.17, PY, -1407692.286529
+Part-1-1.18, PY, -1449226.499379
+Part-1-1.19, PY, -1480356.982042
+Part-1-1.20, PY, -1497220.419427
+Part-1-1.21, PY, -1497220.419427
+Part-1-1.22, PY, -1480356.982042
+Part-1-1.23, PY, -1449226.499379
+Part-1-1.24, PY, -1407692.286529
+Part-1-1.25, PY, -1359758.367214
+Part-1-1.26, PY, -1308834.796230
+Part-1-1.27, PY, -1257453.548445
+Part-1-1.28, PY, -1207298.338458
+Part-1-1.29, PY, -1159374.512859
+Part-1-1.30, PY, -1114202.699633
+Part-1-1.31, PY, -1071983.385603
+Part-1-1.32, PY, -1032718.980222
+Part-1-1.33, PY, -996297.442715
+Part-1-1.34, PY, -962546.607234
+Part-1-1.35, PY, -931268.034739
+Part-1-1.36, PY, -902257.283665
+Part-1-1.37, PY, -875315.478253
+Part-1-1.38, PY, -850255.446872
+Part-1-1.39, PY, -826904.554107
+Part-1-1.40, PY, -805105.574918
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-73
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-74
+** 
+*Step, name=Step-74, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -827469.618665
+Part-1-1.2, PY, -849874.125055
+Part-1-1.3, PY, -873873.653729
+Part-1-1.4, PY, -899629.797094
+Part-1-1.5, PY, -927319.985989
+Part-1-1.6, PY, -957136.591259
+Part-1-1.7, PY, -989284.012991
+Part-1-1.8, PY, -1023972.371679
+Part-1-1.9, PY, -1061405.618562
+Part-1-1.10, PY, -1101760.701870
+Part-1-1.11, PY, -1145152.774623
+Part-1-1.12, PY, -1191579.360438
+Part-1-1.13, PY, -1240834.403415
+Part-1-1.14, PY, -1292382.813680
+Part-1-1.15, PY, -1345191.318347
+Part-1-1.16, PY, -1397529.432970
+Part-1-1.17, PY, -1446794.850044
+Part-1-1.18, PY, -1489482.791029
+Part-1-1.19, PY, -1521478.009321
+Part-1-1.20, PY, -1538809.875522
+Part-1-1.21, PY, -1538809.875522
+Part-1-1.22, PY, -1521478.009321
+Part-1-1.23, PY, -1489482.791029
+Part-1-1.24, PY, -1446794.850044
+Part-1-1.25, PY, -1397529.432970
+Part-1-1.26, PY, -1345191.318347
+Part-1-1.27, PY, -1292382.813680
+Part-1-1.28, PY, -1240834.403415
+Part-1-1.29, PY, -1191579.360438
+Part-1-1.30, PY, -1145152.774623
+Part-1-1.31, PY, -1101760.701870
+Part-1-1.32, PY, -1061405.618562
+Part-1-1.33, PY, -1023972.371679
+Part-1-1.34, PY, -989284.012991
+Part-1-1.35, PY, -957136.591259
+Part-1-1.36, PY, -927319.985989
+Part-1-1.37, PY, -899629.797094
+Part-1-1.38, PY, -873873.653729
+Part-1-1.39, PY, -849874.125055
+Part-1-1.40, PY, -827469.618665
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-75
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-76
+** 
+*Step, name=Step-76, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -849833.662413
+Part-1-1.2, PY, -872843.696002
+Part-1-1.3, PY, -897491.860587
+Part-1-1.4, PY, -923944.115934
+Part-1-1.5, PY, -952382.688313
+Part-1-1.6, PY, -983005.147780
+Part-1-1.7, PY, -1016021.418747
+Part-1-1.8, PY, -1051647.300643
+Part-1-1.9, PY, -1090092.256901
+Part-1-1.10, PY, -1131538.018136
+Part-1-1.11, PY, -1176102.849613
+Part-1-1.12, PY, -1223784.208017
+Part-1-1.13, PY, -1274370.468372
+Part-1-1.14, PY, -1327312.078914
+Part-1-1.15, PY, -1381547.840465
+Part-1-1.16, PY, -1435300.498725
+Part-1-1.17, PY, -1485897.413559
+Part-1-1.18, PY, -1529739.082678
+Part-1-1.19, PY, -1562599.036600
+Part-1-1.20, PY, -1580399.331617
+Part-1-1.21, PY, -1580399.331617
+Part-1-1.22, PY, -1562599.036600
+Part-1-1.23, PY, -1529739.082678
+Part-1-1.24, PY, -1485897.413559
+Part-1-1.25, PY, -1435300.498725
+Part-1-1.26, PY, -1381547.840465
+Part-1-1.27, PY, -1327312.078914
+Part-1-1.28, PY, -1274370.468372
+Part-1-1.29, PY, -1223784.208017
+Part-1-1.30, PY, -1176102.849613
+Part-1-1.31, PY, -1131538.018136
+Part-1-1.32, PY, -1090092.256901
+Part-1-1.33, PY, -1051647.300643
+Part-1-1.34, PY, -1016021.418747
+Part-1-1.35, PY, -983005.147780
+Part-1-1.36, PY, -952382.688313
+Part-1-1.37, PY, -923944.115934
+Part-1-1.38, PY, -897491.860587
+Part-1-1.39, PY, -872843.696002
+Part-1-1.40, PY, -849833.662413
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-77
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-78
+** 
+*Step, name=Step-78, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -872197.706161
+Part-1-1.2, PY, -895813.266950
+Part-1-1.3, PY, -921110.067444
+Part-1-1.4, PY, -948258.434775
+Part-1-1.5, PY, -977445.390637
+Part-1-1.6, PY, -1008873.704301
+Part-1-1.7, PY, -1042758.824504
+Part-1-1.8, PY, -1079322.229608
+Part-1-1.9, PY, -1118778.895241
+Part-1-1.10, PY, -1161315.334403
+Part-1-1.11, PY, -1207052.924603
+Part-1-1.12, PY, -1255989.055597
+Part-1-1.13, PY, -1307906.533329
+Part-1-1.14, PY, -1362241.344149
+Part-1-1.15, PY, -1417904.362582
+Part-1-1.16, PY, -1473071.564481
+Part-1-1.17, PY, -1524999.977073
+Part-1-1.18, PY, -1569995.374328
+Part-1-1.19, PY, -1603720.063879
+Part-1-1.20, PY, -1621988.787712
+Part-1-1.21, PY, -1621988.787712
+Part-1-1.22, PY, -1603720.063879
+Part-1-1.23, PY, -1569995.374328
+Part-1-1.24, PY, -1524999.977073
+Part-1-1.25, PY, -1473071.564481
+Part-1-1.26, PY, -1417904.362582
+Part-1-1.27, PY, -1362241.344149
+Part-1-1.28, PY, -1307906.533329
+Part-1-1.29, PY, -1255989.055597
+Part-1-1.30, PY, -1207052.924603
+Part-1-1.31, PY, -1161315.334403
+Part-1-1.32, PY, -1118778.895241
+Part-1-1.33, PY, -1079322.229608
+Part-1-1.34, PY, -1042758.824504
+Part-1-1.35, PY, -1008873.704301
+Part-1-1.36, PY, -977445.390637
+Part-1-1.37, PY, -948258.434775
+Part-1-1.38, PY, -921110.067444
+Part-1-1.39, PY, -895813.266950
+Part-1-1.40, PY, -872197.706161
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-79
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-80
+** 
+*Step, name=Step-80, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -894561.749908
+Part-1-1.2, PY, -918782.837897
+Part-1-1.3, PY, -944728.274302
+Part-1-1.4, PY, -972572.753615
+Part-1-1.5, PY, -1002508.092961
+Part-1-1.6, PY, -1034742.260821
+Part-1-1.7, PY, -1069496.230260
+Part-1-1.8, PY, -1106997.158572
+Part-1-1.9, PY, -1147465.533581
+Part-1-1.10, PY, -1191092.650670
+Part-1-1.11, PY, -1238002.999593
+Part-1-1.12, PY, -1288193.903176
+Part-1-1.13, PY, -1341442.598286
+Part-1-1.14, PY, -1397170.609383
+Part-1-1.15, PY, -1454260.884700
+Part-1-1.16, PY, -1510842.630237
+Part-1-1.17, PY, -1564102.540588
+Part-1-1.18, PY, -1610251.665977
+Part-1-1.19, PY, -1644841.091158
+Part-1-1.20, PY, -1663578.243807
+Part-1-1.21, PY, -1663578.243807
+Part-1-1.22, PY, -1644841.091158
+Part-1-1.23, PY, -1610251.665977
+Part-1-1.24, PY, -1564102.540588
+Part-1-1.25, PY, -1510842.630237
+Part-1-1.26, PY, -1454260.884700
+Part-1-1.27, PY, -1397170.609383
+Part-1-1.28, PY, -1341442.598286
+Part-1-1.29, PY, -1288193.903176
+Part-1-1.30, PY, -1238002.999593
+Part-1-1.31, PY, -1191092.650670
+Part-1-1.32, PY, -1147465.533581
+Part-1-1.33, PY, -1106997.158572
+Part-1-1.34, PY, -1069496.230260
+Part-1-1.35, PY, -1034742.260821
+Part-1-1.36, PY, -1002508.092961
+Part-1-1.37, PY, -972572.753615
+Part-1-1.38, PY, -944728.274302
+Part-1-1.39, PY, -918782.837897
+Part-1-1.40, PY, -894561.749908
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-81
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-82
+** 
+*Step, name=Step-82, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -916925.793656
+Part-1-1.2, PY, -941752.408844
+Part-1-1.3, PY, -968346.481159
+Part-1-1.4, PY, -996887.072455
+Part-1-1.5, PY, -1027570.795285
+Part-1-1.6, PY, -1060610.817342
+Part-1-1.7, PY, -1096233.636017
+Part-1-1.8, PY, -1134672.087536
+Part-1-1.9, PY, -1176152.171920
+Part-1-1.10, PY, -1220869.966936
+Part-1-1.11, PY, -1268953.074583
+Part-1-1.12, PY, -1320398.750756
+Part-1-1.13, PY, -1374978.663243
+Part-1-1.14, PY, -1432099.874618
+Part-1-1.15, PY, -1490617.406817
+Part-1-1.16, PY, -1548613.695993
+Part-1-1.17, PY, -1603205.104103
+Part-1-1.18, PY, -1650507.957627
+Part-1-1.19, PY, -1685962.118437
+Part-1-1.20, PY, -1705167.699903
+Part-1-1.21, PY, -1705167.699903
+Part-1-1.22, PY, -1685962.118437
+Part-1-1.23, PY, -1650507.957627
+Part-1-1.24, PY, -1603205.104103
+Part-1-1.25, PY, -1548613.695993
+Part-1-1.26, PY, -1490617.406817
+Part-1-1.27, PY, -1432099.874618
+Part-1-1.28, PY, -1374978.663243
+Part-1-1.29, PY, -1320398.750756
+Part-1-1.30, PY, -1268953.074583
+Part-1-1.31, PY, -1220869.966936
+Part-1-1.32, PY, -1176152.171920
+Part-1-1.33, PY, -1134672.087536
+Part-1-1.34, PY, -1096233.636017
+Part-1-1.35, PY, -1060610.817342
+Part-1-1.36, PY, -1027570.795285
+Part-1-1.37, PY, -996887.072455
+Part-1-1.38, PY, -968346.481159
+Part-1-1.39, PY, -941752.408844
+Part-1-1.40, PY, -916925.793656
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-83
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-84
+** 
+*Step, name=Step-84, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -939289.837404
+Part-1-1.2, PY, -964721.979792
+Part-1-1.3, PY, -991964.688017
+Part-1-1.4, PY, -1021201.391296
+Part-1-1.5, PY, -1052633.497609
+Part-1-1.6, PY, -1086479.373862
+Part-1-1.7, PY, -1122971.041773
+Part-1-1.8, PY, -1162347.016500
+Part-1-1.9, PY, -1204838.810260
+Part-1-1.10, PY, -1250647.283203
+Part-1-1.11, PY, -1299903.149572
+Part-1-1.12, PY, -1352603.598335
+Part-1-1.13, PY, -1408514.728201
+Part-1-1.14, PY, -1467029.139852
+Part-1-1.15, PY, -1526973.928935
+Part-1-1.16, PY, -1586384.761749
+Part-1-1.17, PY, -1642307.667618
+Part-1-1.18, PY, -1690764.249276
+Part-1-1.19, PY, -1727083.145716
+Part-1-1.20, PY, -1746757.155998
+Part-1-1.21, PY, -1746757.155998
+Part-1-1.22, PY, -1727083.145716
+Part-1-1.23, PY, -1690764.249276
+Part-1-1.24, PY, -1642307.667618
+Part-1-1.25, PY, -1586384.761749
+Part-1-1.26, PY, -1526973.928935
+Part-1-1.27, PY, -1467029.139852
+Part-1-1.28, PY, -1408514.728201
+Part-1-1.29, PY, -1352603.598335
+Part-1-1.30, PY, -1299903.149572
+Part-1-1.31, PY, -1250647.283203
+Part-1-1.32, PY, -1204838.810260
+Part-1-1.33, PY, -1162347.016500
+Part-1-1.34, PY, -1122971.041773
+Part-1-1.35, PY, -1086479.373862
+Part-1-1.36, PY, -1052633.497609
+Part-1-1.37, PY, -1021201.391296
+Part-1-1.38, PY, -991964.688017
+Part-1-1.39, PY, -964721.979792
+Part-1-1.40, PY, -939289.837404
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-85
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-86
+** 
+*Step, name=Step-86, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -961653.881152
+Part-1-1.2, PY, -987691.550739
+Part-1-1.3, PY, -1015582.894874
+Part-1-1.4, PY, -1045515.710136
+Part-1-1.5, PY, -1077696.199933
+Part-1-1.6, PY, -1112347.930383
+Part-1-1.7, PY, -1149708.447530
+Part-1-1.8, PY, -1190021.945465
+Part-1-1.9, PY, -1233525.448599
+Part-1-1.10, PY, -1280424.599470
+Part-1-1.11, PY, -1330853.224562
+Part-1-1.12, PY, -1384808.445914
+Part-1-1.13, PY, -1442050.793158
+Part-1-1.14, PY, -1501958.405087
+Part-1-1.15, PY, -1563330.451052
+Part-1-1.16, PY, -1624155.827505
+Part-1-1.17, PY, -1681410.231132
+Part-1-1.18, PY, -1731020.540925
+Part-1-1.19, PY, -1768204.172995
+Part-1-1.20, PY, -1788346.612093
+Part-1-1.21, PY, -1788346.612093
+Part-1-1.22, PY, -1768204.172995
+Part-1-1.23, PY, -1731020.540925
+Part-1-1.24, PY, -1681410.231132
+Part-1-1.25, PY, -1624155.827505
+Part-1-1.26, PY, -1563330.451052
+Part-1-1.27, PY, -1501958.405087
+Part-1-1.28, PY, -1442050.793158
+Part-1-1.29, PY, -1384808.445914
+Part-1-1.30, PY, -1330853.224562
+Part-1-1.31, PY, -1280424.599470
+Part-1-1.32, PY, -1233525.448599
+Part-1-1.33, PY, -1190021.945465
+Part-1-1.34, PY, -1149708.447530
+Part-1-1.35, PY, -1112347.930383
+Part-1-1.36, PY, -1077696.199933
+Part-1-1.37, PY, -1045515.710136
+Part-1-1.38, PY, -1015582.894874
+Part-1-1.39, PY, -987691.550739
+Part-1-1.40, PY, -961653.881152
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-87
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-88
+** 
+*Step, name=Step-88, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -984017.924899
+Part-1-1.2, PY, -1010661.121687
+Part-1-1.3, PY, -1039201.101732
+Part-1-1.4, PY, -1069830.028976
+Part-1-1.5, PY, -1102758.902257
+Part-1-1.6, PY, -1138216.486903
+Part-1-1.7, PY, -1176445.853286
+Part-1-1.8, PY, -1217696.874429
+Part-1-1.9, PY, -1262212.086939
+Part-1-1.10, PY, -1310201.915737
+Part-1-1.11, PY, -1361803.299552
+Part-1-1.12, PY, -1417013.293494
+Part-1-1.13, PY, -1475586.858115
+Part-1-1.14, PY, -1536887.670322
+Part-1-1.15, PY, -1599686.973170
+Part-1-1.16, PY, -1661926.893261
+Part-1-1.17, PY, -1720512.794647
+Part-1-1.18, PY, -1771276.832575
+Part-1-1.19, PY, -1809325.200274
+Part-1-1.20, PY, -1829936.068188
+Part-1-1.21, PY, -1829936.068188
+Part-1-1.22, PY, -1809325.200274
+Part-1-1.23, PY, -1771276.832575
+Part-1-1.24, PY, -1720512.794647
+Part-1-1.25, PY, -1661926.893261
+Part-1-1.26, PY, -1599686.973170
+Part-1-1.27, PY, -1536887.670322
+Part-1-1.28, PY, -1475586.858115
+Part-1-1.29, PY, -1417013.293494
+Part-1-1.30, PY, -1361803.299552
+Part-1-1.31, PY, -1310201.915737
+Part-1-1.32, PY, -1262212.086939
+Part-1-1.33, PY, -1217696.874429
+Part-1-1.34, PY, -1176445.853286
+Part-1-1.35, PY, -1138216.486903
+Part-1-1.36, PY, -1102758.902257
+Part-1-1.37, PY, -1069830.028976
+Part-1-1.38, PY, -1039201.101732
+Part-1-1.39, PY, -1010661.121687
+Part-1-1.40, PY, -984017.924899
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-89
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-90
+** 
+*Step, name=Step-90, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1006381.968647
+Part-1-1.2, PY, -1033630.692634
+Part-1-1.3, PY, -1062819.308589
+Part-1-1.4, PY, -1094144.347817
+Part-1-1.5, PY, -1127821.604582
+Part-1-1.6, PY, -1164085.043424
+Part-1-1.7, PY, -1203183.259043
+Part-1-1.8, PY, -1245371.803393
+Part-1-1.9, PY, -1290898.725278
+Part-1-1.10, PY, -1339979.232003
+Part-1-1.11, PY, -1392753.374542
+Part-1-1.12, PY, -1449218.141073
+Part-1-1.13, PY, -1509122.923072
+Part-1-1.14, PY, -1571816.935556
+Part-1-1.15, PY, -1636043.495287
+Part-1-1.16, PY, -1699697.959017
+Part-1-1.17, PY, -1759615.358162
+Part-1-1.18, PY, -1811533.124224
+Part-1-1.19, PY, -1850446.227553
+Part-1-1.20, PY, -1871525.524283
+Part-1-1.21, PY, -1871525.524283
+Part-1-1.22, PY, -1850446.227553
+Part-1-1.23, PY, -1811533.124224
+Part-1-1.24, PY, -1759615.358162
+Part-1-1.25, PY, -1699697.959017
+Part-1-1.26, PY, -1636043.495287
+Part-1-1.27, PY, -1571816.935556
+Part-1-1.28, PY, -1509122.923072
+Part-1-1.29, PY, -1449218.141073
+Part-1-1.30, PY, -1392753.374542
+Part-1-1.31, PY, -1339979.232003
+Part-1-1.32, PY, -1290898.725278
+Part-1-1.33, PY, -1245371.803393
+Part-1-1.34, PY, -1203183.259043
+Part-1-1.35, PY, -1164085.043424
+Part-1-1.36, PY, -1127821.604582
+Part-1-1.37, PY, -1094144.347817
+Part-1-1.38, PY, -1062819.308589
+Part-1-1.39, PY, -1033630.692634
+Part-1-1.40, PY, -1006381.968647
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-91
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-92
+** 
+*Step, name=Step-92, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1028746.012395
+Part-1-1.2, PY, -1056600.263582
+Part-1-1.3, PY, -1086437.515447
+Part-1-1.4, PY, -1118458.666657
+Part-1-1.5, PY, -1152884.306906
+Part-1-1.6, PY, -1189953.599944
+Part-1-1.7, PY, -1229920.664799
+Part-1-1.8, PY, -1273046.732358
+Part-1-1.9, PY, -1319585.363618
+Part-1-1.10, PY, -1369756.548270
+Part-1-1.11, PY, -1423703.449532
+Part-1-1.12, PY, -1481422.988653
+Part-1-1.13, PY, -1542658.988029
+Part-1-1.14, PY, -1606746.200791
+Part-1-1.15, PY, -1672400.017405
+Part-1-1.16, PY, -1737469.024773
+Part-1-1.17, PY, -1798717.921676
+Part-1-1.18, PY, -1851789.415874
+Part-1-1.19, PY, -1891567.254831
+Part-1-1.20, PY, -1913114.980379
+Part-1-1.21, PY, -1913114.980379
+Part-1-1.22, PY, -1891567.254831
+Part-1-1.23, PY, -1851789.415874
+Part-1-1.24, PY, -1798717.921676
+Part-1-1.25, PY, -1737469.024773
+Part-1-1.26, PY, -1672400.017405
+Part-1-1.27, PY, -1606746.200791
+Part-1-1.28, PY, -1542658.988029
+Part-1-1.29, PY, -1481422.988653
+Part-1-1.30, PY, -1423703.449532
+Part-1-1.31, PY, -1369756.548270
+Part-1-1.32, PY, -1319585.363618
+Part-1-1.33, PY, -1273046.732358
+Part-1-1.34, PY, -1229920.664799
+Part-1-1.35, PY, -1189953.599944
+Part-1-1.36, PY, -1152884.306906
+Part-1-1.37, PY, -1118458.666657
+Part-1-1.38, PY, -1086437.515447
+Part-1-1.39, PY, -1056600.263582
+Part-1-1.40, PY, -1028746.012395
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-93
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-94
+** 
+*Step, name=Step-94, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1051110.056142
+Part-1-1.2, PY, -1079569.834529
+Part-1-1.3, PY, -1110055.722305
+Part-1-1.4, PY, -1142772.985498
+Part-1-1.5, PY, -1177947.009230
+Part-1-1.6, PY, -1215822.156465
+Part-1-1.7, PY, -1256658.070556
+Part-1-1.8, PY, -1300721.661322
+Part-1-1.9, PY, -1348272.001957
+Part-1-1.10, PY, -1399533.864537
+Part-1-1.11, PY, -1454653.524521
+Part-1-1.12, PY, -1513627.836232
+Part-1-1.13, PY, -1576195.052986
+Part-1-1.14, PY, -1641675.466025
+Part-1-1.15, PY, -1708756.539522
+Part-1-1.16, PY, -1775240.090529
+Part-1-1.17, PY, -1837820.485191
+Part-1-1.18, PY, -1892045.707523
+Part-1-1.19, PY, -1932688.282110
+Part-1-1.20, PY, -1954704.436474
+Part-1-1.21, PY, -1954704.436474
+Part-1-1.22, PY, -1932688.282110
+Part-1-1.23, PY, -1892045.707523
+Part-1-1.24, PY, -1837820.485191
+Part-1-1.25, PY, -1775240.090529
+Part-1-1.26, PY, -1708756.539522
+Part-1-1.27, PY, -1641675.466025
+Part-1-1.28, PY, -1576195.052986
+Part-1-1.29, PY, -1513627.836232
+Part-1-1.30, PY, -1454653.524521
+Part-1-1.31, PY, -1399533.864537
+Part-1-1.32, PY, -1348272.001957
+Part-1-1.33, PY, -1300721.661322
+Part-1-1.34, PY, -1256658.070556
+Part-1-1.35, PY, -1215822.156465
+Part-1-1.36, PY, -1177947.009230
+Part-1-1.37, PY, -1142772.985498
+Part-1-1.38, PY, -1110055.722305
+Part-1-1.39, PY, -1079569.834529
+Part-1-1.40, PY, -1051110.056142
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-95
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-96
+** 
+*Step, name=Step-96, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1073474.099890
+Part-1-1.2, PY, -1102539.405476
+Part-1-1.3, PY, -1133673.929162
+Part-1-1.4, PY, -1167087.304338
+Part-1-1.5, PY, -1203009.711554
+Part-1-1.6, PY, -1241690.712985
+Part-1-1.7, PY, -1283395.476312
+Part-1-1.8, PY, -1328396.590286
+Part-1-1.9, PY, -1376958.640297
+Part-1-1.10, PY, -1429311.180804
+Part-1-1.11, PY, -1485603.599511
+Part-1-1.12, PY, -1545832.683811
+Part-1-1.13, PY, -1609731.117944
+Part-1-1.14, PY, -1676604.731260
+Part-1-1.15, PY, -1745113.061639
+Part-1-1.16, PY, -1813011.156285
+Part-1-1.17, PY, -1876923.048706
+Part-1-1.18, PY, -1932301.999173
+Part-1-1.19, PY, -1973809.309389
+Part-1-1.20, PY, -1996293.892569
+Part-1-1.21, PY, -1996293.892569
+Part-1-1.22, PY, -1973809.309389
+Part-1-1.23, PY, -1932301.999173
+Part-1-1.24, PY, -1876923.048706
+Part-1-1.25, PY, -1813011.156285
+Part-1-1.26, PY, -1745113.061639
+Part-1-1.27, PY, -1676604.731260
+Part-1-1.28, PY, -1609731.117944
+Part-1-1.29, PY, -1545832.683811
+Part-1-1.30, PY, -1485603.599511
+Part-1-1.31, PY, -1429311.180804
+Part-1-1.32, PY, -1376958.640297
+Part-1-1.33, PY, -1328396.590286
+Part-1-1.34, PY, -1283395.476312
+Part-1-1.35, PY, -1241690.712985
+Part-1-1.36, PY, -1203009.711554
+Part-1-1.37, PY, -1167087.304338
+Part-1-1.38, PY, -1133673.929162
+Part-1-1.39, PY, -1102539.405476
+Part-1-1.40, PY, -1073474.099890
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-97
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-98
+** 
+*Step, name=Step-98, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1095838.143638
+Part-1-1.2, PY, -1125508.976424
+Part-1-1.3, PY, -1157292.136020
+Part-1-1.4, PY, -1191401.623178
+Part-1-1.5, PY, -1228072.413878
+Part-1-1.6, PY, -1267559.269506
+Part-1-1.7, PY, -1310132.882069
+Part-1-1.8, PY, -1356071.519251
+Part-1-1.9, PY, -1405645.278636
+Part-1-1.10, PY, -1459088.497070
+Part-1-1.11, PY, -1516553.674501
+Part-1-1.12, PY, -1578037.531391
+Part-1-1.13, PY, -1643267.182901
+Part-1-1.14, PY, -1711533.996495
+Part-1-1.15, PY, -1781469.583757
+Part-1-1.16, PY, -1850782.222041
+Part-1-1.17, PY, -1916025.612221
+Part-1-1.18, PY, -1972558.290822
+Part-1-1.19, PY, -2014930.336668
+Part-1-1.20, PY, -2037883.348664
+Part-1-1.21, PY, -2037883.348664
+Part-1-1.22, PY, -2014930.336668
+Part-1-1.23, PY, -1972558.290822
+Part-1-1.24, PY, -1916025.612221
+Part-1-1.25, PY, -1850782.222041
+Part-1-1.26, PY, -1781469.583757
+Part-1-1.27, PY, -1711533.996495
+Part-1-1.28, PY, -1643267.182901
+Part-1-1.29, PY, -1578037.531391
+Part-1-1.30, PY, -1516553.674501
+Part-1-1.31, PY, -1459088.497070
+Part-1-1.32, PY, -1405645.278636
+Part-1-1.33, PY, -1356071.519251
+Part-1-1.34, PY, -1310132.882069
+Part-1-1.35, PY, -1267559.269506
+Part-1-1.36, PY, -1228072.413878
+Part-1-1.37, PY, -1191401.623178
+Part-1-1.38, PY, -1157292.136020
+Part-1-1.39, PY, -1125508.976424
+Part-1-1.40, PY, -1095838.143638
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-99
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-100
+** 
+*Step, name=Step-100, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1118202.187386
+Part-1-1.2, PY, -1148478.547371
+Part-1-1.3, PY, -1180910.342877
+Part-1-1.4, PY, -1215715.942019
+Part-1-1.5, PY, -1253135.116202
+Part-1-1.6, PY, -1293427.826026
+Part-1-1.7, PY, -1336870.287825
+Part-1-1.8, PY, -1383746.448215
+Part-1-1.9, PY, -1434331.916976
+Part-1-1.10, PY, -1488865.813337
+Part-1-1.11, PY, -1547503.749491
+Part-1-1.12, PY, -1610242.378970
+Part-1-1.13, PY, -1676803.247858
+Part-1-1.14, PY, -1746463.261729
+Part-1-1.15, PY, -1817826.105874
+Part-1-1.16, PY, -1888553.287797
+Part-1-1.17, PY, -1955128.175735
+Part-1-1.18, PY, -2012814.582471
+Part-1-1.19, PY, -2056051.363947
+Part-1-1.20, PY, -2079472.804759
+Part-1-1.21, PY, -2079472.804759
+Part-1-1.22, PY, -2056051.363947
+Part-1-1.23, PY, -2012814.582471
+Part-1-1.24, PY, -1955128.175735
+Part-1-1.25, PY, -1888553.287797
+Part-1-1.26, PY, -1817826.105874
+Part-1-1.27, PY, -1746463.261729
+Part-1-1.28, PY, -1676803.247858
+Part-1-1.29, PY, -1610242.378970
+Part-1-1.30, PY, -1547503.749491
+Part-1-1.31, PY, -1488865.813337
+Part-1-1.32, PY, -1434331.916976
+Part-1-1.33, PY, -1383746.448215
+Part-1-1.34, PY, -1336870.287825
+Part-1-1.35, PY, -1293427.826026
+Part-1-1.36, PY, -1253135.116202
+Part-1-1.37, PY, -1215715.942019
+Part-1-1.38, PY, -1180910.342877
+Part-1-1.39, PY, -1148478.547371
+Part-1-1.40, PY, -1118202.187386
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-101
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-102
+** 
+*Step, name=Step-102, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1140566.231133
+Part-1-1.2, PY, -1171448.118319
+Part-1-1.3, PY, -1204528.549735
+Part-1-1.4, PY, -1240030.260859
+Part-1-1.5, PY, -1278197.818526
+Part-1-1.6, PY, -1319296.382547
+Part-1-1.7, PY, -1363607.693582
+Part-1-1.8, PY, -1411421.377179
+Part-1-1.9, PY, -1463018.555315
+Part-1-1.10, PY, -1518643.129604
+Part-1-1.11, PY, -1578453.824481
+Part-1-1.12, PY, -1642447.226550
+Part-1-1.13, PY, -1710339.312815
+Part-1-1.14, PY, -1781392.526964
+Part-1-1.15, PY, -1854182.627992
+Part-1-1.16, PY, -1926324.353553
+Part-1-1.17, PY, -1994230.739250
+Part-1-1.18, PY, -2053070.874121
+Part-1-1.19, PY, -2097172.391226
+Part-1-1.20, PY, -2121062.260855
+Part-1-1.21, PY, -2121062.260855
+Part-1-1.22, PY, -2097172.391226
+Part-1-1.23, PY, -2053070.874121
+Part-1-1.24, PY, -1994230.739250
+Part-1-1.25, PY, -1926324.353553
+Part-1-1.26, PY, -1854182.627992
+Part-1-1.27, PY, -1781392.526964
+Part-1-1.28, PY, -1710339.312815
+Part-1-1.29, PY, -1642447.226550
+Part-1-1.30, PY, -1578453.824481
+Part-1-1.31, PY, -1518643.129604
+Part-1-1.32, PY, -1463018.555315
+Part-1-1.33, PY, -1411421.377179
+Part-1-1.34, PY, -1363607.693582
+Part-1-1.35, PY, -1319296.382547
+Part-1-1.36, PY, -1278197.818526
+Part-1-1.37, PY, -1240030.260859
+Part-1-1.38, PY, -1204528.549735
+Part-1-1.39, PY, -1171448.118319
+Part-1-1.40, PY, -1140566.231133
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-103
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-104
+** 
+*Step, name=Step-104, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1162930.274881
+Part-1-1.2, PY, -1194417.689266
+Part-1-1.3, PY, -1228146.756592
+Part-1-1.4, PY, -1264344.579699
+Part-1-1.5, PY, -1303260.520850
+Part-1-1.6, PY, -1345164.939067
+Part-1-1.7, PY, -1390345.099338
+Part-1-1.8, PY, -1439096.306143
+Part-1-1.9, PY, -1491705.193655
+Part-1-1.10, PY, -1548420.445871
+Part-1-1.11, PY, -1609403.899471
+Part-1-1.12, PY, -1674652.074129
+Part-1-1.13, PY, -1743875.377772
+Part-1-1.14, PY, -1816321.792198
+Part-1-1.15, PY, -1890539.150109
+Part-1-1.16, PY, -1964095.419309
+Part-1-1.17, PY, -2033333.302765
+Part-1-1.18, PY, -2093327.165770
+Part-1-1.19, PY, -2138293.418505
+Part-1-1.20, PY, -2162651.716950
+Part-1-1.21, PY, -2162651.716950
+Part-1-1.22, PY, -2138293.418505
+Part-1-1.23, PY, -2093327.165770
+Part-1-1.24, PY, -2033333.302765
+Part-1-1.25, PY, -1964095.419309
+Part-1-1.26, PY, -1890539.150109
+Part-1-1.27, PY, -1816321.792198
+Part-1-1.28, PY, -1743875.377772
+Part-1-1.29, PY, -1674652.074129
+Part-1-1.30, PY, -1609403.899471
+Part-1-1.31, PY, -1548420.445871
+Part-1-1.32, PY, -1491705.193655
+Part-1-1.33, PY, -1439096.306143
+Part-1-1.34, PY, -1390345.099338
+Part-1-1.35, PY, -1345164.939067
+Part-1-1.36, PY, -1303260.520850
+Part-1-1.37, PY, -1264344.579699
+Part-1-1.38, PY, -1228146.756592
+Part-1-1.39, PY, -1194417.689266
+Part-1-1.40, PY, -1162930.274881
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-105
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-106
+** 
+*Step, name=Step-106, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1185294.318629
+Part-1-1.2, PY, -1217387.260214
+Part-1-1.3, PY, -1251764.963450
+Part-1-1.4, PY, -1288658.898540
+Part-1-1.5, PY, -1328323.223174
+Part-1-1.6, PY, -1371033.495588
+Part-1-1.7, PY, -1417082.505095
+Part-1-1.8, PY, -1466771.235108
+Part-1-1.9, PY, -1520391.831994
+Part-1-1.10, PY, -1578197.762137
+Part-1-1.11, PY, -1640353.974460
+Part-1-1.12, PY, -1706856.921708
+Part-1-1.13, PY, -1777411.442729
+Part-1-1.14, PY, -1851251.057433
+Part-1-1.15, PY, -1926895.672227
+Part-1-1.16, PY, -2001866.485064
+Part-1-1.17, PY, -2072435.866279
+Part-1-1.18, PY, -2133583.457420
+Part-1-1.19, PY, -2179414.445784
+Part-1-1.20, PY, -2204241.173045
+Part-1-1.21, PY, -2204241.173045
+Part-1-1.22, PY, -2179414.445784
+Part-1-1.23, PY, -2133583.457420
+Part-1-1.24, PY, -2072435.866279
+Part-1-1.25, PY, -2001866.485064
+Part-1-1.26, PY, -1926895.672227
+Part-1-1.27, PY, -1851251.057433
+Part-1-1.28, PY, -1777411.442729
+Part-1-1.29, PY, -1706856.921708
+Part-1-1.30, PY, -1640353.974460
+Part-1-1.31, PY, -1578197.762137
+Part-1-1.32, PY, -1520391.831994
+Part-1-1.33, PY, -1466771.235108
+Part-1-1.34, PY, -1417082.505095
+Part-1-1.35, PY, -1371033.495588
+Part-1-1.36, PY, -1328323.223174
+Part-1-1.37, PY, -1288658.898540
+Part-1-1.38, PY, -1251764.963450
+Part-1-1.39, PY, -1217387.260214
+Part-1-1.40, PY, -1185294.318629
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-107
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-108
+** 
+*Step, name=Step-108, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1207658.362376
+Part-1-1.2, PY, -1240356.831161
+Part-1-1.3, PY, -1275383.170307
+Part-1-1.4, PY, -1312973.217380
+Part-1-1.5, PY, -1353385.925498
+Part-1-1.6, PY, -1396902.052108
+Part-1-1.7, PY, -1443819.910851
+Part-1-1.8, PY, -1494446.164072
+Part-1-1.9, PY, -1549078.470334
+Part-1-1.10, PY, -1607975.078404
+Part-1-1.11, PY, -1671304.049450
+Part-1-1.12, PY, -1739061.769288
+Part-1-1.13, PY, -1810947.507687
+Part-1-1.14, PY, -1886180.322667
+Part-1-1.15, PY, -1963252.194344
+Part-1-1.16, PY, -2039637.550820
+Part-1-1.17, PY, -2111538.429794
+Part-1-1.18, PY, -2173839.749069
+Part-1-1.19, PY, -2220535.473063
+Part-1-1.20, PY, -2245830.629140
+Part-1-1.21, PY, -2245830.629140
+Part-1-1.22, PY, -2220535.473063
+Part-1-1.23, PY, -2173839.749069
+Part-1-1.24, PY, -2111538.429794
+Part-1-1.25, PY, -2039637.550820
+Part-1-1.26, PY, -1963252.194344
+Part-1-1.27, PY, -1886180.322667
+Part-1-1.28, PY, -1810947.507687
+Part-1-1.29, PY, -1739061.769288
+Part-1-1.30, PY, -1671304.049450
+Part-1-1.31, PY, -1607975.078404
+Part-1-1.32, PY, -1549078.470334
+Part-1-1.33, PY, -1494446.164072
+Part-1-1.34, PY, -1443819.910851
+Part-1-1.35, PY, -1396902.052108
+Part-1-1.36, PY, -1353385.925498
+Part-1-1.37, PY, -1312973.217380
+Part-1-1.38, PY, -1275383.170307
+Part-1-1.39, PY, -1240356.831161
+Part-1-1.40, PY, -1207658.362376
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-109
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-110
+** 
+*Step, name=Step-110, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1230022.406124
+Part-1-1.2, PY, -1263326.402108
+Part-1-1.3, PY, -1299001.377165
+Part-1-1.4, PY, -1337287.536221
+Part-1-1.5, PY, -1378448.627822
+Part-1-1.6, PY, -1422770.608629
+Part-1-1.7, PY, -1470557.316608
+Part-1-1.8, PY, -1522121.093036
+Part-1-1.9, PY, -1577765.108673
+Part-1-1.10, PY, -1637752.394671
+Part-1-1.11, PY, -1702254.124440
+Part-1-1.12, PY, -1771266.616867
+Part-1-1.13, PY, -1844483.572644
+Part-1-1.14, PY, -1921109.587902
+Part-1-1.15, PY, -1999608.716462
+Part-1-1.16, PY, -2077408.616576
+Part-1-1.17, PY, -2150640.993309
+Part-1-1.18, PY, -2214096.040719
+Part-1-1.19, PY, -2261656.500342
+Part-1-1.20, PY, -2287420.085235
+Part-1-1.21, PY, -2287420.085235
+Part-1-1.22, PY, -2261656.500342
+Part-1-1.23, PY, -2214096.040719
+Part-1-1.24, PY, -2150640.993309
+Part-1-1.25, PY, -2077408.616576
+Part-1-1.26, PY, -1999608.716462
+Part-1-1.27, PY, -1921109.587902
+Part-1-1.28, PY, -1844483.572644
+Part-1-1.29, PY, -1771266.616867
+Part-1-1.30, PY, -1702254.124440
+Part-1-1.31, PY, -1637752.394671
+Part-1-1.32, PY, -1577765.108673
+Part-1-1.33, PY, -1522121.093036
+Part-1-1.34, PY, -1470557.316608
+Part-1-1.35, PY, -1422770.608629
+Part-1-1.36, PY, -1378448.627822
+Part-1-1.37, PY, -1337287.536221
+Part-1-1.38, PY, -1299001.377165
+Part-1-1.39, PY, -1263326.402108
+Part-1-1.40, PY, -1230022.406124
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-111
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-112
+** 
+*Step, name=Step-112, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1252386.449872
+Part-1-1.2, PY, -1286295.973056
+Part-1-1.3, PY, -1322619.584022
+Part-1-1.4, PY, -1361601.855061
+Part-1-1.5, PY, -1403511.330146
+Part-1-1.6, PY, -1448639.165149
+Part-1-1.7, PY, -1497294.722364
+Part-1-1.8, PY, -1549796.022001
+Part-1-1.9, PY, -1606451.747013
+Part-1-1.10, PY, -1667529.710938
+Part-1-1.11, PY, -1733204.199430
+Part-1-1.12, PY, -1803471.464447
+Part-1-1.13, PY, -1878019.637601
+Part-1-1.14, PY, -1956038.853137
+Part-1-1.15, PY, -2035965.238579
+Part-1-1.16, PY, -2115179.682332
+Part-1-1.17, PY, -2189743.556823
+Part-1-1.18, PY, -2254352.332368
+Part-1-1.19, PY, -2302777.527621
+Part-1-1.20, PY, -2329009.541330
+Part-1-1.21, PY, -2329009.541330
+Part-1-1.22, PY, -2302777.527621
+Part-1-1.23, PY, -2254352.332368
+Part-1-1.24, PY, -2189743.556823
+Part-1-1.25, PY, -2115179.682332
+Part-1-1.26, PY, -2035965.238579
+Part-1-1.27, PY, -1956038.853137
+Part-1-1.28, PY, -1878019.637601
+Part-1-1.29, PY, -1803471.464447
+Part-1-1.30, PY, -1733204.199430
+Part-1-1.31, PY, -1667529.710938
+Part-1-1.32, PY, -1606451.747013
+Part-1-1.33, PY, -1549796.022001
+Part-1-1.34, PY, -1497294.722364
+Part-1-1.35, PY, -1448639.165149
+Part-1-1.36, PY, -1403511.330146
+Part-1-1.37, PY, -1361601.855061
+Part-1-1.38, PY, -1322619.584022
+Part-1-1.39, PY, -1286295.973056
+Part-1-1.40, PY, -1252386.449872
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-113
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-114
+** 
+*Step, name=Step-114, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1274750.493620
+Part-1-1.2, PY, -1309265.544003
+Part-1-1.3, PY, -1346237.790880
+Part-1-1.4, PY, -1385916.173901
+Part-1-1.5, PY, -1428574.032470
+Part-1-1.6, PY, -1474507.721670
+Part-1-1.7, PY, -1524032.128121
+Part-1-1.8, PY, -1577470.950965
+Part-1-1.9, PY, -1635138.385352
+Part-1-1.10, PY, -1697307.027204
+Part-1-1.11, PY, -1764154.274420
+Part-1-1.12, PY, -1835676.312026
+Part-1-1.13, PY, -1911555.702558
+Part-1-1.14, PY, -1990968.118371
+Part-1-1.15, PY, -2072321.760697
+Part-1-1.16, PY, -2152950.748088
+Part-1-1.17, PY, -2228846.120338
+Part-1-1.18, PY, -2294608.624017
+Part-1-1.19, PY, -2343898.554900
+Part-1-1.20, PY, -2370598.997426
+Part-1-1.21, PY, -2370598.997426
+Part-1-1.22, PY, -2343898.554900
+Part-1-1.23, PY, -2294608.624017
+Part-1-1.24, PY, -2228846.120338
+Part-1-1.25, PY, -2152950.748088
+Part-1-1.26, PY, -2072321.760697
+Part-1-1.27, PY, -1990968.118371
+Part-1-1.28, PY, -1911555.702558
+Part-1-1.29, PY, -1835676.312026
+Part-1-1.30, PY, -1764154.274420
+Part-1-1.31, PY, -1697307.027204
+Part-1-1.32, PY, -1635138.385352
+Part-1-1.33, PY, -1577470.950965
+Part-1-1.34, PY, -1524032.128121
+Part-1-1.35, PY, -1474507.721670
+Part-1-1.36, PY, -1428574.032470
+Part-1-1.37, PY, -1385916.173901
+Part-1-1.38, PY, -1346237.790880
+Part-1-1.39, PY, -1309265.544003
+Part-1-1.40, PY, -1274750.493620
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-115
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-116
+** 
+*Step, name=Step-116, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1297114.537367
+Part-1-1.2, PY, -1332235.114951
+Part-1-1.3, PY, -1369855.997738
+Part-1-1.4, PY, -1410230.492742
+Part-1-1.5, PY, -1453636.734794
+Part-1-1.6, PY, -1500376.278190
+Part-1-1.7, PY, -1550769.533877
+Part-1-1.8, PY, -1605145.879929
+Part-1-1.9, PY, -1663825.023692
+Part-1-1.10, PY, -1727084.343471
+Part-1-1.11, PY, -1795104.349409
+Part-1-1.12, PY, -1867881.159605
+Part-1-1.13, PY, -1945091.767515
+Part-1-1.14, PY, -2025897.383606
+Part-1-1.15, PY, -2108678.282814
+Part-1-1.16, PY, -2190721.813844
+Part-1-1.17, PY, -2267948.683853
+Part-1-1.18, PY, -2334864.915667
+Part-1-1.19, PY, -2385019.582179
+Part-1-1.20, PY, -2412188.453521
+Part-1-1.21, PY, -2412188.453521
+Part-1-1.22, PY, -2385019.582179
+Part-1-1.23, PY, -2334864.915667
+Part-1-1.24, PY, -2267948.683853
+Part-1-1.25, PY, -2190721.813844
+Part-1-1.26, PY, -2108678.282814
+Part-1-1.27, PY, -2025897.383606
+Part-1-1.28, PY, -1945091.767515
+Part-1-1.29, PY, -1867881.159605
+Part-1-1.30, PY, -1795104.349409
+Part-1-1.31, PY, -1727084.343471
+Part-1-1.32, PY, -1663825.023692
+Part-1-1.33, PY, -1605145.879929
+Part-1-1.34, PY, -1550769.533877
+Part-1-1.35, PY, -1500376.278190
+Part-1-1.36, PY, -1453636.734794
+Part-1-1.37, PY, -1410230.492742
+Part-1-1.38, PY, -1369855.997738
+Part-1-1.39, PY, -1332235.114951
+Part-1-1.40, PY, -1297114.537367
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-117
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-118
+** 
+*Step, name=Step-118, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1319478.581115
+Part-1-1.2, PY, -1355204.685898
+Part-1-1.3, PY, -1393474.204595
+Part-1-1.4, PY, -1434544.811582
+Part-1-1.5, PY, -1478699.437118
+Part-1-1.6, PY, -1526244.834711
+Part-1-1.7, PY, -1577506.939634
+Part-1-1.8, PY, -1632820.808894
+Part-1-1.9, PY, -1692511.662031
+Part-1-1.10, PY, -1756861.659738
+Part-1-1.11, PY, -1826054.424399
+Part-1-1.12, PY, -1900086.007185
+Part-1-1.13, PY, -1978627.832472
+Part-1-1.14, PY, -2060826.648840
+Part-1-1.15, PY, -2145034.804932
+Part-1-1.16, PY, -2228492.879600
+Part-1-1.17, PY, -2307051.247368
+Part-1-1.18, PY, -2375121.207316
+Part-1-1.19, PY, -2426140.609458
+Part-1-1.20, PY, -2453777.909616
+Part-1-1.21, PY, -2453777.909616
+Part-1-1.22, PY, -2426140.609458
+Part-1-1.23, PY, -2375121.207316
+Part-1-1.24, PY, -2307051.247368
+Part-1-1.25, PY, -2228492.879600
+Part-1-1.26, PY, -2145034.804932
+Part-1-1.27, PY, -2060826.648840
+Part-1-1.28, PY, -1978627.832472
+Part-1-1.29, PY, -1900086.007185
+Part-1-1.30, PY, -1826054.424399
+Part-1-1.31, PY, -1756861.659738
+Part-1-1.32, PY, -1692511.662031
+Part-1-1.33, PY, -1632820.808894
+Part-1-1.34, PY, -1577506.939634
+Part-1-1.35, PY, -1526244.834711
+Part-1-1.36, PY, -1478699.437118
+Part-1-1.37, PY, -1434544.811582
+Part-1-1.38, PY, -1393474.204595
+Part-1-1.39, PY, -1355204.685898
+Part-1-1.40, PY, -1319478.581115
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-119
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-120
+** 
+*Step, name=Step-120, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1341842.624863
+Part-1-1.2, PY, -1378174.256846
+Part-1-1.3, PY, -1417092.411453
+Part-1-1.4, PY, -1458859.130422
+Part-1-1.5, PY, -1503762.139442
+Part-1-1.6, PY, -1552113.391232
+Part-1-1.7, PY, -1604244.345390
+Part-1-1.8, PY, -1660495.737858
+Part-1-1.9, PY, -1721198.300371
+Part-1-1.10, PY, -1786638.976005
+Part-1-1.11, PY, -1857004.499389
+Part-1-1.12, PY, -1932290.854764
+Part-1-1.13, PY, -2012163.897429
+Part-1-1.14, PY, -2095755.914075
+Part-1-1.15, PY, -2181391.327049
+Part-1-1.16, PY, -2266263.945356
+Part-1-1.17, PY, -2346153.810882
+Part-1-1.18, PY, -2415377.498966
+Part-1-1.19, PY, -2467261.636737
+Part-1-1.20, PY, -2495367.365711
+Part-1-1.21, PY, -2495367.365711
+Part-1-1.22, PY, -2467261.636737
+Part-1-1.23, PY, -2415377.498966
+Part-1-1.24, PY, -2346153.810882
+Part-1-1.25, PY, -2266263.945356
+Part-1-1.26, PY, -2181391.327049
+Part-1-1.27, PY, -2095755.914075
+Part-1-1.28, PY, -2012163.897429
+Part-1-1.29, PY, -1932290.854764
+Part-1-1.30, PY, -1857004.499389
+Part-1-1.31, PY, -1786638.976005
+Part-1-1.32, PY, -1721198.300371
+Part-1-1.33, PY, -1660495.737858
+Part-1-1.34, PY, -1604244.345390
+Part-1-1.35, PY, -1552113.391232
+Part-1-1.36, PY, -1503762.139442
+Part-1-1.37, PY, -1458859.130422
+Part-1-1.38, PY, -1417092.411453
+Part-1-1.39, PY, -1378174.256846
+Part-1-1.40, PY, -1341842.624863
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-121
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-122
+** 
+*Step, name=Step-122, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1364206.668610
+Part-1-1.2, PY, -1401143.827793
+Part-1-1.3, PY, -1440710.618310
+Part-1-1.4, PY, -1483173.449263
+Part-1-1.5, PY, -1528824.841766
+Part-1-1.6, PY, -1577981.947752
+Part-1-1.7, PY, -1630981.751147
+Part-1-1.8, PY, -1688170.666822
+Part-1-1.9, PY, -1749884.938710
+Part-1-1.10, PY, -1816416.292271
+Part-1-1.11, PY, -1887954.574379
+Part-1-1.12, PY, -1964495.702344
+Part-1-1.13, PY, -2045699.962387
+Part-1-1.14, PY, -2130685.179310
+Part-1-1.15, PY, -2217747.849167
+Part-1-1.16, PY, -2304035.011112
+Part-1-1.17, PY, -2385256.374397
+Part-1-1.18, PY, -2455633.790615
+Part-1-1.19, PY, -2508382.664016
+Part-1-1.20, PY, -2536956.821806
+Part-1-1.21, PY, -2536956.821806
+Part-1-1.22, PY, -2508382.664016
+Part-1-1.23, PY, -2455633.790615
+Part-1-1.24, PY, -2385256.374397
+Part-1-1.25, PY, -2304035.011112
+Part-1-1.26, PY, -2217747.849167
+Part-1-1.27, PY, -2130685.179310
+Part-1-1.28, PY, -2045699.962387
+Part-1-1.29, PY, -1964495.702344
+Part-1-1.30, PY, -1887954.574379
+Part-1-1.31, PY, -1816416.292271
+Part-1-1.32, PY, -1749884.938710
+Part-1-1.33, PY, -1688170.666822
+Part-1-1.34, PY, -1630981.751147
+Part-1-1.35, PY, -1577981.947752
+Part-1-1.36, PY, -1528824.841766
+Part-1-1.37, PY, -1483173.449263
+Part-1-1.38, PY, -1440710.618310
+Part-1-1.39, PY, -1401143.827793
+Part-1-1.40, PY, -1364206.668610
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-123
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-124
+** 
+*Step, name=Step-124, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1386570.712358
+Part-1-1.2, PY, -1424113.398740
+Part-1-1.3, PY, -1464328.825168
+Part-1-1.4, PY, -1507487.768103
+Part-1-1.5, PY, -1553887.544090
+Part-1-1.6, PY, -1603850.504273
+Part-1-1.7, PY, -1657719.156903
+Part-1-1.8, PY, -1715845.595786
+Part-1-1.9, PY, -1778571.577050
+Part-1-1.10, PY, -1846193.608538
+Part-1-1.11, PY, -1918904.649369
+Part-1-1.12, PY, -1996700.549923
+Part-1-1.13, PY, -2079236.027344
+Part-1-1.14, PY, -2165614.444544
+Part-1-1.15, PY, -2254104.371284
+Part-1-1.16, PY, -2341806.076868
+Part-1-1.17, PY, -2424358.937912
+Part-1-1.18, PY, -2495890.082265
+Part-1-1.19, PY, -2549503.691295
+Part-1-1.20, PY, -2578546.277902
+Part-1-1.21, PY, -2578546.277902
+Part-1-1.22, PY, -2549503.691295
+Part-1-1.23, PY, -2495890.082265
+Part-1-1.24, PY, -2424358.937912
+Part-1-1.25, PY, -2341806.076868
+Part-1-1.26, PY, -2254104.371284
+Part-1-1.27, PY, -2165614.444544
+Part-1-1.28, PY, -2079236.027344
+Part-1-1.29, PY, -1996700.549923
+Part-1-1.30, PY, -1918904.649369
+Part-1-1.31, PY, -1846193.608538
+Part-1-1.32, PY, -1778571.577050
+Part-1-1.33, PY, -1715845.595786
+Part-1-1.34, PY, -1657719.156903
+Part-1-1.35, PY, -1603850.504273
+Part-1-1.36, PY, -1553887.544090
+Part-1-1.37, PY, -1507487.768103
+Part-1-1.38, PY, -1464328.825168
+Part-1-1.39, PY, -1424113.398740
+Part-1-1.40, PY, -1386570.712358
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-125
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-126
+** 
+*Step, name=Step-126, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1408934.756106
+Part-1-1.2, PY, -1447082.969688
+Part-1-1.3, PY, -1487947.032025
+Part-1-1.4, PY, -1531802.086944
+Part-1-1.5, PY, -1578950.246414
+Part-1-1.6, PY, -1629719.060793
+Part-1-1.7, PY, -1684456.562660
+Part-1-1.8, PY, -1743520.524751
+Part-1-1.9, PY, -1807258.215389
+Part-1-1.10, PY, -1875970.924805
+Part-1-1.11, PY, -1949854.724359
+Part-1-1.12, PY, -2028905.397502
+Part-1-1.13, PY, -2112772.092301
+Part-1-1.14, PY, -2200543.709779
+Part-1-1.15, PY, -2290460.893402
+Part-1-1.16, PY, -2379577.142624
+Part-1-1.17, PY, -2463461.501426
+Part-1-1.18, PY, -2536146.373914
+Part-1-1.19, PY, -2590624.718574
+Part-1-1.20, PY, -2620135.733997
+Part-1-1.21, PY, -2620135.733997
+Part-1-1.22, PY, -2590624.718574
+Part-1-1.23, PY, -2536146.373914
+Part-1-1.24, PY, -2463461.501426
+Part-1-1.25, PY, -2379577.142624
+Part-1-1.26, PY, -2290460.893402
+Part-1-1.27, PY, -2200543.709779
+Part-1-1.28, PY, -2112772.092301
+Part-1-1.29, PY, -2028905.397502
+Part-1-1.30, PY, -1949854.724359
+Part-1-1.31, PY, -1875970.924805
+Part-1-1.32, PY, -1807258.215389
+Part-1-1.33, PY, -1743520.524751
+Part-1-1.34, PY, -1684456.562660
+Part-1-1.35, PY, -1629719.060793
+Part-1-1.36, PY, -1578950.246414
+Part-1-1.37, PY, -1531802.086944
+Part-1-1.38, PY, -1487947.032025
+Part-1-1.39, PY, -1447082.969688
+Part-1-1.40, PY, -1408934.756106
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-127
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-128
+** 
+*Step, name=Step-128, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1431298.799853
+Part-1-1.2, PY, -1470052.540635
+Part-1-1.3, PY, -1511565.238883
+Part-1-1.4, PY, -1556116.405784
+Part-1-1.5, PY, -1604012.948738
+Part-1-1.6, PY, -1655587.617314
+Part-1-1.7, PY, -1711193.968416
+Part-1-1.8, PY, -1771195.453715
+Part-1-1.9, PY, -1835944.853729
+Part-1-1.10, PY, -1905748.241072
+Part-1-1.11, PY, -1980804.799348
+Part-1-1.12, PY, -2061110.245082
+Part-1-1.13, PY, -2146308.157258
+Part-1-1.14, PY, -2235472.975013
+Part-1-1.15, PY, -2326817.415519
+Part-1-1.16, PY, -2417348.208380
+Part-1-1.17, PY, -2502564.064941
+Part-1-1.18, PY, -2576402.665563
+Part-1-1.19, PY, -2631745.745852
+Part-1-1.20, PY, -2661725.190092
+Part-1-1.21, PY, -2661725.190092
+Part-1-1.22, PY, -2631745.745852
+Part-1-1.23, PY, -2576402.665563
+Part-1-1.24, PY, -2502564.064941
+Part-1-1.25, PY, -2417348.208380
+Part-1-1.26, PY, -2326817.415519
+Part-1-1.27, PY, -2235472.975013
+Part-1-1.28, PY, -2146308.157258
+Part-1-1.29, PY, -2061110.245082
+Part-1-1.30, PY, -1980804.799348
+Part-1-1.31, PY, -1905748.241072
+Part-1-1.32, PY, -1835944.853729
+Part-1-1.33, PY, -1771195.453715
+Part-1-1.34, PY, -1711193.968416
+Part-1-1.35, PY, -1655587.617314
+Part-1-1.36, PY, -1604012.948738
+Part-1-1.37, PY, -1556116.405784
+Part-1-1.38, PY, -1511565.238883
+Part-1-1.39, PY, -1470052.540635
+Part-1-1.40, PY, -1431298.799853
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-129
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-130
+** 
+*Step, name=Step-130, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1453662.843601
+Part-1-1.2, PY, -1493022.111583
+Part-1-1.3, PY, -1535183.445740
+Part-1-1.4, PY, -1580430.724624
+Part-1-1.5, PY, -1629075.651062
+Part-1-1.6, PY, -1681456.173834
+Part-1-1.7, PY, -1737931.374173
+Part-1-1.8, PY, -1798870.382679
+Part-1-1.9, PY, -1864631.492068
+Part-1-1.10, PY, -1935525.557338
+Part-1-1.11, PY, -2011754.874338
+Part-1-1.12, PY, -2093315.092661
+Part-1-1.13, PY, -2179844.222215
+Part-1-1.14, PY, -2270402.240248
+Part-1-1.15, PY, -2363173.937637
+Part-1-1.16, PY, -2455119.274136
+Part-1-1.17, PY, -2541666.628456
+Part-1-1.18, PY, -2616658.957213
+Part-1-1.19, PY, -2672866.773131
+Part-1-1.20, PY, -2703314.646187
+Part-1-1.21, PY, -2703314.646187
+Part-1-1.22, PY, -2672866.773131
+Part-1-1.23, PY, -2616658.957213
+Part-1-1.24, PY, -2541666.628456
+Part-1-1.25, PY, -2455119.274136
+Part-1-1.26, PY, -2363173.937637
+Part-1-1.27, PY, -2270402.240248
+Part-1-1.28, PY, -2179844.222215
+Part-1-1.29, PY, -2093315.092661
+Part-1-1.30, PY, -2011754.874338
+Part-1-1.31, PY, -1935525.557338
+Part-1-1.32, PY, -1864631.492068
+Part-1-1.33, PY, -1798870.382679
+Part-1-1.34, PY, -1737931.374173
+Part-1-1.35, PY, -1681456.173834
+Part-1-1.36, PY, -1629075.651062
+Part-1-1.37, PY, -1580430.724624
+Part-1-1.38, PY, -1535183.445740
+Part-1-1.39, PY, -1493022.111583
+Part-1-1.40, PY, -1453662.843601
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-131
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-132
+** 
+*Step, name=Step-132, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1476026.887349
+Part-1-1.2, PY, -1515991.682530
+Part-1-1.3, PY, -1558801.652598
+Part-1-1.4, PY, -1604745.043465
+Part-1-1.5, PY, -1654138.353386
+Part-1-1.6, PY, -1707324.730355
+Part-1-1.7, PY, -1764668.779929
+Part-1-1.8, PY, -1826545.311644
+Part-1-1.9, PY, -1893318.130408
+Part-1-1.10, PY, -1965302.873605
+Part-1-1.11, PY, -2042704.949328
+Part-1-1.12, PY, -2125519.940241
+Part-1-1.13, PY, -2213380.287172
+Part-1-1.14, PY, -2305331.505482
+Part-1-1.15, PY, -2399530.459754
+Part-1-1.16, PY, -2492890.339892
+Part-1-1.17, PY, -2580769.191970
+Part-1-1.18, PY, -2656915.248862
+Part-1-1.19, PY, -2713987.800410
+Part-1-1.20, PY, -2744904.102282
+Part-1-1.21, PY, -2744904.102282
+Part-1-1.22, PY, -2713987.800410
+Part-1-1.23, PY, -2656915.248862
+Part-1-1.24, PY, -2580769.191970
+Part-1-1.25, PY, -2492890.339892
+Part-1-1.26, PY, -2399530.459754
+Part-1-1.27, PY, -2305331.505482
+Part-1-1.28, PY, -2213380.287172
+Part-1-1.29, PY, -2125519.940241
+Part-1-1.30, PY, -2042704.949328
+Part-1-1.31, PY, -1965302.873605
+Part-1-1.32, PY, -1893318.130408
+Part-1-1.33, PY, -1826545.311644
+Part-1-1.34, PY, -1764668.779929
+Part-1-1.35, PY, -1707324.730355
+Part-1-1.36, PY, -1654138.353386
+Part-1-1.37, PY, -1604745.043465
+Part-1-1.38, PY, -1558801.652598
+Part-1-1.39, PY, -1515991.682530
+Part-1-1.40, PY, -1476026.887349
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-133
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-134
+** 
+*Step, name=Step-134, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1498390.931097
+Part-1-1.2, PY, -1538961.253478
+Part-1-1.3, PY, -1582419.859455
+Part-1-1.4, PY, -1629059.362305
+Part-1-1.5, PY, -1679201.055710
+Part-1-1.6, PY, -1733193.286875
+Part-1-1.7, PY, -1791406.185686
+Part-1-1.8, PY, -1854220.240608
+Part-1-1.9, PY, -1922004.768747
+Part-1-1.10, PY, -1995080.189872
+Part-1-1.11, PY, -2073655.024318
+Part-1-1.12, PY, -2157724.787820
+Part-1-1.13, PY, -2246916.352130
+Part-1-1.14, PY, -2340260.770717
+Part-1-1.15, PY, -2435886.981872
+Part-1-1.16, PY, -2530661.405648
+Part-1-1.17, PY, -2619871.755485
+Part-1-1.18, PY, -2697171.540512
+Part-1-1.19, PY, -2755108.827689
+Part-1-1.20, PY, -2786493.558378
+Part-1-1.21, PY, -2786493.558378
+Part-1-1.22, PY, -2755108.827689
+Part-1-1.23, PY, -2697171.540512
+Part-1-1.24, PY, -2619871.755485
+Part-1-1.25, PY, -2530661.405648
+Part-1-1.26, PY, -2435886.981872
+Part-1-1.27, PY, -2340260.770717
+Part-1-1.28, PY, -2246916.352130
+Part-1-1.29, PY, -2157724.787820
+Part-1-1.30, PY, -2073655.024318
+Part-1-1.31, PY, -1995080.189872
+Part-1-1.32, PY, -1922004.768747
+Part-1-1.33, PY, -1854220.240608
+Part-1-1.34, PY, -1791406.185686
+Part-1-1.35, PY, -1733193.286875
+Part-1-1.36, PY, -1679201.055710
+Part-1-1.37, PY, -1629059.362305
+Part-1-1.38, PY, -1582419.859455
+Part-1-1.39, PY, -1538961.253478
+Part-1-1.40, PY, -1498390.931097
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-135
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-136
+** 
+*Step, name=Step-136, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1520754.974844
+Part-1-1.2, PY, -1561930.824425
+Part-1-1.3, PY, -1606038.066313
+Part-1-1.4, PY, -1653373.681145
+Part-1-1.5, PY, -1704263.758034
+Part-1-1.6, PY, -1759061.843396
+Part-1-1.7, PY, -1818143.591442
+Part-1-1.8, PY, -1881895.169572
+Part-1-1.9, PY, -1950691.407087
+Part-1-1.10, PY, -2024857.506139
+Part-1-1.11, PY, -2104605.099308
+Part-1-1.12, PY, -2189929.635399
+Part-1-1.13, PY, -2280452.417087
+Part-1-1.14, PY, -2375190.035952
+Part-1-1.15, PY, -2472243.503989
+Part-1-1.16, PY, -2568432.471403
+Part-1-1.17, PY, -2658974.319000
+Part-1-1.18, PY, -2737427.832161
+Part-1-1.19, PY, -2796229.854968
+Part-1-1.20, PY, -2828083.014473
+Part-1-1.21, PY, -2828083.014473
+Part-1-1.22, PY, -2796229.854968
+Part-1-1.23, PY, -2737427.832161
+Part-1-1.24, PY, -2658974.319000
+Part-1-1.25, PY, -2568432.471403
+Part-1-1.26, PY, -2472243.503989
+Part-1-1.27, PY, -2375190.035952
+Part-1-1.28, PY, -2280452.417087
+Part-1-1.29, PY, -2189929.635399
+Part-1-1.30, PY, -2104605.099308
+Part-1-1.31, PY, -2024857.506139
+Part-1-1.32, PY, -1950691.407087
+Part-1-1.33, PY, -1881895.169572
+Part-1-1.34, PY, -1818143.591442
+Part-1-1.35, PY, -1759061.843396
+Part-1-1.36, PY, -1704263.758034
+Part-1-1.37, PY, -1653373.681145
+Part-1-1.38, PY, -1606038.066313
+Part-1-1.39, PY, -1561930.824425
+Part-1-1.40, PY, -1520754.974844
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-137
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-138
+** 
+*Step, name=Step-138, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1543119.018592
+Part-1-1.2, PY, -1584900.395372
+Part-1-1.3, PY, -1629656.273171
+Part-1-1.4, PY, -1677687.999986
+Part-1-1.5, PY, -1729326.460358
+Part-1-1.6, PY, -1784930.399916
+Part-1-1.7, PY, -1844880.997199
+Part-1-1.8, PY, -1909570.098536
+Part-1-1.9, PY, -1979378.045426
+Part-1-1.10, PY, -2054634.822405
+Part-1-1.11, PY, -2135555.174297
+Part-1-1.12, PY, -2222134.482979
+Part-1-1.13, PY, -2313988.482044
+Part-1-1.14, PY, -2410119.301186
+Part-1-1.15, PY, -2508600.026107
+Part-1-1.16, PY, -2606203.537159
+Part-1-1.17, PY, -2698076.882515
+Part-1-1.18, PY, -2777684.123811
+Part-1-1.19, PY, -2837350.882247
+Part-1-1.20, PY, -2869672.470568
+Part-1-1.21, PY, -2869672.470568
+Part-1-1.22, PY, -2837350.882247
+Part-1-1.23, PY, -2777684.123811
+Part-1-1.24, PY, -2698076.882515
+Part-1-1.25, PY, -2606203.537159
+Part-1-1.26, PY, -2508600.026107
+Part-1-1.27, PY, -2410119.301186
+Part-1-1.28, PY, -2313988.482044
+Part-1-1.29, PY, -2222134.482979
+Part-1-1.30, PY, -2135555.174297
+Part-1-1.31, PY, -2054634.822405
+Part-1-1.32, PY, -1979378.045426
+Part-1-1.33, PY, -1909570.098536
+Part-1-1.34, PY, -1844880.997199
+Part-1-1.35, PY, -1784930.399916
+Part-1-1.36, PY, -1729326.460358
+Part-1-1.37, PY, -1677687.999986
+Part-1-1.38, PY, -1629656.273171
+Part-1-1.39, PY, -1584900.395372
+Part-1-1.40, PY, -1543119.018592
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-139
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-140
+** 
+*Step, name=Step-140, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1565483.062340
+Part-1-1.2, PY, -1607869.966320
+Part-1-1.3, PY, -1653274.480028
+Part-1-1.4, PY, -1702002.318826
+Part-1-1.5, PY, -1754389.162682
+Part-1-1.6, PY, -1810798.956437
+Part-1-1.7, PY, -1871618.402955
+Part-1-1.8, PY, -1937245.027501
+Part-1-1.9, PY, -2008064.683766
+Part-1-1.10, PY, -2084412.138672
+Part-1-1.11, PY, -2166505.249287
+Part-1-1.12, PY, -2254339.330558
+Part-1-1.13, PY, -2347524.547001
+Part-1-1.14, PY, -2445048.566421
+Part-1-1.15, PY, -2544956.548224
+Part-1-1.16, PY, -2643974.602915
+Part-1-1.17, PY, -2737179.446029
+Part-1-1.18, PY, -2817940.415460
+Part-1-1.19, PY, -2878471.909526
+Part-1-1.20, PY, -2911261.926663
+Part-1-1.21, PY, -2911261.926663
+Part-1-1.22, PY, -2878471.909526
+Part-1-1.23, PY, -2817940.415460
+Part-1-1.24, PY, -2737179.446029
+Part-1-1.25, PY, -2643974.602915
+Part-1-1.26, PY, -2544956.548224
+Part-1-1.27, PY, -2445048.566421
+Part-1-1.28, PY, -2347524.547001
+Part-1-1.29, PY, -2254339.330558
+Part-1-1.30, PY, -2166505.249287
+Part-1-1.31, PY, -2084412.138672
+Part-1-1.32, PY, -2008064.683766
+Part-1-1.33, PY, -1937245.027501
+Part-1-1.34, PY, -1871618.402955
+Part-1-1.35, PY, -1810798.956437
+Part-1-1.36, PY, -1754389.162682
+Part-1-1.37, PY, -1702002.318826
+Part-1-1.38, PY, -1653274.480028
+Part-1-1.39, PY, -1607869.966320
+Part-1-1.40, PY, -1565483.062340
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-141
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-142
+** 
+*Step, name=Step-142, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1587847.106087
+Part-1-1.2, PY, -1630839.537267
+Part-1-1.3, PY, -1676892.686886
+Part-1-1.4, PY, -1726316.637667
+Part-1-1.5, PY, -1779451.865006
+Part-1-1.6, PY, -1836667.512957
+Part-1-1.7, PY, -1898355.808712
+Part-1-1.8, PY, -1964919.956465
+Part-1-1.9, PY, -2036751.322105
+Part-1-1.10, PY, -2114189.454939
+Part-1-1.11, PY, -2197455.324277
+Part-1-1.12, PY, -2286544.178138
+Part-1-1.13, PY, -2381060.611958
+Part-1-1.14, PY, -2479977.831655
+Part-1-1.15, PY, -2581313.070342
+Part-1-1.16, PY, -2681745.668671
+Part-1-1.17, PY, -2776282.009544
+Part-1-1.18, PY, -2858196.707109
+Part-1-1.19, PY, -2919592.936805
+Part-1-1.20, PY, -2952851.382758
+Part-1-1.21, PY, -2952851.382758
+Part-1-1.22, PY, -2919592.936805
+Part-1-1.23, PY, -2858196.707109
+Part-1-1.24, PY, -2776282.009544
+Part-1-1.25, PY, -2681745.668671
+Part-1-1.26, PY, -2581313.070342
+Part-1-1.27, PY, -2479977.831655
+Part-1-1.28, PY, -2381060.611958
+Part-1-1.29, PY, -2286544.178138
+Part-1-1.30, PY, -2197455.324277
+Part-1-1.31, PY, -2114189.454939
+Part-1-1.32, PY, -2036751.322105
+Part-1-1.33, PY, -1964919.956465
+Part-1-1.34, PY, -1898355.808712
+Part-1-1.35, PY, -1836667.512957
+Part-1-1.36, PY, -1779451.865006
+Part-1-1.37, PY, -1726316.637667
+Part-1-1.38, PY, -1676892.686886
+Part-1-1.39, PY, -1630839.537267
+Part-1-1.40, PY, -1587847.106087
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-143
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-144
+** 
+*Step, name=Step-144, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1610211.149835
+Part-1-1.2, PY, -1653809.108215
+Part-1-1.3, PY, -1700510.893743
+Part-1-1.4, PY, -1750630.956507
+Part-1-1.5, PY, -1804514.567330
+Part-1-1.6, PY, -1862536.069478
+Part-1-1.7, PY, -1925093.214468
+Part-1-1.8, PY, -1992594.885429
+Part-1-1.9, PY, -2065437.960445
+Part-1-1.10, PY, -2143966.771206
+Part-1-1.11, PY, -2228405.399267
+Part-1-1.12, PY, -2318749.025717
+Part-1-1.13, PY, -2414596.676915
+Part-1-1.14, PY, -2514907.096890
+Part-1-1.15, PY, -2617669.592459
+Part-1-1.16, PY, -2719516.734427
+Part-1-1.17, PY, -2815384.573059
+Part-1-1.18, PY, -2898452.998759
+Part-1-1.19, PY, -2960713.964084
+Part-1-1.20, PY, -2994440.838853
+Part-1-1.21, PY, -2994440.838853
+Part-1-1.22, PY, -2960713.964084
+Part-1-1.23, PY, -2898452.998759
+Part-1-1.24, PY, -2815384.573059
+Part-1-1.25, PY, -2719516.734427
+Part-1-1.26, PY, -2617669.592459
+Part-1-1.27, PY, -2514907.096890
+Part-1-1.28, PY, -2414596.676915
+Part-1-1.29, PY, -2318749.025717
+Part-1-1.30, PY, -2228405.399267
+Part-1-1.31, PY, -2143966.771206
+Part-1-1.32, PY, -2065437.960445
+Part-1-1.33, PY, -1992594.885429
+Part-1-1.34, PY, -1925093.214468
+Part-1-1.35, PY, -1862536.069478
+Part-1-1.36, PY, -1804514.567330
+Part-1-1.37, PY, -1750630.956507
+Part-1-1.38, PY, -1700510.893743
+Part-1-1.39, PY, -1653809.108215
+Part-1-1.40, PY, -1610211.149835
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-145
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-146
+** 
+*Step, name=Step-146, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1632575.193583
+Part-1-1.2, PY, -1676778.679162
+Part-1-1.3, PY, -1724129.100601
+Part-1-1.4, PY, -1774945.275347
+Part-1-1.5, PY, -1829577.269654
+Part-1-1.6, PY, -1888404.625998
+Part-1-1.7, PY, -1951830.620225
+Part-1-1.8, PY, -2020269.814394
+Part-1-1.9, PY, -2094124.598784
+Part-1-1.10, PY, -2173744.087472
+Part-1-1.11, PY, -2259355.474257
+Part-1-1.12, PY, -2350953.873296
+Part-1-1.13, PY, -2448132.741873
+Part-1-1.14, PY, -2549836.362125
+Part-1-1.15, PY, -2654026.114577
+Part-1-1.16, PY, -2757287.800183
+Part-1-1.17, PY, -2854487.136573
+Part-1-1.18, PY, -2938709.290408
+Part-1-1.19, PY, -3001834.991363
+Part-1-1.20, PY, -3036030.294949
+Part-1-1.21, PY, -3036030.294949
+Part-1-1.22, PY, -3001834.991363
+Part-1-1.23, PY, -2938709.290408
+Part-1-1.24, PY, -2854487.136573
+Part-1-1.25, PY, -2757287.800183
+Part-1-1.26, PY, -2654026.114577
+Part-1-1.27, PY, -2549836.362125
+Part-1-1.28, PY, -2448132.741873
+Part-1-1.29, PY, -2350953.873296
+Part-1-1.30, PY, -2259355.474257
+Part-1-1.31, PY, -2173744.087472
+Part-1-1.32, PY, -2094124.598784
+Part-1-1.33, PY, -2020269.814394
+Part-1-1.34, PY, -1951830.620225
+Part-1-1.35, PY, -1888404.625998
+Part-1-1.36, PY, -1829577.269654
+Part-1-1.37, PY, -1774945.275347
+Part-1-1.38, PY, -1724129.100601
+Part-1-1.39, PY, -1676778.679162
+Part-1-1.40, PY, -1632575.193583
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-147
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-148
+** 
+*Step, name=Step-148, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1654939.237331
+Part-1-1.2, PY, -1699748.250110
+Part-1-1.3, PY, -1747747.307458
+Part-1-1.4, PY, -1799259.594188
+Part-1-1.5, PY, -1854639.971978
+Part-1-1.6, PY, -1914273.182519
+Part-1-1.7, PY, -1978568.025981
+Part-1-1.8, PY, -2047944.743358
+Part-1-1.9, PY, -2122811.237124
+Part-1-1.10, PY, -2203521.403739
+Part-1-1.11, PY, -2290305.549247
+Part-1-1.12, PY, -2383158.720876
+Part-1-1.13, PY, -2481668.806830
+Part-1-1.14, PY, -2584765.627359
+Part-1-1.15, PY, -2690382.636694
+Part-1-1.16, PY, -2795058.865939
+Part-1-1.17, PY, -2893589.700088
+Part-1-1.18, PY, -2978965.582058
+Part-1-1.19, PY, -3042956.018642
+Part-1-1.20, PY, -3077619.751044
+Part-1-1.21, PY, -3077619.751044
+Part-1-1.22, PY, -3042956.018642
+Part-1-1.23, PY, -2978965.582058
+Part-1-1.24, PY, -2893589.700088
+Part-1-1.25, PY, -2795058.865939
+Part-1-1.26, PY, -2690382.636694
+Part-1-1.27, PY, -2584765.627359
+Part-1-1.28, PY, -2481668.806830
+Part-1-1.29, PY, -2383158.720876
+Part-1-1.30, PY, -2290305.549247
+Part-1-1.31, PY, -2203521.403739
+Part-1-1.32, PY, -2122811.237124
+Part-1-1.33, PY, -2047944.743358
+Part-1-1.34, PY, -1978568.025981
+Part-1-1.35, PY, -1914273.182519
+Part-1-1.36, PY, -1854639.971978
+Part-1-1.37, PY, -1799259.594188
+Part-1-1.38, PY, -1747747.307458
+Part-1-1.39, PY, -1699748.250110
+Part-1-1.40, PY, -1654939.237331
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-149
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-150
+** 
+*Step, name=Step-150, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1677303.281078
+Part-1-1.2, PY, -1722717.821057
+Part-1-1.3, PY, -1771365.514316
+Part-1-1.4, PY, -1823573.913028
+Part-1-1.5, PY, -1879702.674303
+Part-1-1.6, PY, -1940141.739039
+Part-1-1.7, PY, -2005305.431738
+Part-1-1.8, PY, -2075619.672322
+Part-1-1.9, PY, -2151497.875463
+Part-1-1.10, PY, -2233298.720006
+Part-1-1.11, PY, -2321255.624236
+Part-1-1.12, PY, -2415363.568455
+Part-1-1.13, PY, -2515204.871787
+Part-1-1.14, PY, -2619694.892594
+Part-1-1.15, PY, -2726739.158812
+Part-1-1.16, PY, -2832829.931695
+Part-1-1.17, PY, -2932692.263603
+Part-1-1.18, PY, -3019221.873707
+Part-1-1.19, PY, -3084077.045921
+Part-1-1.20, PY, -3119209.207139
+Part-1-1.21, PY, -3119209.207139
+Part-1-1.22, PY, -3084077.045921
+Part-1-1.23, PY, -3019221.873707
+Part-1-1.24, PY, -2932692.263603
+Part-1-1.25, PY, -2832829.931695
+Part-1-1.26, PY, -2726739.158812
+Part-1-1.27, PY, -2619694.892594
+Part-1-1.28, PY, -2515204.871787
+Part-1-1.29, PY, -2415363.568455
+Part-1-1.30, PY, -2321255.624236
+Part-1-1.31, PY, -2233298.720006
+Part-1-1.32, PY, -2151497.875463
+Part-1-1.33, PY, -2075619.672322
+Part-1-1.34, PY, -2005305.431738
+Part-1-1.35, PY, -1940141.739039
+Part-1-1.36, PY, -1879702.674303
+Part-1-1.37, PY, -1823573.913028
+Part-1-1.38, PY, -1771365.514316
+Part-1-1.39, PY, -1722717.821057
+Part-1-1.40, PY, -1677303.281078
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-151
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-152
+** 
+*Step, name=Step-152, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1699667.324826
+Part-1-1.2, PY, -1745687.392004
+Part-1-1.3, PY, -1794983.721173
+Part-1-1.4, PY, -1847888.231868
+Part-1-1.5, PY, -1904765.376627
+Part-1-1.6, PY, -1966010.295560
+Part-1-1.7, PY, -2032042.837494
+Part-1-1.8, PY, -2103294.601287
+Part-1-1.9, PY, -2180184.513803
+Part-1-1.10, PY, -2263076.036272
+Part-1-1.11, PY, -2352205.699226
+Part-1-1.12, PY, -2447568.416035
+Part-1-1.13, PY, -2548740.936744
+Part-1-1.14, PY, -2654624.157828
+Part-1-1.15, PY, -2763095.680929
+Part-1-1.16, PY, -2870600.997451
+Part-1-1.17, PY, -2971794.827118
+Part-1-1.18, PY, -3059478.165357
+Part-1-1.19, PY, -3125198.073200
+Part-1-1.20, PY, -3160798.663234
+Part-1-1.21, PY, -3160798.663234
+Part-1-1.22, PY, -3125198.073200
+Part-1-1.23, PY, -3059478.165357
+Part-1-1.24, PY, -2971794.827118
+Part-1-1.25, PY, -2870600.997451
+Part-1-1.26, PY, -2763095.680929
+Part-1-1.27, PY, -2654624.157828
+Part-1-1.28, PY, -2548740.936744
+Part-1-1.29, PY, -2447568.416035
+Part-1-1.30, PY, -2352205.699226
+Part-1-1.31, PY, -2263076.036272
+Part-1-1.32, PY, -2180184.513803
+Part-1-1.33, PY, -2103294.601287
+Part-1-1.34, PY, -2032042.837494
+Part-1-1.35, PY, -1966010.295560
+Part-1-1.36, PY, -1904765.376627
+Part-1-1.37, PY, -1847888.231868
+Part-1-1.38, PY, -1794983.721173
+Part-1-1.39, PY, -1745687.392004
+Part-1-1.40, PY, -1699667.324826
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-153
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-154
+** 
+*Step, name=Step-154, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1722031.368574
+Part-1-1.2, PY, -1768656.962952
+Part-1-1.3, PY, -1818601.928031
+Part-1-1.4, PY, -1872202.550709
+Part-1-1.5, PY, -1929828.078951
+Part-1-1.6, PY, -1991878.852080
+Part-1-1.7, PY, -2058780.243251
+Part-1-1.8, PY, -2130969.530251
+Part-1-1.9, PY, -2208871.152142
+Part-1-1.10, PY, -2292853.352539
+Part-1-1.11, PY, -2383155.774216
+Part-1-1.12, PY, -2479773.263614
+Part-1-1.13, PY, -2582277.001701
+Part-1-1.14, PY, -2689553.423063
+Part-1-1.15, PY, -2799452.203047
+Part-1-1.16, PY, -2908372.063207
+Part-1-1.17, PY, -3010897.390632
+Part-1-1.18, PY, -3099734.457006
+Part-1-1.19, PY, -3166319.100479
+Part-1-1.20, PY, -3202388.119329
+Part-1-1.21, PY, -3202388.119329
+Part-1-1.22, PY, -3166319.100479
+Part-1-1.23, PY, -3099734.457006
+Part-1-1.24, PY, -3010897.390632
+Part-1-1.25, PY, -2908372.063207
+Part-1-1.26, PY, -2799452.203047
+Part-1-1.27, PY, -2689553.423063
+Part-1-1.28, PY, -2582277.001701
+Part-1-1.29, PY, -2479773.263614
+Part-1-1.30, PY, -2383155.774216
+Part-1-1.31, PY, -2292853.352539
+Part-1-1.32, PY, -2208871.152142
+Part-1-1.33, PY, -2130969.530251
+Part-1-1.34, PY, -2058780.243251
+Part-1-1.35, PY, -1991878.852080
+Part-1-1.36, PY, -1929828.078951
+Part-1-1.37, PY, -1872202.550709
+Part-1-1.38, PY, -1818601.928031
+Part-1-1.39, PY, -1768656.962952
+Part-1-1.40, PY, -1722031.368574
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-155
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-156
+** 
+*Step, name=Step-156, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1744395.412321
+Part-1-1.2, PY, -1791626.533899
+Part-1-1.3, PY, -1842220.134888
+Part-1-1.4, PY, -1896516.869549
+Part-1-1.5, PY, -1954890.781275
+Part-1-1.6, PY, -2017747.408601
+Part-1-1.7, PY, -2085517.649007
+Part-1-1.8, PY, -2158644.459215
+Part-1-1.9, PY, -2237557.790482
+Part-1-1.10, PY, -2322630.668806
+Part-1-1.11, PY, -2414105.849206
+Part-1-1.12, PY, -2511978.111194
+Part-1-1.13, PY, -2615813.066658
+Part-1-1.14, PY, -2724482.688297
+Part-1-1.15, PY, -2835808.725164
+Part-1-1.16, PY, -2946143.128963
+Part-1-1.17, PY, -3049999.954147
+Part-1-1.18, PY, -3139990.748655
+Part-1-1.19, PY, -3207440.127758
+Part-1-1.20, PY, -3243977.575425
+Part-1-1.21, PY, -3243977.575425
+Part-1-1.22, PY, -3207440.127758
+Part-1-1.23, PY, -3139990.748655
+Part-1-1.24, PY, -3049999.954147
+Part-1-1.25, PY, -2946143.128963
+Part-1-1.26, PY, -2835808.725164
+Part-1-1.27, PY, -2724482.688297
+Part-1-1.28, PY, -2615813.066658
+Part-1-1.29, PY, -2511978.111194
+Part-1-1.30, PY, -2414105.849206
+Part-1-1.31, PY, -2322630.668806
+Part-1-1.32, PY, -2237557.790482
+Part-1-1.33, PY, -2158644.459215
+Part-1-1.34, PY, -2085517.649007
+Part-1-1.35, PY, -2017747.408601
+Part-1-1.36, PY, -1954890.781275
+Part-1-1.37, PY, -1896516.869549
+Part-1-1.38, PY, -1842220.134888
+Part-1-1.39, PY, -1791626.533899
+Part-1-1.40, PY, -1744395.412321
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-157
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-158
+** 
+*Step, name=Step-158, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1766759.456069
+Part-1-1.2, PY, -1814596.104847
+Part-1-1.3, PY, -1865838.341746
+Part-1-1.4, PY, -1920831.188390
+Part-1-1.5, PY, -1979953.483599
+Part-1-1.6, PY, -2043615.965122
+Part-1-1.7, PY, -2112255.054764
+Part-1-1.8, PY, -2186319.388179
+Part-1-1.9, PY, -2266244.428822
+Part-1-1.10, PY, -2352407.985073
+Part-1-1.11, PY, -2445055.924196
+Part-1-1.12, PY, -2544182.958773
+Part-1-1.13, PY, -2649349.131615
+Part-1-1.14, PY, -2759411.953532
+Part-1-1.15, PY, -2872165.247282
+Part-1-1.16, PY, -2983914.194719
+Part-1-1.17, PY, -3089102.517662
+Part-1-1.18, PY, -3180247.040305
+Part-1-1.19, PY, -3248561.155037
+Part-1-1.20, PY, -3285567.031520
+Part-1-1.21, PY, -3285567.031520
+Part-1-1.22, PY, -3248561.155037
+Part-1-1.23, PY, -3180247.040305
+Part-1-1.24, PY, -3089102.517662
+Part-1-1.25, PY, -2983914.194719
+Part-1-1.26, PY, -2872165.247282
+Part-1-1.27, PY, -2759411.953532
+Part-1-1.28, PY, -2649349.131615
+Part-1-1.29, PY, -2544182.958773
+Part-1-1.30, PY, -2445055.924196
+Part-1-1.31, PY, -2352407.985073
+Part-1-1.32, PY, -2266244.428822
+Part-1-1.33, PY, -2186319.388179
+Part-1-1.34, PY, -2112255.054764
+Part-1-1.35, PY, -2043615.965122
+Part-1-1.36, PY, -1979953.483599
+Part-1-1.37, PY, -1920831.188390
+Part-1-1.38, PY, -1865838.341746
+Part-1-1.39, PY, -1814596.104847
+Part-1-1.40, PY, -1766759.456069
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-159
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-160
+** 
+*Step, name=Step-160, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1789123.499817
+Part-1-1.2, PY, -1837565.675794
+Part-1-1.3, PY, -1889456.548604
+Part-1-1.4, PY, -1945145.507230
+Part-1-1.5, PY, -2005016.185923
+Part-1-1.6, PY, -2069484.521642
+Part-1-1.7, PY, -2138992.460521
+Part-1-1.8, PY, -2213994.317144
+Part-1-1.9, PY, -2294931.067161
+Part-1-1.10, PY, -2382185.301339
+Part-1-1.11, PY, -2476005.999185
+Part-1-1.12, PY, -2576387.806352
+Part-1-1.13, PY, -2682885.196573
+Part-1-1.14, PY, -2794341.218767
+Part-1-1.15, PY, -2908521.769399
+Part-1-1.16, PY, -3021685.260475
+Part-1-1.17, PY, -3128205.081176
+Part-1-1.18, PY, -3220503.331954
+Part-1-1.19, PY, -3289682.182316
+Part-1-1.20, PY, -3327156.487615
+Part-1-1.21, PY, -3327156.487615
+Part-1-1.22, PY, -3289682.182316
+Part-1-1.23, PY, -3220503.331954
+Part-1-1.24, PY, -3128205.081176
+Part-1-1.25, PY, -3021685.260475
+Part-1-1.26, PY, -2908521.769399
+Part-1-1.27, PY, -2794341.218767
+Part-1-1.28, PY, -2682885.196573
+Part-1-1.29, PY, -2576387.806352
+Part-1-1.30, PY, -2476005.999185
+Part-1-1.31, PY, -2382185.301339
+Part-1-1.32, PY, -2294931.067161
+Part-1-1.33, PY, -2213994.317144
+Part-1-1.34, PY, -2138992.460521
+Part-1-1.35, PY, -2069484.521642
+Part-1-1.36, PY, -2005016.185923
+Part-1-1.37, PY, -1945145.507230
+Part-1-1.38, PY, -1889456.548604
+Part-1-1.39, PY, -1837565.675794
+Part-1-1.40, PY, -1789123.499817
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-161
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-162
+** 
+*Step, name=Step-162, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1811487.543565
+Part-1-1.2, PY, -1860535.246742
+Part-1-1.3, PY, -1913074.755461
+Part-1-1.4, PY, -1969459.826070
+Part-1-1.5, PY, -2030078.888247
+Part-1-1.6, PY, -2095353.078163
+Part-1-1.7, PY, -2165729.866277
+Part-1-1.8, PY, -2241669.246108
+Part-1-1.9, PY, -2323617.705501
+Part-1-1.10, PY, -2411962.617606
+Part-1-1.11, PY, -2506956.074175
+Part-1-1.12, PY, -2608592.653932
+Part-1-1.13, PY, -2716421.261530
+Part-1-1.14, PY, -2829270.484001
+Part-1-1.15, PY, -2944878.291517
+Part-1-1.16, PY, -3059456.326231
+Part-1-1.17, PY, -3167307.644691
+Part-1-1.18, PY, -3260759.623604
+Part-1-1.19, PY, -3330803.209595
+Part-1-1.20, PY, -3368745.943710
+Part-1-1.21, PY, -3368745.943710
+Part-1-1.22, PY, -3330803.209595
+Part-1-1.23, PY, -3260759.623604
+Part-1-1.24, PY, -3167307.644691
+Part-1-1.25, PY, -3059456.326231
+Part-1-1.26, PY, -2944878.291517
+Part-1-1.27, PY, -2829270.484001
+Part-1-1.28, PY, -2716421.261530
+Part-1-1.29, PY, -2608592.653932
+Part-1-1.30, PY, -2506956.074175
+Part-1-1.31, PY, -2411962.617606
+Part-1-1.32, PY, -2323617.705501
+Part-1-1.33, PY, -2241669.246108
+Part-1-1.34, PY, -2165729.866277
+Part-1-1.35, PY, -2095353.078163
+Part-1-1.36, PY, -2030078.888247
+Part-1-1.37, PY, -1969459.826070
+Part-1-1.38, PY, -1913074.755461
+Part-1-1.39, PY, -1860535.246742
+Part-1-1.40, PY, -1811487.543565
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-163
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-164
+** 
+*Step, name=Step-164, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1833851.587312
+Part-1-1.2, PY, -1883504.817689
+Part-1-1.3, PY, -1936692.962319
+Part-1-1.4, PY, -1993774.144911
+Part-1-1.5, PY, -2055141.590571
+Part-1-1.6, PY, -2121221.634683
+Part-1-1.7, PY, -2192467.272034
+Part-1-1.8, PY, -2269344.175072
+Part-1-1.9, PY, -2352304.343840
+Part-1-1.10, PY, -2441739.933873
+Part-1-1.11, PY, -2537906.149165
+Part-1-1.12, PY, -2640797.501511
+Part-1-1.13, PY, -2749957.326487
+Part-1-1.14, PY, -2864199.749236
+Part-1-1.15, PY, -2981234.813634
+Part-1-1.16, PY, -3097227.391987
+Part-1-1.17, PY, -3206410.208206
+Part-1-1.18, PY, -3301015.915253
+Part-1-1.19, PY, -3371924.236873
+Part-1-1.20, PY, -3410335.399805
+Part-1-1.21, PY, -3410335.399805
+Part-1-1.22, PY, -3371924.236873
+Part-1-1.23, PY, -3301015.915253
+Part-1-1.24, PY, -3206410.208206
+Part-1-1.25, PY, -3097227.391987
+Part-1-1.26, PY, -2981234.813634
+Part-1-1.27, PY, -2864199.749236
+Part-1-1.28, PY, -2749957.326487
+Part-1-1.29, PY, -2640797.501511
+Part-1-1.30, PY, -2537906.149165
+Part-1-1.31, PY, -2441739.933873
+Part-1-1.32, PY, -2352304.343840
+Part-1-1.33, PY, -2269344.175072
+Part-1-1.34, PY, -2192467.272034
+Part-1-1.35, PY, -2121221.634683
+Part-1-1.36, PY, -2055141.590571
+Part-1-1.37, PY, -1993774.144911
+Part-1-1.38, PY, -1936692.962319
+Part-1-1.39, PY, -1883504.817689
+Part-1-1.40, PY, -1833851.587312
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-165
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-166
+** 
+*Step, name=Step-166, nlgeom=YES
+*Static
+0.005, 0.005, 5e-07, 0.005
+** 
+** LOADS
+** 
+*Dload, CONSTANT RESULTANT=YES, OP=MOD
+Part-1-1.1, PY, -1856215.631060
+Part-1-1.2, PY, -1906474.388636
+Part-1-1.3, PY, -1960311.169176
+Part-1-1.4, PY, -2018088.463751
+Part-1-1.5, PY, -2080204.292895
+Part-1-1.6, PY, -2147090.191204
+Part-1-1.7, PY, -2219204.677790
+Part-1-1.8, PY, -2297019.104037
+Part-1-1.9, PY, -2380990.982180
+Part-1-1.10, PY, -2471517.250140
+Part-1-1.11, PY, -2568856.224155
+Part-1-1.12, PY, -2673002.349091
+Part-1-1.13, PY, -2783493.391444
+Part-1-1.14, PY, -2899129.014470
+Part-1-1.15, PY, -3017591.335752
+Part-1-1.16, PY, -3134998.457743
+Part-1-1.17, PY, -3245512.771720
+Part-1-1.18, PY, -3341272.206903
+Part-1-1.19, PY, -3413045.264152
+Part-1-1.20, PY, -3451924.855901
+Part-1-1.21, PY, -3451924.855901
+Part-1-1.22, PY, -3413045.264152
+Part-1-1.23, PY, -3341272.206903
+Part-1-1.24, PY, -3245512.771720
+Part-1-1.25, PY, -3134998.457743
+Part-1-1.26, PY, -3017591.335752
+Part-1-1.27, PY, -2899129.014470
+Part-1-1.28, PY, -2783493.391444
+Part-1-1.29, PY, -2673002.349091
+Part-1-1.30, PY, -2568856.224155
+Part-1-1.31, PY, -2471517.250140
+Part-1-1.32, PY, -2380990.982180
+Part-1-1.33, PY, -2297019.104037
+Part-1-1.34, PY, -2219204.677790
+Part-1-1.35, PY, -2147090.191204
+Part-1-1.36, PY, -2080204.292895
+Part-1-1.37, PY, -2018088.463751
+Part-1-1.38, PY, -1960311.169176
+Part-1-1.39, PY, -1906474.388636
+Part-1-1.40, PY, -1856215.631060
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-167
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP

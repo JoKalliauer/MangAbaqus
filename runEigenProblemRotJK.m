@@ -4,7 +4,8 @@ phiMaxJK = cell(length(lambda0),1);
 displacements = cell(length(matches),1);
 %% solve EigvalueProblem
 if usejava('jvm'); waitbar(0,wbrEP,'runEigenProblem EigvalueProblemRot');end
-for i = 1:length(matches)
+lasti=min([numel(Displ) length(matches)]);
+for i = 1:lasti
  if usejava('jvm'); waitbar(i/length(matches),wbrEP,'runEigenProblem EigvalueProblemrot');end
  %for i
  if i==0

@@ -3,7 +3,7 @@
 ::REM:: chmod u+r *
 ::REM:: make clean
 if exist *.o del *.o
-if exist output del output
+::REM:: if exist output del output
 git config --global core.autocrlf input
 git config --global core.eol lf
 git config core.eol lf

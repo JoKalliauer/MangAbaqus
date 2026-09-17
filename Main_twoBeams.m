@@ -16,17 +16,15 @@
   
   % possible types of analysis
   modelprops.typeofanalysis = 'KNL2'; modelprops.sigma=0; %[ Kt - EW * Kt0 ]
-  modelprops.numofelm = 10;%
+  modelprops.numofelm = 50;%
   
   epsil = .02;  % finite difference step %epsil = 0.005;
   sortType = 'forwardJK'; % eigenvectors sorting type: 'none', 'forwards', 'backwards',  'forwardJK'
   %plotfig= [14,15,-14,900,902,906,908]; %#ok<*NBRAK>
-  plotfig=[15,976];
+  plotfig=[35,976];
   %forcedeig = [3,4]; %1; % forced eigenvector number 'none' sorting
  
  
-  modelprops.elementtype = eltype;
-  
   %modelprops.lambda = 5*epsil; % do not go over snap-through point
   modelprops.lambda = 0:epsil:2; %(0.78-4*epsil); % do not go over snap-through point 5*epsil:10*epsil:(0.78-4*epsil)
   modelprops.epsilon = epsil;
@@ -34,14 +32,15 @@
   %
   
   modelprops.profil.tw= 8.6e-3;
-  modelprops.forceAbaqus=1; %default: false
-  modelprops.forcerun=1;
+  modelprops.forceAbaqus=0; %default: false
+  modelprops.forcerun=0;
   modelprops.numofeigs=1;
   modelprops.allowComplex=true;
   main.closall=0;
-  main.savefigures=true;
-  modelprops.ask_delete=0;
+  main.savefigures=1;
+  modelprops.ask_delete=true;
   main.whichEV='k0_11'; % main.whichEV='bungle'; main.whichEV='Disp'; main.whichEV='Rot'; main.whichEV='wrap'; main.whichEV='Hyb'; main.whichEV='bungle_rKr';
+  main.xBezug='P'; %n..normalisiert; d..differenz zut Refwert
   %main.rstabil=0.9999998;
   
   %modelprops.sigma=-.5;
