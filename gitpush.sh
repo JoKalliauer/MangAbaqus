@@ -13,7 +13,7 @@ if [ -f *.owncloud ]; then
     esac
 fi
 
-
+git remote set-url origin https://jkalliau@gitlab.imws.tuwien.ac.at/jkalliau/MangAbaqus.git
 git config --global core.eol lf
 git config core.eol lf
 git pull
@@ -23,7 +23,7 @@ git reset -- AbaqusRuns/* AnalysisResults/*  Output/* *.mat *.m~ *.mtx *.png *.e
 git status
 
 
-    read -p "Do you wish to proceed?" yn
+    read -p "Do you wish to proceed with commit & push? (y/n) " yn
     case $yn in
         [Yy]* ) git commit -m "Update";git push;;
         [Nn]* ) exit;;
