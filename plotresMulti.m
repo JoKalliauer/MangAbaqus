@@ -203,7 +203,10 @@ if export && isfield(model,'load')
   end
  elseif strcmp(model.filename(1),'c')%canti
   xlabelload='point load [N]';
- elseif strcmp(model.filename(1),'K')%Kreis_arch3D
+ elseif strcmp(model.filename(1),'K')%Kreis_arch3D %Stuetlinienbogen mit Einzellast
+  xlabelload='point load $p$ [N]';
+  xValload=model.load(1:lengthlam-1);%/100000;
+  xValload0=model.load0;%/100000;
   xValfulllambda0Mult=1/0.15;% rought estimate where the first complex eigenvalue gets negative
  else %everything unknown
   xlabelload='load';
@@ -355,11 +358,15 @@ elseif strcmp(xBezug,'d')%lambda differenz
  myxlabelload='$\frac{P-\bar{P}}{\bar{P}}$';
  %xlimJK=[-.1 .1];
  %xlimJK=[-1 1];
-elseif strcmp(xBezug,'P')
+elseif strcmp(xBezug,'P') || strcmp(xBezug,'abs(P)') 
  xPlot0=xValload0(1:end);%x=lambda(3:end)
  xPlot=xValload0(2:end);%x=lambda(3:end)
  myxlabelload=xlabelload;
- FullxPlot0=[0;model.fullload(1:end-3)];%different from xPlot0 if lambda(1)>>epsil
+ if strcmp(xBezug,'abs(P)')
+  FullxPlot0=[0;abs(model.fullload(1:end-3))];%different from xPlot0 if lambda(1)>>epsil
+ else
+  FullxPlot0=[0;model.fullload(1:end-3)];%different from xPlot0 if lambda(1)>>epsil
+ end
 elseif strcmp(xBezug,'i') %Abaqus-Lambda
  xPlot0=model.lambdainput(1:end)/main.xBezugNr; %xValfullload0
  xPlot=xPlot0(2:end);%model.fulllambda(1:end); %xValfullload0
@@ -427,6 +434,11 @@ end
   else
    LAM = [];
   end
+
+  if ~exist('Output/Figures/SVG', 'dir') && exist('Output/Figures', 'dir')
+    mkdir('Output/Figures/SVG');
+  end
+
 
  if ismember(1,plotfig) && ~strcmp(main.whichEV,'skip')
   figure(1);
@@ -783,7 +795,9 @@ end
    maxy4=max([y4,1.0]);
     bbb = gca();
     obergrenze=min(2.5,max(round(abs(maxy4),2,'significant'),maxy4));
-    bbb.YLim = [-1.2,obergrenze];
+    untergrenze=max(-1.2,min(0,maxy4));
+    bbb.YLim = [untergrenze,obergrenze];
+    cfig('yMin')=untergrenze;
     cfig('yMax')=obergrenze;
   end
    figname='_LAM15';
@@ -1114,7 +1128,9 @@ end
   title(modelfilename)
   bbb.XAxisLocation = 'origin';
   bbb.YAxisLocation = 'origin';
-  plot(lambda(1:end),(res(k3).TAU(1:end)),'LineStyle','-','Marker',markJK,'LineWidth',1.5,'Color',colJK);
+  yData=res(k3).TAU(1:end);
+  yNumel=numel(yData);
+  plot(lambda(1:yNumel),(yData),'LineStyle','-','Marker',markJK,'LineWidth',1.5,'Color',colJK);
   %yticks(0:.05:1)
   bbb.XLim = [0 inf];
   if model.savefigures==true

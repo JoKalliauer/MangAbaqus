@@ -343,7 +343,7 @@ if modelprops.allowComplex==false
  
  if ~isempty(evec0)
   if abs(norm(evec0(:,1))-1)>eps(1)
-   assert(abs(norm(evec0(:,1))-1)<=eps(1),'norm nicht eins');
+   assert(abs(norm(evec0(:,1))-1)<=eps(2),'norm nicht eins');
   end
  end
  

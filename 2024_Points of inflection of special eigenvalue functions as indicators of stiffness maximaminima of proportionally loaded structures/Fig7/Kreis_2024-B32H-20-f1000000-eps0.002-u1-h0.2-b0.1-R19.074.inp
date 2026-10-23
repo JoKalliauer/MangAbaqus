@@ -1,0 +1,7146 @@
+*Include, input=Kreis_2024-B32H-20-f1000000-eps0.002-u1-h0.2-b0.1-R19.074.inpData
+** ----------------------------------------------------------------
+*STEP, name=Lambda-1
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-2
+** 
+*Step, name=Step-2, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=NEW
+TopNode, 2, -2000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-3
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-4
+** 
+*Step, name=Step-4, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -4000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-5
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-6
+** 
+*Step, name=Step-6, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -6000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-7
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-8
+** 
+*Step, name=Step-8, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -8000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-9
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-10
+** 
+*Step, name=Step-10, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -10000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-11
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-12
+** 
+*Step, name=Step-12, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -12000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-13
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-14
+** 
+*Step, name=Step-14, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -14000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-15
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-16
+** 
+*Step, name=Step-16, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -16000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-17
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-18
+** 
+*Step, name=Step-18, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -18000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-19
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-20
+** 
+*Step, name=Step-20, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -20000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-21
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-22
+** 
+*Step, name=Step-22, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -22000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-23
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-24
+** 
+*Step, name=Step-24, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -24000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-25
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-26
+** 
+*Step, name=Step-26, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -26000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-27
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-28
+** 
+*Step, name=Step-28, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -28000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-29
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-30
+** 
+*Step, name=Step-30, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -30000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-31
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-32
+** 
+*Step, name=Step-32, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -32000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-33
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-34
+** 
+*Step, name=Step-34, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -34000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-35
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-36
+** 
+*Step, name=Step-36, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -36000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-37
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-38
+** 
+*Step, name=Step-38, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -38000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-39
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-40
+** 
+*Step, name=Step-40, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -40000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-41
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-42
+** 
+*Step, name=Step-42, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -42000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-43
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-44
+** 
+*Step, name=Step-44, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -44000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-45
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-46
+** 
+*Step, name=Step-46, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -46000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-47
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-48
+** 
+*Step, name=Step-48, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -48000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-49
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-50
+** 
+*Step, name=Step-50, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -50000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-51
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-52
+** 
+*Step, name=Step-52, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -52000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-53
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-54
+** 
+*Step, name=Step-54, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -54000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-55
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-56
+** 
+*Step, name=Step-56, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -56000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-57
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-58
+** 
+*Step, name=Step-58, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -58000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-59
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-60
+** 
+*Step, name=Step-60, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -60000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-61
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-62
+** 
+*Step, name=Step-62, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -62000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-63
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-64
+** 
+*Step, name=Step-64, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -64000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-65
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-66
+** 
+*Step, name=Step-66, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -66000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-67
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-68
+** 
+*Step, name=Step-68, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -68000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-69
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-70
+** 
+*Step, name=Step-70, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -70000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-71
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-72
+** 
+*Step, name=Step-72, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -72000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-73
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-74
+** 
+*Step, name=Step-74, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -74000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-75
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-76
+** 
+*Step, name=Step-76, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -76000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-77
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-78
+** 
+*Step, name=Step-78, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -78000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-79
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-80
+** 
+*Step, name=Step-80, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -80000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-81
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-82
+** 
+*Step, name=Step-82, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -82000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-83
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-84
+** 
+*Step, name=Step-84, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -84000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-85
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-86
+** 
+*Step, name=Step-86, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -86000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-87
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-88
+** 
+*Step, name=Step-88, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -88000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-89
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-90
+** 
+*Step, name=Step-90, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -90000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-91
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-92
+** 
+*Step, name=Step-92, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -92000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-93
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-94
+** 
+*Step, name=Step-94, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -94000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-95
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-96
+** 
+*Step, name=Step-96, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -96000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-97
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-98
+** 
+*Step, name=Step-98, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -98000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-99
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-100
+** 
+*Step, name=Step-100, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -100000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-101
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-102
+** 
+*Step, name=Step-102, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -102000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-103
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-104
+** 
+*Step, name=Step-104, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -104000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-105
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-106
+** 
+*Step, name=Step-106, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -106000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-107
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-108
+** 
+*Step, name=Step-108, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -108000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-109
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-110
+** 
+*Step, name=Step-110, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -110000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-111
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-112
+** 
+*Step, name=Step-112, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -112000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-113
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-114
+** 
+*Step, name=Step-114, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -114000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-115
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-116
+** 
+*Step, name=Step-116, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -116000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-117
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-118
+** 
+*Step, name=Step-118, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -118000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-119
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-120
+** 
+*Step, name=Step-120, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -120000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-121
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-122
+** 
+*Step, name=Step-122, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -122000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-123
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-124
+** 
+*Step, name=Step-124, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -124000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-125
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-126
+** 
+*Step, name=Step-126, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -126000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-127
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-128
+** 
+*Step, name=Step-128, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -128000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-129
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-130
+** 
+*Step, name=Step-130, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -130000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-131
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-132
+** 
+*Step, name=Step-132, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -132000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-133
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-134
+** 
+*Step, name=Step-134, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -134000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-135
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-136
+** 
+*Step, name=Step-136, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -136000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-137
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-138
+** 
+*Step, name=Step-138, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -138000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-139
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-140
+** 
+*Step, name=Step-140, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -140000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-141
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-142
+** 
+*Step, name=Step-142, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -142000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-143
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-144
+** 
+*Step, name=Step-144, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -144000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-145
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-146
+** 
+*Step, name=Step-146, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -146000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-147
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-148
+** 
+*Step, name=Step-148, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -148000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-149
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-150
+** 
+*Step, name=Step-150, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -150000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-151
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-152
+** 
+*Step, name=Step-152, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -152000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-153
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-154
+** 
+*Step, name=Step-154, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -154000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-155
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-156
+** 
+*Step, name=Step-156, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -156000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-157
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-158
+** 
+*Step, name=Step-158, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -158000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-159
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-160
+** 
+*Step, name=Step-160, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -160000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-161
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-162
+** 
+*Step, name=Step-162, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -162000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-163
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-164
+** 
+*Step, name=Step-164, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -164000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-165
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-166
+** 
+*Step, name=Step-166, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -166000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-167
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-168
+** 
+*Step, name=Step-168, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -168000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-169
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-170
+** 
+*Step, name=Step-170, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -170000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-171
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-172
+** 
+*Step, name=Step-172, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -172000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-173
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-174
+** 
+*Step, name=Step-174, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -174000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-175
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-176
+** 
+*Step, name=Step-176, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -176000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-177
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-178
+** 
+*Step, name=Step-178, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -178000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-179
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-180
+** 
+*Step, name=Step-180, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -180000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-181
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-182
+** 
+*Step, name=Step-182, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -182000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-183
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-184
+** 
+*Step, name=Step-184, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -184000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-185
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-186
+** 
+*Step, name=Step-186, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -186000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-187
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-188
+** 
+*Step, name=Step-188, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -188000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-189
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-190
+** 
+*Step, name=Step-190, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -190000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-191
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-192
+** 
+*Step, name=Step-192, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -192000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-193
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-194
+** 
+*Step, name=Step-194, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -194000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-195
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-196
+** 
+*Step, name=Step-196, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -196000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-197
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-198
+** 
+*Step, name=Step-198, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -198000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-199
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-200
+** 
+*Step, name=Step-200, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -200000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-201
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-202
+** 
+*Step, name=Step-202, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -202000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-203
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-204
+** 
+*Step, name=Step-204, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -204000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-205
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-206
+** 
+*Step, name=Step-206, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -206000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-207
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-208
+** 
+*Step, name=Step-208, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -208000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-209
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-210
+** 
+*Step, name=Step-210, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -210000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-211
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-212
+** 
+*Step, name=Step-212, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -212000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-213
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-214
+** 
+*Step, name=Step-214, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -214000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-215
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-216
+** 
+*Step, name=Step-216, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -216000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-217
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-218
+** 
+*Step, name=Step-218, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -218000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-219
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-220
+** 
+*Step, name=Step-220, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -220000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-221
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-222
+** 
+*Step, name=Step-222, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -222000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-223
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-224
+** 
+*Step, name=Step-224, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -224000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-225
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-226
+** 
+*Step, name=Step-226, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -226000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-227
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-228
+** 
+*Step, name=Step-228, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -228000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-229
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-230
+** 
+*Step, name=Step-230, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -230000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-231
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-232
+** 
+*Step, name=Step-232, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -232000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-233
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-234
+** 
+*Step, name=Step-234, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -234000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-235
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-236
+** 
+*Step, name=Step-236, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -236000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-237
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-238
+** 
+*Step, name=Step-238, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -238000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-239
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-240
+** 
+*Step, name=Step-240, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -240000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-241
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-242
+** 
+*Step, name=Step-242, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -242000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-243
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-244
+** 
+*Step, name=Step-244, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -244000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-245
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-246
+** 
+*Step, name=Step-246, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -246000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-247
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-248
+** 
+*Step, name=Step-248, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -248000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-249
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-250
+** 
+*Step, name=Step-250, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -250000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-251
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-252
+** 
+*Step, name=Step-252, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -252000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-253
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-254
+** 
+*Step, name=Step-254, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -254000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-255
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-256
+** 
+*Step, name=Step-256, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -256000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-257
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-258
+** 
+*Step, name=Step-258, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -258000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-259
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-260
+** 
+*Step, name=Step-260, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -260000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-261
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-262
+** 
+*Step, name=Step-262, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -262000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-263
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-264
+** 
+*Step, name=Step-264, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -264000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-265
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-266
+** 
+*Step, name=Step-266, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -266000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-267
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-268
+** 
+*Step, name=Step-268, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -268000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-269
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-270
+** 
+*Step, name=Step-270, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -270000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-271
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-272
+** 
+*Step, name=Step-272, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -272000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-273
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-274
+** 
+*Step, name=Step-274, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -274000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-275
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-276
+** 
+*Step, name=Step-276, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -276000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-277
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-278
+** 
+*Step, name=Step-278, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -278000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-279
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-280
+** 
+*Step, name=Step-280, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -280000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-281
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-282
+** 
+*Step, name=Step-282, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -282000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-283
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-284
+** 
+*Step, name=Step-284, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -284000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-285
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-286
+** 
+*Step, name=Step-286, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -286000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-287
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-288
+** 
+*Step, name=Step-288, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -288000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-289
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-290
+** 
+*Step, name=Step-290, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -290000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-291
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-292
+** 
+*Step, name=Step-292, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -292000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-293
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-294
+** 
+*Step, name=Step-294, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -294000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-295
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-296
+** 
+*Step, name=Step-296, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -296000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-297
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-298
+** 
+*Step, name=Step-298, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -298000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-299
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-300
+** 
+*Step, name=Step-300, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -300000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-301
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-302
+** 
+*Step, name=Step-302, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -302000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-303
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-304
+** 
+*Step, name=Step-304, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -304000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-305
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-306
+** 
+*Step, name=Step-306, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -306000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-307
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-308
+** 
+*Step, name=Step-308, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -308000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-309
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-310
+** 
+*Step, name=Step-310, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -310000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-311
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-312
+** 
+*Step, name=Step-312, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -312000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-313
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-314
+** 
+*Step, name=Step-314, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -314000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-315
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-316
+** 
+*Step, name=Step-316, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -316000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-317
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-318
+** 
+*Step, name=Step-318, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -318000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-319
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-320
+** 
+*Step, name=Step-320, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -320000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-321
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-322
+** 
+*Step, name=Step-322, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -322000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-323
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-324
+** 
+*Step, name=Step-324, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -324000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-325
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-326
+** 
+*Step, name=Step-326, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -326000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-327
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-328
+** 
+*Step, name=Step-328, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -328000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-329
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-330
+** 
+*Step, name=Step-330, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -330000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-331
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-332
+** 
+*Step, name=Step-332, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -332000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-333
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-334
+** 
+*Step, name=Step-334, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -334000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-335
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-336
+** 
+*Step, name=Step-336, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -336000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-337
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-338
+** 
+*Step, name=Step-338, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -338000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-339
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP
+** ----------------------------------------------------------------
+** 
+** STEP: Step-340
+** 
+*Step, name=Step-340, nlgeom=YES
+*Static
+0.002, 0.002, 2e-07, 0.002
+** 
+** LOADS
+** 
+*Cload, OP=MOD
+TopNode, 2, -340000.000000
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write, frequency=0
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Output, field
+*Node Output
+CF, RF, TF, U
+*Element Output, directions=YES
+ESF1, LE, NFORC, NFORCSO, PE, PEEQ, PEMAG, S, SF
+** 
+** HISTORY OUTPUT: H-Output-1
+** 
+*Output, history, variable=PRESELECT
+*NODE PRINT, nset=allnodes
+U
+*EL PRINT
+
+SE
+*EL PRINT
+
+SF
+*End Step
+** ----------------------------------------------------------------
+*STEP, name=Lambda-341
+*MATRIX GENERATE, STIFFNESS
+*MATRIX OUTPUT, STIFFNESS, FORMAT=MATRIX INPUT
+*END STEP

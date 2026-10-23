@@ -14,6 +14,7 @@ This code was used the following publiations
 - [On a remarkable geometric-mechanical synergism based on a novel linear eigenvalue problem](https://doi.org/10.1007/s00707-021-03091-5)
 - [Are the terms stiffening/softening structures mechanically unambiguous?](https://doi.org/10.1016/j.euromechsol.2022.104756)
 - [Conditions for minimum stiffness of proportionally loaded structures](https://doi.org/10.1016/j.cma.2022.115820)
+2024: [Points of inflection of special eigenvalue functions as indicators of stiffness maxima/minima of proportionally loaded structures](https://www.sciencedirect.com/science/article/pii/S0045782524003955)
 
 This projects were financial supported by the Austrian Science Fund (FWF) in the framework of the research project P 31617-N32 [Pseudo-kinematic invariants - gems in FE structural analyses].
 
@@ -25,7 +26,7 @@ Several Files to start Matlab:
 - Main_bend ... for pure bending of a beam on two supports
 - Main_ecc_ACME ... for excentric compression according to Acta Mechanica-Paper (bending about the strong axis)
 - Main_ecc ... excentric compression of the newest version (bending about the weak axis)
-- ...
+- Main_CircleDiagram.m Fig 7 in https://www.sciencedirect.com/science/article/pii/S0045782524003955
 
 Those Main_*.m files call Abaqus_single_run.m which calls the following functions (simplified)
 * runEigenProblem ... run the Eingenvalue-Problem
@@ -94,3 +95,8 @@ Those Main_*.m files call Abaqus_single_run.m which calls the following function
 *	README.md … This explantation
 *	gitpush.sh … A code for git-pushing from Linux
 *	gitpush.bat … A code for git-pushing from Windows
+
+## License
+* the code is published under APGL (GNU AFFERO GENERAL PUBLIC LICENSE)
+* the Publications (*.pdf) are published under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+* Upon reasobable request other copyleft-licenses are possible.

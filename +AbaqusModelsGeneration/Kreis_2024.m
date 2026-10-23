@@ -61,6 +61,7 @@ elmtype=eltype;
  W=215/360;% [-] Umdrehungen
  if sum(strcmp(fieldnames(modelprops.profil), 'E')) || sum(strcmp(fieldnames(modelprops.profil), 'nu'))
   Emodul=modelprops.profil.E;
+  nu=modelprops.profil.nu; % changed 2026-10-23
  else
   warning('MyPrgm:Outdated','assuming E=2e+11N/m²');
   Emodul=2e+11/MV; % [N/m^2]
