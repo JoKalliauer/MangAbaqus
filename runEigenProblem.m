@@ -119,10 +119,14 @@ function [model] = runEigenProblem(modelprops)
   modelprops.followsigma=false;
  end
  
- AbaqusRunsFolder=[NotSyncedFolder 'AbaqusRuns/'];% AbaqusRunsFolder='./AbaqusRuns/';
- %AbaqusRunsFolder='./AbaqusRuns/';
- AnalysisResultsFolder=[NotSyncedFolder 'AnalysisResults/'];
- 
+ if isunix
+     AbaqusRunsFolder=[NotSyncedFolder 'AbaqusRuns/'];% AbaqusRunsFolder='./AbaqusRuns/';
+     %AbaqusRunsFolder='./AbaqusRuns/';
+     AnalysisResultsFolder=[NotSyncedFolder 'AnalysisResults/'];
+ elseif ispc
+      AbaqusRunsFolder=[NotSyncedFolder 'AbaqusRuns\'];
+     AnalysisResultsFolder=[NotSyncedFolder 'AnalysisResults\'];
+ end
  %if isempty(len)
  %len = 0;
  %end
@@ -413,7 +417,7 @@ disp(['run: ','AnalysisResults/',model.filename,'-',num2str(modelprops.numofeigs
  
  clear tmp ml mpl
  disp(['ready to save: ','AnalysisResults/',model.filename,'-',modelprops.typeofanalysis,'-',num2str(model.numofeigs),'.mat']);
- if isunix && ~exist(AnalysisResultsFolder, 'dir')
+ if ~exist(AnalysisResultsFolder, 'dir')
   mkdir(AnalysisResultsFolder)
  end
  dt=whos('model');

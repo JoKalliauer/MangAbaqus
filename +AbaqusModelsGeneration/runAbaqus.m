@@ -103,8 +103,83 @@ function runAbaqus(filename,AbaqusRunsFolder,modelprops)
 
 
 
-  elseif ispc
-   system(['call abaqus job=',filename,' cpus=1 interactive'])
+elseif ispc
+    %% --- Windows 分支增强 ---
+    % 清理旧文件
+    if modelprops.forceAbaqus == true && modelprops.ask_delete == false
+        system(['del /Q /F "', filename, '.sta" "', filename, '_STIF*.mtx" "', filename, '.lck"']);
+    end
+
+    %% 检查 Abaqus 命令
+    [status_abaqus, ~] = system('where abaqus');
+    if status_abaqus ~= 0
+        % 尝试从常见安装路径调用
+        abq_install_paths = {
+            'C:\SIMULIA\Commands\abaqus.bat',
+            'C:\Program Files\SIMULIA\Commands\abaqus.bat',
+            'D:\SIMULIA\Commands\abaqus.bat'
+        };
+        found = false;
+        for i = 1:length(abq_install_paths)
+            if exist(abq_install_paths{i}, 'file')
+                abq_cmd = ['""', abq_install_paths{i}, '""']; % 双重引号处理路径空格
+                found = true;
+                break;
+            end
+        end
+        if ~found
+            error('Abaqus command not found. Please check installation or PATH environment.');
+        end
+    else
+        abq_cmd = 'abaqus';
+    end
+
+    %% 检查输入文件
+    if ~exist([filename, '.inp'], 'file')
+        error('Input file %s.inp not found in %s', filename, pwd);
+    end
+
+    %% 构建命令
+    base_cmd = [abq_cmd, ' job="', filename, '" cpus=1 interactive double=both'];
+    if modelprops.ask_delete == false || ~usejava('desktop')
+        base_cmd = [base_cmd, ' ask_delete=OFF'];
+    end
+
+    %% 执行命令
+    disp(['Running Abaqus command: ', base_cmd]);
+    reply = system(base_cmd);
+    
+    %% 错误处理
+    if reply ~= 0
+        % 检查日志文件
+        if exist([filename, '.dat'], 'file')
+            fid = fopen([filename, '.dat'], 'r');
+            if fid ~= -1
+                dat_content = fread(fid, '*char')';
+                fclose(fid);
+                if contains(dat_content, 'FATAL ERROR')
+                    error('Fatal error found in .dat file. Please check the analysis log.');
+                end
+            end
+        end
+
+        % 检查锁定文件
+        if exist([filename, '.lck'], 'file')
+            delete([filename, '.lck']);
+            warning('Deleted lock file, retrying...');
+            reply = system(base_cmd);
+        end
+
+        if reply ~= 0
+            error('Abaqus analysis failed. Check .dat and .msg files for details.');
+        end
+    end
+
+    %% 验证矩阵文件
+    stif_files = dir([filename, '_STIF*.mtx']);
+    if isempty(stif_files)
+        error('Stiffness matrix files (_STIF*.mtx) not generated. Check .inp matrix commands.');
+    end
   elseif ismac
    warning('MyProgram:Untested','Mac not tested, maybe try linuxcommand')
   else
