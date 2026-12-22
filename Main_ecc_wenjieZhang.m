@@ -6,6 +6,7 @@
 
 %% Last changes
 %2025-01-xx modelprops.loadfactor = 0;
+%2025-04 clueery: eigene Variante von Main_ecc.m
 
 %% Code
 

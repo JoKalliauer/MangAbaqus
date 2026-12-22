@@ -1,6 +1,7 @@
 %#!
 %university:TU Wien
 %author:Michał Malendowski (©2019-2020), Johannes Kalliauer(©2020-2026), clueery (©2025)
+%2025-04 clueery: modified for parallel computation of different h values
  close all 
  delete(findall(0,'type','figure','tag','TMWWaitbar'))
  set(0, 'DefaultFigureWindowState', 'normal');

@@ -15,6 +15,8 @@ function runAbaqus(filename,AbaqusRunsFolder,modelprops)
 %% Recent Changes
 %2023-02-16 JK: cd(oldpwd)
 %2023-03-31 JK: removed duplicate reply0~=127
+%2025-04 clueery: Windows-Unterstützung
+%2026-12-22 JK: Zusammenführung mit GitHub-Version
 
 %% Code
 

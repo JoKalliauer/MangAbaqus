@@ -29,6 +29,8 @@ function plotresMulti(res,model,plotfig,MyColours,MyMarker,resEWs,main)
 %2023-02-16 JK: if main.savefigures missing, setting default value to false
 %2023-04-13 JK: replaced some main.savefigures with savefigures, that it does not get printed to disk every time (slow)
 %2023-04-13 JK: if modelprops.loadfactor=0, than the last and the first Eigenvector have the same colour
+%2025-04 clueery: Windows-Unterstützung
+%2026-12-22 JK: Zusammenführung mit GitHub-Version
 
 %% plotfig
 % 1...LAM=chi-lambda (old, used by Malendowski)
