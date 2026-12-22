@@ -1,6 +1,6 @@
 # MangAbaqus
 
-Prof. Mang's Project using Abaqus-FEM, originally created by Michał Malendowski (©2019-2020) and extended and rebuilt by Johannes Kalliauer (©2020-2023).
+Prof. Mang's Project using Abaqus-FEM, originally created by Michał Malendowski (©2019-2020) and extended and rebuilt by Johannes Kalliauer (©2020-2026). Windows support and further changes by [clueery](https://github.com/clueery) (©2025), README corrections by Antonia Wagner (2023).
 
 This code was published in Aug. 2022 under GNU AGPLv3 for the paper _Conditions for minimum stiffness of proportionally loaded structures_ .
 

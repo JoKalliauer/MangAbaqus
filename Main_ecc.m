@@ -66,6 +66,8 @@ Exz={modelprops.ecc};modelprops.numofeigs=6;%min 7 EV
 
 epsils={0.01}% nicht kleiner als 0.0005, weniger als 0.005 macht wenig sinn
 
+%epsils={0.001}; lambda bis 2.5; [~,modelprops.ecc]=eccfromU(0.90) % Variante clueery 2025-04
+
 for l=1:numel(epsils)
  modelprops.epsilon = cell2mat(epsils(l));
  modelprops.lambda = 0:modelprops.epsilon:max([1.3,20*modelprops.epsilon])

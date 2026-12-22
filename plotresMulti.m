@@ -1,6 +1,6 @@
 function plotresMulti(res,model,plotfig,MyColours,MyMarker,resEWs,main)
 %% Plot Graphs
-%author:Johannes Kalliauer(2020-2023) based on Michal Malendowski (2019-2020)
+%author:Michał Malendowski (©2019-2020), Johannes Kalliauer(©2020-2026), clueery (©2025)
 
 % %% Input
 % res ... results from sortEigenValuesAndGetQuantities

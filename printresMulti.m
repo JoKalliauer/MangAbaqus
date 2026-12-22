@@ -109,7 +109,7 @@ function printresMulti(res,model,plotfig,~,~,resEWs,mainwhichEV)
           end
          end
           if ismember(976,plotfig)
-           m976(:,2)=model.Energyratio.';
+           m976(1:numel(model.Energyratio),2)=model.Energyratio.';
            filename=strcat('Output/Figures/CSV/',model.filename,'_E976.csv');
            writematrix(m976,filename,'Delimiter',';')
           end
@@ -180,7 +180,7 @@ elseif ispc
       end
      end
       if ismember(976,plotfig)
-       m976(:,2)=model.Energyratio.';
+       m976(1:numel(model.Energyratio),2)=model.Energyratio.';
        filename=strcat('C:\Data\Abaqus\MangAbaqus\Output\Figures\CSV\',model.filename,'_E976.csv');
        writematrix(m976,filename,'Delimiter',';')
       end

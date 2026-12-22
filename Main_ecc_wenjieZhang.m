@@ -1,7 +1,7 @@
 %#!
 %university:TU Wien
 %author of this script: Johannes Kalliauer(2020-2025)
-%author of subprograms: Johannes Kalliauer(2020-2025), Michal Malendowski (2019-2020)
+%author of subprograms: Johannes Kalliauer(2020-2025), Michal Malendowski (2019-2020), clueery (2025)
 %created: ~2020
 
 %% Last changes

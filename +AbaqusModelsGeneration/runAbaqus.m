@@ -1,7 +1,7 @@
 function runAbaqus(filename,AbaqusRunsFolder,modelprops)
 %#!/usr/bin/env octave -q
 %university:TU Wien
-%author:Michał Malendowski (©2019-2020), Johannes Kalliauer(©2020-2023)
+%author:Michał Malendowski (©2019-2020), Johannes Kalliauer(©2020-2026), clueery (©2025)
 
 %% start Abaqus
 
