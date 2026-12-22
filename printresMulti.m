@@ -1,5 +1,8 @@
 function printresMulti(res,model,plotfig,~,~,resEWs,mainwhichEV)
-
+%author:Johannes Kalliauer(©2020-2026), clueery (©2025)
+%% Recent Changes
+%2025-04 clueery: Windows-Unterstützung
+%2026-12-22 JK: Zusammenführung, Energyratio-Korrektur
 
    if isunix
          if ~exist('Output/Figures/CSV', 'dir')
